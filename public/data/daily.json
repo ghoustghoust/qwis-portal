@@ -1,7 +1,7 @@
 {
   "report": {
-    "id": 195,
-    "generated_at": "2026-11-29T08:38:19.078Z",
+    "id": 197,
+    "generated_at": "2026-11-30T09:46:13.829Z",
     "window_hours": 30,
     "sections": [
       {
@@ -9,14 +9,24 @@
         "desc": "新公开的课程、训练营与社群招募",
         "items": [
           {
-            "id": 6702356,
-            "title": "暴跌中要不要止损，该不该抄底？这其实是一个问题",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzA5MTk5OTY4Mw==&mid=2649662928&idx=1&sn=51b5154f43539f25a55d98b035eae531",
-            "source": "思想钢印",
-            "published_at": "2026-11-28T12:29:00.000Z",
+            "id": 6713952,
+            "title": "刘润年度演讲2026：进化的力量（演讲全文）",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA4NTM2MTQzOA==&mid=2650673660&idx=1&sn=8effa9531170e3b784165e716142c522",
+            "source": "古典古少侠",
+            "published_at": "2026-11-29T10:48:00.000Z",
             "score": null,
-            "summary": "下面的问答，摘自我的两个社区“思想钢印知识星球”和“钢大的财富新思维圈子”，都是我挑选出来有共性价值的问题，回答不仅仅是针对问题本身，也会上升到方法论的角度。这些内容非常有价值，我会定期挑选一些公开，如果你也有问题想问我，可以加入这两个社群。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=74765609&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FoiaHIzp5rfuOHMXzr9vSDkguj41OpZH7n6tBB2DHhhjhfhSDS70SGJnpwu3Erb13N43ibiaBKQ3SNE8WqHmMH8ulLiatRTO02r45KI8ibD1ib3Njs%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "降低商业的认知门槛。刘润，润米咨询创始人，战略咨询顾问，“5分钟商学院”课程主理人，《底层逻辑》作者。每年举办“进化的力量·年度演讲”，一起更早看到未来。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=d8fed2f5&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FFjoOAxHlyhxKJBVPKuibI3LyPARibiceNgnM5oMchLvqLD1fWjToic85MdO5VpjZIqm4t1tkvOKfTFB2Jv5ysicuQ9ibgzWQb81ARibNibbTnt7Z32E%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 6713112,
+            "title": "刘润年度演讲：第三次进化，如何共生？",
+            "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODAxODQ0MA==&mid=2651416271&idx=1&sn=98564456fa38b0db9a9a7bafb0b2e981",
+            "source": "正和岛",
+            "published_at": "2026-11-29T08:57:00.000Z",
+            "score": null,
+            "summary": "降低商业的认知门槛。刘润，润米咨询创始人，战略咨询顾问，“5分钟商学院”课程主理人，《底层逻辑》作者。每年举办“进化的力量·年度演讲”，一起更早看到未来。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=73474b35&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2Foo3slDywW2ogy1cjC9Bia2g62ZtUnAQ1jYVOxq1Auibvricuic6aZYxZMWyNKglia72swxuM0VbfdgibOhxoTU3clukOgv5pberqb9VlibRt9SQbFU%2F0%3Fwx_fmt%3Djpeg"
           }
         ]
       },
@@ -25,154 +35,154 @@
         "desc": "标了重点的来源,内容全部进此栏",
         "items": [
           {
-            "id": 6699222,
-            "title": "机器人开始“补脑”，卡在数据和算力上",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661849648&idx=2&sn=796514dad1951db1196bcc612e2a116a",
-            "source": "第一财经",
-            "published_at": "2026-11-28T04:03:00.000Z",
-            "score": 65,
-            "summary": "机器人大脑训练正成为行业新焦点：OpenAI GPT-6 Astra推出后，物理AI数据需求预计从100万小时翻10倍至1000万小时，速腾聚创机器人激光雷达Q3销量同比+309%至14.52万台。对做具身智能的团队，数据采集成熟度和算力瓶颈是下半年最该盯的两个变量。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=69cf3076&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2F1NNic30RcBCJZNH4F42rCxBHWE9pNA5qy9YEcFBatXHLjYr2XhTFb99XC1Z5wiazxyG7q0zCALfYyUcFNjJQDR5qStqJ4icm89fjRRHO2lxia8M%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 6703638,
-            "title": "早知天下事〔2026.11.29〕",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650253120&idx=1&sn=91ca4e9381117a8d0e9230e52f578a35",
-            "source": "新华社",
-            "published_at": "2026-11-28T22:00:00.000Z",
-            "score": null,
-            "summary": "神舟二十三号和神舟二十四号航天员28日下午进行交接仪式，移交了中国空间站的钥匙。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=fe3be748&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2F8qpyZOZGOIRa0s64QosLKc9gLKBtjUIu847bnXhlOpIIicibViak8ibSztOatXYko6QVhibjvKUpt8SJSf5B9gYb39UPSWzHR7GkFjBrtVyeg1TI%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 6703465,
-            "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
-            "url": "https://trost.co/venndetta/",
+            "id": 6715550,
+            "title": "The End of Robot Learning and the Last Research Agenda",
+            "url": "https://vedder.io/misc/end_of_robot_learning.html",
             "source": "Hacker News 首页",
-            "published_at": "2026-11-28T21:47:13.000Z",
+            "published_at": "2026-11-29T21:48:10.000Z",
             "score": null,
-            "summary": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please ch",
+            "summary": "Article URL: https://vedder.io/misc/end_of_robot_learning.html",
             "cover": null
           },
           {
-            "id": 6703757,
-            "title": "The importance of understanding what the fuck is going on",
-            "url": "https://blog.jsbarretto.com/post/understanding",
+            "id": 6715551,
+            "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+            "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
             "source": "Hacker News 首页",
-            "published_at": "2026-11-28T21:41:36.000Z",
+            "published_at": "2026-11-29T21:46:02.000Z",
             "score": null,
-            "summary": "Article URL: https://blog.jsbarretto.com/post/understanding",
+            "summary": "Article URL: https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
             "cover": null
           },
           {
-            "id": 6703428,
-            "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
-            "url": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
-            "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-            "published_at": "2026-11-28T21:34:07.000Z",
-            "score": null,
-            "summary": "Hundreds rescued at sea off islands of Crete and Gavdos in less than 24 hours, according to Greek coastguard figures.",
-            "cover": null
-          },
-          {
-            "id": 6703394,
-            "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
-            "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+            "id": 6715596,
+            "title": "Jensen Huang scheduled to testify before Congress this week",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
             "source": "The Verge",
-            "published_at": "2026-11-28T21:15:00.000Z",
+            "published_at": "2026-11-29T21:43:48.000Z",
             "score": null,
-            "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest pric",
-            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/govee.webp?quality=90&strip=all&crop=0,0,100,100"
+            "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees i",
+            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0,0,100,100"
           },
           {
-            "id": 6710241,
-            "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-            "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News — News",
-            "published_at": "2026-11-28T20:57:51.000Z",
-            "score": null,
-            "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
-            "cover": null
-          },
-          {
-            "id": 6703429,
-            "title": "Will Spain vote in the right wing for the first time in 50 years?",
-            "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
-            "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-            "published_at": "2026-11-28T20:47:34.000Z",
-            "score": null,
-            "summary": "Snap elections held in one of the last bastions of left-wing politics in Europe.",
-            "cover": null
-          },
-          {
-            "id": 6703275,
-            "title": "A tech girlie’s Black Friday guide to fabulous nails",
-            "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-            "source": "The Verge",
-            "published_at": "2026-11-28T20:15:00.000Z",
-            "score": null,
-            "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The ans",
-            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25553271/247186_Tippy_Type_AKrales_0089.jpg?quality=90&strip=all&crop=0,0,100,100"
-          },
-          {
-            "id": 6702908,
-            "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-            "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News — News",
-            "published_at": "2026-11-28T16:53:20.000Z",
-            "score": null,
-            "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-            "cover": null
-          },
-          {
-            "id": 6702778,
-            "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
-            "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-            "source": "InfoQ",
-            "published_at": "2026-11-28T16:00:00.000Z",
-            "score": null,
-            "summary": "To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training frame",
-            "cover": "https://res.infoq.com/news/2026/11/google-long-context-training/en/headerimage/google-maxtext-training-1795880642734.jpeg"
-          },
-          {
-            "id": 6702940,
-            "title": "员工说气话“我不干了”，之后仍继续工作，几天后被通知办离职手续，其不服起诉，法院判了",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661849770&idx=1&sn=42f6db2bc78d3a7a64158abafc4746c6",
-            "source": "第一财经",
-            "published_at": "2026-11-28T15:50:00.000Z",
-            "score": null,
-            "summary": "因工作分歧，气头上脱口而出“我不干了”，这样的情绪表达，法律上是否等同于正式辞职？用人单位能否据此办理离职手续？近日，四川天府新区人民法院审结了这样一起案件。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=96b9e0ca&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2F1NNic30RcBCLUZiau4dz6MxeQDENuWJLPRpnVMP14DBFvp0odP5MukoSbrISx64J7hHMVMQ7COw3CEOIuYic8zXAOPWHJIb0KM9B0vTC24pdWs%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 6702472,
-            "title": "男子一次性购买100克黄金，全程戴耳机不问价格不挑款式，民警通过监控紧急寻人",
-            "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247881042&idx=1&sn=81092196b0c5a7b70570de4f3c698a9f",
-            "source": "财联社",
-            "published_at": "2026-11-28T15:01:00.000Z",
-            "score": null,
-            "summary": "据央视新闻，近期，国际、国内黄金价格震荡下行，不少消费者趁机抄底黄金，市场热度攀升的同时，骗子也盯上了这个“窗口期”，各类假借“低价黄金、黄金投资”实施的诈骗案件也随之高发。有人仅凭“线上顾问”的投资教学便购买100克金条来进行线下交易，全程不挑款式不问价。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=85645b59&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FQXtmiafIpfaSImJsR1iacIOrCqJ1IAfe1vSKqvUvNzWXqG55t2cp1g4zWeD6KgGkFrAtL8nF1e5UnFfWz0CQoIA5nYjVbBBMKWfhYIVf15PC4%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 6702473,
-            "title": "苏州150亿元光通信产业基地，今日启动",
-            "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247881029&idx=1&sn=4267eaf1fad04ac114e97b891ac5458e",
-            "source": "财联社",
-            "published_at": "2026-11-28T14:32:00.000Z",
-            "score": null,
-            "summary": "今年4月，总投资50亿元的苏州光通信产业基地项目落户苏州工业园区，目前已建成投用，今年将实现新增产值超150亿元。今天启动的基地二期，计划总投资150亿元，将进一步拓展产业承载空间，聚焦光通信、光传感、光计算等细分赛道，落地一批核心器件、芯片封装测试及终端设备等关键环节优质项目，达产后可实现年产值300亿元。同时，一批产业链、供应链企业也将在基地周边落地配套项目，实现集群发展。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=1aad6c4c&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FQXtmiafIpfaSppwpvcFZHTlBDFDooBhnZczAMf2C7l39clhoicERd0aOf529TyKDhjhQvBJTrljphL2UZ20licO0iavmyBadAkr2QcFuxwJGdPw%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 6703186,
-            "title": "“最佳睡眠时长”找到了！研究显示睡在这个区间，69种病风险最低",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650253121&idx=1&sn=9a2b1f772b7fb46558410216bae57489",
+            "id": 6715708,
+            "title": "早知天下事〔2026.11.30〕",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650253273&idx=1&sn=6f5aea2a649b37dcce726fb92efe5a04",
             "source": "新华社",
-            "published_at": "2026-11-28T14:30:00.000Z",
+            "published_at": "2026-11-29T21:30:00.000Z",
             "score": null,
-            "summary": "你有没有关注过自己每晚到底睡了多长时间？是6个小时，还是8个小时？很多人一直有睡眠焦虑，担心睡眠不足会影响健康，但其实睡得太多也会升高各种疾病风险。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=40b5c58d&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2F8qpyZOZGOISQmh3LT6tFBFy13I9M33fZk8dBu2DvmH41KSCsLuuNSCzJ4gxqrKT4FwPdicGicLt9r7UfMcEaQ9xpYnmAm5PuJzSzCF4voqXFM%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "中央机关及其直属机构2027年度考试录用公务员公共科目笔试29日举行，270.4万人参加考试。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=7de58986&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2F8qpyZOZGOIRLEmyCLEXlLXmibo14DKkQ3Y4iaHqNnCWYpcjDKNb1hkFzwWJTYf8qD5kwlia6ibZpAyuU5ic4xmoc1QKia0HS3ZMQV7qf8eRw04E7I%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 6715479,
+            "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+            "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News — News",
+            "published_at": "2026-11-29T21:25:49.000Z",
+            "score": null,
+            "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+            "cover": null
+          },
+          {
+            "id": 6715404,
+            "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+            "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+            "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+            "published_at": "2026-11-29T21:14:23.000Z",
+            "score": null,
+            "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+            "cover": null
+          },
+          {
+            "id": 6715405,
+            "title": "Egypt football fans pay tribute to victims of road tragedy",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
+            "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+            "published_at": "2026-11-29T21:13:20.000Z",
+            "score": null,
+            "summary": "Supporters of Al Ahly recited verses from the Holy Quran in memory of the victims of the Ring Road accident in Cairo.",
+            "cover": null
+          },
+          {
+            "id": 6715395,
+            "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+            "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+            "source": "The Verge",
+            "published_at": "2026-11-29T21:01:01.000Z",
+            "score": null,
+            "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic",
+            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/a0908375874_10.jpg?quality=90&strip=all&crop=0,0,100,100"
+          },
+          {
+            "id": 6715999,
+            "title": "@itsnoahd sorry for the hassle on this, working to make sure things are even more clear and cases li...",
+            "url": "https://x.com/OfficialLoganK/status/2127073296634249714",
+            "source": "Logan Kilpatrick(@OfficialLoganK)",
+            "published_at": "2026-11-29T16:12:47.000Z",
+            "score": null,
+            "summary": "@itsnoahd sorry for the hassle on this, working to make sure things are even more clear and cases like this don’t happen. thanks for building with us and using Neon!💬60🔄11❤️718👀25713📊115⚡ Powered ",
+            "cover": null
+          },
+          {
+            "id": 6715771,
+            "title": "12月解禁4771亿元：8只股超百亿、科技次新股集中解禁",
+            "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661850000&idx=1&sn=a29940d819f09493e4d8d74d64b285bc",
+            "source": "第一财经",
+            "published_at": "2026-11-29T15:54:00.000Z",
+            "score": null,
+            "summary": "Wind数据统计显示，按11月27日收盘价测算，2026年12月A股将有121家上市公司限售股解禁，涉及119家公司，合计解禁市值4771.49亿元，解禁股数为295.08亿股。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=7b0d01fb&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2F1NNic30RcBCKL8iahTDiaRXvxvIsbGLbzjqRXSdicib6weyib8VRd6Cqhia458ias86GTjib3zSJentxAKNftgNIQKTu5KEiaTURibG1rZotVhDicY3JyTU%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 6715772,
+            "title": "长征六号丙飞行试验成功，两颗智能SAR卫星入轨",
+            "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661850000&idx=2&sn=edc5d148ffe5795e3396b4f89b07c7bc",
+            "source": "第一财经",
+            "published_at": "2026-11-29T15:54:00.000Z",
+            "score": null,
+            "summary": "11月29日11时53分，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，成功将中科卫星12星、13星送入预定轨道，飞行试验任务取得圆满成功。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=b8dcba66&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2F1NNic30RcBCLnyXxKIOU0lR4cFO5kqn2vWH5p3CuzDzXiaS1PYzTYPmF7nz70sTesXnycUgSl8EFSuF4VXPJEuPypRibHyJEXgzgGjEgX7xxrU%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 6714701,
+            "title": "【公告全知道】光刻机+先进封装+举牌+HBM+存储芯片！公司获科创半导体ETF华夏“举牌”",
+            "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247881300&idx=1&sn=b0e9db9b8599737291df0331ae6e58c9",
+            "source": "财联社",
+            "published_at": "2026-11-29T15:08:00.000Z",
+            "score": null,
+            "summary": "每周日至每周四22:00推送明日股市重大公告！内容包含“停复牌、增减持、投资中标、收购、业绩、解禁、高送转”等一系列公司利好利空公告，其中重要公告均以红色标注，市场热点轻松掌握，防范各类黑天鹅事件，并且让用户有充足的时间和空间去研判相关公告潜在价值。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=d9f377a2&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FQXtmiafIpfaSCJKc5IXCrb3S1cxNAzJhvy7ZAVTicLh95VzrS3icXGnVe4X1Xy9Krp4Mz7ho29aiaA3eD2Kere2bLcJwPLeCibrXHxJveCQLZzvI%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 6714702,
+            "title": "中国短剧，席卷海外市场",
+            "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247881292&idx=1&sn=1fc7ba79511e80ad9ddb75572a64127c",
+            "source": "财联社",
+            "published_at": "2026-11-29T14:41:00.000Z",
+            "score": null,
+            "summary": "中国短剧的工业化产能正外溢至全球市场。新加坡研究机构Media Partners Asia（MPA）预计，2026年中国以外微短剧市场规模约36亿美元，到2031年预计进一步达到95亿美元，五年复合增速约21%。这其中，中国厂商拿走了绝大多数市场份额。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=3dfca25d&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FQXtmiafIpfaSGOicTYAibhUsdrSRou6gc6JKHesjbicQT7pV6hLWBOFUsth9HmSI2BX0sTMxFpJib2ibOMegUcxwRfQ7YEIr09ES7AyxFCfBmasicI%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 6715330,
+            "title": "注意，他们是间谍！",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650253274&idx=1&sn=a33f8ab30346276fa62df6ee59213624",
+            "source": "新华社",
+            "published_at": "2026-11-29T14:34:00.000Z",
+            "score": null,
+            "summary": "近年来，境外间谍情报机关持续变换网络勾连窃密手法，自称“附近的人”“摄影师”“涉密单位工作人员”等，以恋爱交友、兼职招聘、假借求助等方式，对我境内重点人员实施攀拉渗透，伺机刺探重要情报。今天，让我们透过三起境外间谍情报机关网络勾连窃密的典型案件，一起拆解“谁是间谍”。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=ce50e7e2&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2F8qpyZOZGOITafk5eAs8cklvibk7RS7zWkRgaR6pLyg9KoaI4ByxYrP9qiayhuVLAN2yNzzJqPF0jHlWB0spPvrDYa4yOBUhrJqOoopRhRognY%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 6715340,
+            "title": "山东的东西，为什么都长得这么大？",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248911485&idx=1&sn=7f5c0dc994bf8adf3db0ebe613a996d7",
+            "source": "36氪",
+            "published_at": "2026-11-29T13:30:00.000Z",
+            "score": null,
+            "summary": "人文&#43;地理&#43;设计，全球视野新三观。 合作请联系：xiaobaibai_9999（注明品牌和需求）",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=0097143a&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2Fo02wSnKAPeE7v1SzQxpsIDEMvI9YlnsN1xk0WBc19sEqTzoOTmsQPLs5pH7Il6kMxwfPB2HiaMDbVib6udAIibGKGw6llpkO4hQBT8mv4VM7yo%2F0%3Fwx_fmt%3Djpeg"
           }
         ]
       },
@@ -181,154 +191,154 @@
         "desc": "模型、Agent 与工程链路的技术动向",
         "items": [
           {
-            "id": 6699499,
-            "title": "[推广] Claude Code 的 auto 模式，可能在偷偷吃掉你一半的额度",
-            "url": "https://www.v2ex.com/t/1260551#reply0",
-            "source": "V2EX",
-            "published_at": "2026-11-28T05:52:30.000Z",
-            "score": 72,
-            "summary": "Claude Code auto 模式下，若服务端审查被关闭（CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1 或 CLAUDE_CODE_AUTO_MODE_SERVER=0），每次工具调用前会多发一条 claude-sonnet-5 分类器请求，缓存仅命中 1-2 万 token 却写入 6 万+，占请求量 1/3 却吃掉 60% 额度。v2.1.283 起新会",
+            "id": 6703534,
+            "title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
+            "url": "https://lmwarden.com/leanprompt/audits/",
+            "source": "Hacker News - Newest: &quot;LLM&quot;",
+            "published_at": "2026-11-28T22:36:44.000Z",
+            "score": 65,
+            "summary": "LM Warden 团队审计了 32 个开源 LLM 应用（含 NextChat 89k stars、MiroFish 87k），发现 26 个存在 token 浪费，集中在 5 类 bug：缓存永远未命中、截断回答、同一失败重试、prompt 过大、已退役模型。按 stars 加权，修复后每 1000 次调用省约 $4（Sonnet 价），若月调用量达 10 亿则浪费约 $4M/月。工具 lea",
             "cover": null
           },
           {
-            "id": 6698560,
-            "title": "[分享创造] 给 Claude Code / DeepSeek Harness / Codex 接上 Google Trends，开源了个能查真实日搜量的工具",
-            "url": "https://www.v2ex.com/t/1260534#reply0",
-            "source": "V2EX",
-            "published_at": "2026-11-28T04:08:11.000Z",
-            "score": 68,
-            "summary": "pytrends 归档停更、频繁 429 后，作者开源 google-trends-for-agent（MIT），用 59 个 Google Ads 锚点把 Trends 0-100 相对指数实时换算为近似日搜量（实测 'gemini 4 carbon' 美区 ≈18,000 次/天）。支持 CLI、MCP、DeepSeek Harness 插件三种形态，Claude Code / Cursor ",
-            "cover": "https://i.v2ex.co/7TFT3nsN.gif"
+            "id": 6715091,
+            "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+            "url": "https://arxiv.org/html/2605.10754",
+            "source": "Lobsters",
+            "published_at": "2026-11-29T18:42:55.000Z",
+            "score": null,
+            "summary": "Comments",
+            "cover": null
           },
           {
-            "id": 6702889,
-            "title": "今日最佳：谁看到我的文件夹了。",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&mid=2654711321&idx=4&sn=c1b78bbe7f5bcc657c908df8a03c817c",
+            "id": 6714567,
+            "title": "品胜大规模召回充电宝，小米汽车世界模型2.0，AI魔改短视频被官方通报，我国两颗智能SAR卫星发射成功，这就是今天的其他大新闻！",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA5NDc1NzQ4MA==&mid=2654711345&idx=5&sn=4a1fa31a1a254dfca1f4e45cda6141a3",
             "source": "差评",
-            "published_at": "2026-11-28T16:00:00.000Z",
+            "published_at": "2026-11-29T16:00:00.000Z",
             "score": null,
-            "summary": "今日最佳 2026-11-29 00:00 浙江 豆包帮我丢掉所有石头。 来源小红书@Peggy李佩吉我全选所有石头，你该如何应对呢？ 跳转微信打开",
-            "cover": "https://wechat2rss.xlab.app/img-proxy/?k=bf4d6e42&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2Fksic8usWvqb3NzOGBAFbdoweUe8GKbKEB9Ekvqb2jklWNzBNCGIRg6rT1h5jLeOGmMjiaKlcxTMNib1wiafkIHF2w95E6Qd4qBTzKCMgTSIkBgA%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "（ 快科技 ）11月29日消息，日前，深圳市市场监督管理局发布公告，广东品胜电子股份有限公司宣布主动召回部分PISEN（品胜）牌移动电源，涉及6款产品，共计11860个。",
+            "cover": "https://wechat2rss.xlab.app/img-proxy/?k=c64143a0&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2Fksic8usWvqb284VgC8TzgKthDdT2VUObpLlg8WoznFYJR2FfZN5OZsc9Lh8dvlxroM2Ma4MibVicNv2Bk2tFs9ibptJiaiciaYqfAJbFDGOaicCnkOA%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 6703000,
-            "title": "做对题 ≠ 值得学：人大最新提出 Skill-FT 重塑 Teacher 示范行为，榨出 Agent SFT 的隐藏上限",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzU3NjE4NjQ4MA==&mid=2247557850&idx=1&sn=d23a7a4de935d2156967f7e9f310af13",
-            "source": "大模型智能",
-            "published_at": "2026-11-28T16:00:00.000Z",
+            "id": 6723365,
+            "title": "直播预告！聊聊 CoworkEnv：如何构建 Cowork 智能体训练的环境？",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247521651&idx=1&sn=2b5d8b3e30b7297f7b08e344f332ff33",
+            "source": "青稞AI",
+            "published_at": "2026-11-29T16:00:00.000Z",
             "score": null,
-            "summary": "为什么明明用了很强的Teacher、筛出来的也全是做对题的轨迹，StudentSFT的涨点却经常很快见顶？",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=b5067c11&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FrjiclujBklTzsYQSxfGy6SNHeKhyece5BOI4ZnpUBXITdovQRDZDS7eUBw92NF0icRCbqNRmXZrWjFebMpFO4ibdPMEDu8wslBbiaCRh3TLVibDg%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "训练 AI 同事，最难的不是模型，是环境：请求、服务记录、工具接口、评分检查缺一不可。CoworkEnv 把能力需求自动合成可执行任务，教师示范做 SFT、学生交互做 RL——8B 模型在 Claw-Eval 上从 46.6 提到 64.1，多轮任务涨了 31.9 分。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=16734df3&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FkqA90yjYex5ldkZKqEpa4g9d2sRoYJEllNjWZaHaj1zqbaxBDLua6c6apL9Pjns5TPUnG5uQCL18FyNyY0W1KtyXt7nYxicmzhvC98rqwLiaE%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 6711860,
-            "title": "杂谈2：混乱的大模型圈子与腐朽的互联网世界",
-            "url": "https://ftz.is-a.dev/blog/posts/杂谈2/",
-            "source": "for_the_zero的个人博客",
-            "published_at": "2026-11-28T16:00:00.000Z",
+            "id": 6714235,
+            "title": "What Does AI Abundance Actually Mean? Google DeepMind's Alex Imas on Jobs, Agents, and Who Gets to Benefit",
+            "url": "https://www.turingpost.com/p/what-does-ai-abundance-actually-mean-google-deepmind-s-alex-imas-on-jobs-agents-and-who-gets-to-bene",
+            "source": "Turing Post",
+            "published_at": "2026-11-29T15:00:00.000Z",
             "score": null,
-            "summary": "杂谈2 免责声明：这篇文章写的是我的个人主观观点、主观体验和一些客观事实，以批评为主，不存在与任何公司的利益输送关系，也不存在任何危险的企图，只是希望这个世界能有一个更好的环境，更好的竞争、网络、社会，用一点批判性思维进行一些讨论 前言 在写完杂谈1后，我个人觉得还是差强人意，而且本身也有点赶工的痕迹，虽然没什么人看，但是奈何我表达欲又起来了，于是就有了第二篇杂谈了 这篇杂谈从很早开始就已经在收集",
+            "summary": "Everyone talks about AI bringing an age of abundance. But what does it mean? What abundance are we talking about? And abundance for whom – and at what price?",
+            "cover": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/838cebaa-cb7a-4d15-bfc4-8715d600ac4b/upload_7045f73cb3a50ddf.png?t=1795936241"
+          },
+          {
+            "id": 6714544,
+            "title": "PageIndex、向量 RAG 和 BM25：三种文档检索思路有什么区别",
+            "url": "https://nicksxs.me/2026/11/29/PageIndex-%E6%99%AE%E9%80%9A%E5%90%91%E9%87%8FRAG%E4%B8%8EBM25-%E4%B8%89%E7%A7%8D%E6%96%87%E6%A1%A3%E6%A3%80%E7%B4%A2%E6%80%9D%E8%B7%AF%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB/",
+            "source": "Nicksxs's Blog",
+            "published_at": "2026-11-29T14:50:00.000Z",
+            "score": null,
+            "summary": "",
             "cover": null
           },
           {
-            "id": 6710261,
-            "title": "最近的 Codex 是不是越来越容易失焦：没规划、丢上下文，越改越偏？",
-            "url": "https://www.v2ex.com/t/1260636#reply14",
-            "source": "V2EX · 技术",
-            "published_at": "2026-11-28T14:37:34.000Z",
+            "id": 6723359,
+            "title": "刚刚！首个成体系的具身智能中文教程开源了！",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247730904&idx=1&sn=168c5ba556585466e54bd2b1b1b97403",
+            "source": "Datawhale",
+            "published_at": "2026-11-29T14:48:00.000Z",
             "score": null,
-            "summary": "最近的 codex 经常出现这种情况，是吗？ 没有整体规划 上下文似乎丢失或者失焦 越改越错(越纠偏越失去任务目标)",
-            "cover": "https://i.imgur.com/Puhqp2c.png"
+            "summary": "这两年具身智能热度很高，但真想动手入行的人，常常会在两端同时卡住：一端是收藏了几十篇 VLA和人形综述，依然不知第一行控制代码怎么写；另一端则是跨学科门槛很高，搞算法和大模型的遇到 PID、正逆运动学、ROS 2 与传感器标定就发懵，搞传统控制的面对 GPU 并行强化学习与 VLA 后训练，又缺一套可复现的工程脚手架。再加上真机贵、仿真环境难配，，不少人还没起步就被劝退。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=62973ac7&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FzW6S9vt0cSicfYTPfBe5RZqiap2zfkehCCu4yTxmYED6QkSria1ZFPXxboclmBggSuFl2zrIGXDb0PD16vgarIGa12FLdKA195vTMN4XbhxArs%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 6703243,
-            "title": "Anthropic 重回神经元：用神经元检测风险与审计模型",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650457773&idx=1&sn=b3c3e0f93f5dedaa73b2eb3965bd2ec5",
-            "source": "AINLP",
-            "published_at": "2026-11-28T13:24:00.000Z",
+            "id": 6714050,
+            "title": "【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉通路交互式演示",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzI4OTA3NjQxNA==&mid=2247490338&idx=1&sn=67f0e81200ec07127a80e4b2dfe9d2ef",
+            "source": "罗西的思考",
+            "published_at": "2026-11-29T13:58:00.000Z",
             "score": null,
-            "summary": "Anthropic 这组研究的下篇，把神经元分析用到了有害内容检测、行为引导、后门审计和机器遗忘上。Jasmine Shone 和 Lisa Dunlap 不只比较了工具效果，也追问模型在“忘记”知识后，权重里究竟发生了什么。以下是全文翻译。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=923aef46&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FQsOstc0fpvnNTibyBHOUfZ8Hbcc8jZ2fqWHMuKozPKhbhVIyN8r3uMP9H6c6FrokR3VOibcrjwHmunmkKlDDib6Xt3B7toK1vAtJXKyt5nZMuc%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "项目https://github.com/RossiLH/Model-Viz 和系列博客是我的一个尝试，也是我学习的过程。不确定是否满足读者的需求，我自己会反思改进，也希望大家提出宝贵意见。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=3970e61a&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FiazCrKuBFsicCyrVrUicsg73Hn85DtFthN0g3y3CJGzLbcUeuiag07QFWL5Rt2NTaYgXssnbGX3OXTXu3ZQnGaMA4ENpruN5ZQSsMYYuc1X3LFs%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 6703381,
-            "title": "MiniMax Research：重新思考软件保护的新范式",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489332&idx=1&sn=e12ee76871439190e92ae2a7232ba809",
-            "source": "MiniMax 稀宇科技",
-            "published_at": "2026-11-28T12:52:00.000Z",
+            "id": 6714597,
+            "title": "豆包App要用「小豆」深度激活4.19亿月活用户｜窄播Weekly",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzkxMzMwNTkxOA==&mid=2247505024&idx=1&sn=9c9545bb115793dcdbaedc13cdab88ee",
+            "source": "窄播",
+            "published_at": "2026-11-29T13:20:00.000Z",
             "score": null,
-            "summary": "近期，我们对内部最智能的模型进行了逆向工程能力评估，发现它已具备规模化逆向工程的实力：不仅能自主编排多个智能体，对复杂闭源软件进行端到端的功能复刻（其工程规模与自动化程度远超单点人工分析）；在对抗层面，面对代码混淆、虚拟化保护（VMP）等深度防护手段，它的分析能力也已超越人类专家水平。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=4a26c1b4&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FUqLjwjsK1PeZia3CHicunPjV4rEH2tlxx4XaEnFuIEpYNN9aOfaLPEfNqDbTPQ6XT2IsbqnPfyR9NNV92wbDXhcd3rZWMTpznEicibtwl2jByM8%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "这是《窄播Weekly》的第107期，本期我们关注：豆包旗下个人AI助理「小豆」开始公测，字节加入Personal Agent竞争。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=0cc97864&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FIPQETP0KBGkIxmUawMIRXlrLBnchX8Ylf2ib7focZbSWLmKkkYj67pysxibtBl0pwiaicelX6vjB5wS3I7ceS2FcdWFEOqezLt3TicablBHHicsxA%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 6701980,
-            "title": "一场代码大迁徙：Anthropic如何用Agent改造软件生产流程",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5NzAwMzU0MA==&mid=2247650397&idx=2&sn=5abee4dcab704f1d930293bff6c777bb",
+            "id": 6713926,
+            "title": "AI X Engineering系列：Graph 工程",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzAwOTcyNzA0OQ==&mid=2658981554&idx=1&sn=f0da99d03f93c39dc0682ee0ae8741d1",
+            "source": "喔家ArchiSelf",
+            "published_at": "2026-11-29T12:26:00.000Z",
+            "score": null,
+            "summary": "内核不可靠了，外壳才必须可靠! Graph Engineering不是新算法， 它把 Agent 工作流写成一台状态机或执行图......",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=68937c82&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FVIP3SyzHHZib8kNpoOzBgmMJjYffKryCwbFickKTyw5GsZKyJ57w6gOM1aaRv5r7AVdT65wkvEsILEAJKxYUSnO9z8zqT0IjSOvhRrjOVOyYg%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 6714116,
+            "title": "AI硬件见顶了吗？",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzE5MTU3MzA2OQ==&mid=2247580305&idx=1&sn=1d8f4f1a7ea7338eee11a484a68e2986",
+            "source": "海豚研究",
+            "published_at": "2026-11-29T11:00:00.000Z",
+            "score": null,
+            "summary": "从光模块、台积电产能到大模型用量，供应链最底层的数据显示，AI硬件需求还看不到到顶的迹象，这一轮周期远没有结束。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=c73333ad&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FoqyvInCB8vTGWt1K4ibK8DxIjsUmbNwWP6BOAZzMWpl8bTtfia5U64uRr3y6rOVYybkyv8cDCkys8FSzlvS8tZy9NYCalYS0wjqVhAZDAL3ks%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 6713981,
+            "title": "围墙、挤压、起步滞后：以灵光为样本，寻找国内Personal Agent的解法",
+            "url": "https://mp.weixin.qq.com/s?__biz=MjM5NzAwMzU0MA==&mid=2247650438&idx=1&sn=ed2c2c2c7bff73e799e4ec019b00dc1d",
             "source": "华尔街见闻",
-            "published_at": "2026-11-28T12:50:00.000Z",
+            "published_at": "2026-11-29T09:58:00.000Z",
             "score": null,
-            "summary": "近日，知名技术播客《The Pragmatic Engineer》发布了对Anthropic Claude平台工程负责人Katelyn Lesse的深度访谈。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=a99fc2a4&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FMwATQribZ2DcA3nA8aAOjZGcpiaI3OSaQInSYOGbGjlRLpNARAnJ7zvjFFWZMw427LqHP6k3ByyXuBmeucxB7maUP5EHE6vEvTntiauZ5Sdtao%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "起步晚、超级App挤压、围墙花园，是唱衰国内Personal Agent的三大论调。但Personal Agent的胜负手在长周期事务托管，灵光2.0作为这条路线已跑通的代表，已经证明：谁能让用户放心交出更多事，谁就赢下下一代。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=98930895&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2F6FdYibxRSEAKOsZHpricDsWyM8iajMevhlSYXlMIJLibWP1qOVfT0Ke7AtyMSTyf7KOIACSUQB6gaicvEibvOY1bQtvHggyprw0VKmHUvwPdr0Euc%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 6701871,
-            "title": "合并模型不用重训了！360×北大直接改权重，5.43%参数融出互补能力｜NeurIPS'26",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247949614&idx=3&sn=ae83524ba1b3e762e320080938cd7e81",
-            "source": "量子位",
-            "published_at": "2026-11-28T12:40:00.000Z",
+            "id": 6714247,
+            "title": "Claude 戒掉了 99% 的破折号，人类却开始染上「AI 味」",
+            "url": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651118880&idx=1&sn=b7f6ce29d8f268681d0798f2d537871b",
+            "source": "APPSO",
+            "published_at": "2026-11-29T09:33:00.000Z",
             "score": null,
-            "summary": "一个模型擅长数学，一个擅长代码，还有一个专攻科学问答——专家都已经训练好了，想把这些本领组合起来，一定要再做一次多教师蒸馏吗？",
-            "cover": "https://wechat2rss.xlab.app/img-proxy/?k=66a0c9fb&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FA6fTew8FFGFcXVIejuAGqZibZaicSGRasgubeQKYBOiajKAvvJb3RZRqOoqd7eXicWFZnpZurIg1SWefdZGFCujhv8BKOaevOlicq0VbxfhpvwsE%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "最近 Artificial Analysis 公布了一组有趣的数据，在相对写作能力的测试中，Claude Fable 5.2 相比上一代，回答长度缩短了 43%，英文长破折号（Em Dash）的使用量更是暴跌 99%。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=6e34d905&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FdCG7OC48IfJ0mdibbVsrNDL8F9epCMpMC4m3CD3P7BooxL9V2Ukccwx2w5OZFQjITVGGtl6o60axNiceT7IDxSgWQkLSLquW9voAIFvWC0JQk%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 6702825,
-            "title": "热议丨开团秒跟？知乎网友组队「攻打」哥德巴赫猜想",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDM4MDExNQ==&mid=2832659208&idx=1&sn=fd2bbf600bfda7b7efd54877f437f3fa",
-            "source": "知乎日报",
-            "published_at": "2026-11-28T12:19:00.000Z",
+            "id": 6714677,
+            "title": "字节三个男人，盘出两张豆包脸",
+            "url": "https://www.tmtpost.com/8221798.html",
+            "source": "钛媒体：引领未来商业与生活新知",
+            "published_at": "2026-11-29T08:08:43.000Z",
             "score": null,
-            "summary": "11 月 20 日，数学家 Levent Alpöge，以及他的 AI 合作者 Claude 共同证明了「黎曼猜想」。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=7c533a96&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FkrSqjDRWFlGK4XMiaKaZCnt4dDwv7IJzGQadYMNvRyFLOlyoib1E3ribdZaMibiauicB75qpicBIkPYxD7PxJjPfdCkyCU4KibjwNJVpG4mN3BHpFhc%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "文 | 木禾商业财经，作者&nbsp;I&nbsp;龚正，编辑&nbsp;I&nbsp;杨晶",
+            "cover": "https://images.tmtpost.com/uploads/images/wx/2026/11/20261129122237920236.jpg"
           },
           {
-            "id": 6702354,
-            "title": "余承东：我们电池用料太狠成本高的一塌糊涂，导致干不过别人，有时候还亏损；小米汽车世界模型2.0正式发布丨汽车交通日报",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650898464&idx=2&sn=73e7ff893da2640281e797449feeea67",
-            "source": "创业邦",
-            "published_at": "2026-11-28T10:40:00.000Z",
+            "id": 6712629,
+            "title": "Gemini 4 三款模型怎么选？Hydrogen / Neon / Carbon 3 轮实测（附选型对照表）",
+            "url": "https://mingnify.com/zh/blog/p/gemini-four-model-comparison/",
+            "source": "明立非|Mingnify的博客",
+            "published_at": "2026-11-29T08:00:00.000Z",
             "score": null,
-            "summary": "1.【蔚来李斌：吉利汽车已经在规划和开发相关换电车型】蔚来创始人、董事长、CEO 李斌在 2026 广州车展上接受每日经济新闻采访时透露，吉利汽车已经在规划和开发相关换电车型。面对换电业务开放合作话题，李斌直言，蔚来现在的换电业务是有限“开放”。“对蔚来来说，建设换电网络并不是加入的企业越多越好，因为我们还是要为用户提供相比其他换电网络更好的体验。”李斌解释称。（每日经济新闻）",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=db4fb91d&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FcYfMwRADOvrK8E1wZt3cdjYurH3cBibflQkO0muSM25icZnLRfjmpzSkib2hLOEbt5zyNKJFHpiaSECo7CN5Pbl76scy8hOaGKObzsyVP3kiaCXM%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 6701380,
-            "title": "北师大教授张江：AI最难跨越的一步，是建立自我模型",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzUyMDQ5NzI5Mg==&mid=2247617283&idx=1&sn=72490b78074384515ed10098daa3144c",
-            "source": "混沌学园",
-            "published_at": "2026-11-28T10:00:00.000Z",
-            "score": null,
-            "summary": "有记者曾经问霍金：这一生有什么是真正打动过你的？霍金的回答是：“遥远的相似性”。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=0654a0da&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FNyLOp540WlI8I5HAx5wrhwYAWEYZHIKjqCHZR1Q52ez4m6OHLdbNvbPxSWDTtWvON9LibHJ1PkSSsnAUerSIMlcOnqGPj2ViatlpGiczFt4zbI%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 6703244,
-            "title": "Anthropic 内部使用 Claude 的总计算量约占全球使用量的 1/3，",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650457772&idx=1&sn=6c00b24de89e375cd2e58e4757c2d3d6",
-            "source": "AINLP",
-            "published_at": "2026-11-28T08:53:00.000Z",
-            "score": null,
-            "summary": "Anthropic 内部使用 Claude 的总计算量约占全球使用量的 1/3，",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=d846ad9a&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FQsOstc0fpvmTvBOxg3rJJmJOVMtRrujlKNzVAn6juibAaIlfgavlRcOrIf28sicZcOeZ5hVV6nOQRTHWM5WC2UOdsA3dgDVDiaficicicAtX35rDM%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 6700758,
-            "title": "对话宾大黄治：从自动化跨界医学，他想让AI破译病理组织的隐秘语言",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzA3NTIyODUzNA==&mid=2649809348&idx=1&sn=31cb680efc4dbed90237d98ace23a0c7",
-            "source": "DeepTech深科技",
-            "published_at": "2026-11-28T08:26:00.000Z",
-            "score": null,
-            "summary": "作为揭示疾病本质的“金标准”，读懂这种语言往往关乎生死。自 1998 年以来，美国 FDA 批准的新型抗癌药中，超过三分之一与伴随诊断密切相关。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=79c8c20d&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FLKiae5wcu5yict0wETvCGibvwK39FcAzUiaFicUvXlu2cQv4EgJA597D4QrI0122Tug5XRVIGGjcfeODUL2RqE3rdsicuO1j50EQumubTUluyg5QI%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "最近谷歌接连发布了好几款 Gemini 4 模型，讨论和好评都挺多。可真轮到自己用，Hydrogen（氢）、Neon（氖）、Carbon（碳），还有 Argon（氩），一排全是化学元素名。光看名字分不清它们有什么区别。手上有个任务，到底该选哪一个？",
+            "cover": "https://raw.githubusercontent.com/mingnify/gallery/main/images/file-20261129004624478_1795942776248.webp"
           }
         ]
       },
@@ -337,122 +347,112 @@
         "desc": "未命中任何栏目关键词的入选内容",
         "items": [
           {
-            "id": 6698671,
-            "title": "黄仁勋回来了，英伟达的信用担保风险还在",
-            "url": "https://www.huxiu.com/article/4909138.html?f=rss",
-            "source": "虎嗅",
-            "published_at": "2026-11-28T03:20:51.000Z",
-            "score": 74,
-            "summary": "英伟达担保上限已达1180亿美元（其中1050亿集中在软银SB Energy俄亥俄项目），CoreWeave五年期CDS单日飙至15.34%创历史纪录。对AI基础设施从业者：你的算力扩张可能系于英伟达的信用背书，一旦AI需求降温触发连锁违约，融资链断裂将直接卡住下一轮芯片采购。",
+            "id": 6711897,
+            "title": "[分享创造] Yi (易)：简易、变易、不易——和 AI 一起从零实现的 Windows x64 原生自举编译器（170KB，字节级不动点）",
+            "url": "https://www.v2ex.com/t/1260699#reply3",
+            "source": "V2EX",
+            "published_at": "2026-11-29T05:28:57.000Z",
+            "score": 68,
+            "summary": "作者用 AI 为主力代码生成，自己定方向与审测试，做出一个 4,631 行的 Windows x64 自举编译器 Yi：内置 x64 汇编器与 PE32+ 写入器，孵化出的 170 KB yi.exe 零外部依赖（无需 GCC/MSVC/LLVM/SDK/NASM/Python），自编译 12 次中位数 ~104 ms，且 GitHub Actions 全新机器产出的 SHA-256 与本机一字节",
             "cover": null
           },
           {
-            "id": 6703639,
-            "title": "再刷多个耻辱纪录！曼联？咪鸠一样……",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651023419&idx=1&sn=591d4c8fd54e66e334e2b02266fb146f",
-            "source": "五星体育",
-            "published_at": "2026-11-28T22:00:00.000Z",
-            "score": null,
-            "summary": "北京时间11月29日凌晨，2026-27赛季英格兰足球超级联赛第12轮结束一场较量，曼联坐镇老特拉福德球场以0比4不敌布伦特福德。这是曼联历史第一次连续10场英超联赛未尝胜绩。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=466a8d73&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2F1ng8ORrqzefUqjBerwXM4ZlsgSzP12TLOvqVop3SIibnVkecwvhkAIITzaicxUdebJ2hKhDVzYxBMjX8mItKE8qqaOAek8OD8iaLdYCMrugmibo%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 6710397,
-            "title": "30岁后悄悄流失，80岁可能掉一半！这种东西趁早攒起来，比攒钱管用",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzA3MjAzMDMwMg==&mid=2654602212&idx=1&sn=b3f6ee8d2d0b69bed003868c0e1ef936",
+            "id": 6723584,
+            "title": "免疫力长期低下，癌症风险会升高！记住“3做2不做”，帮你增强免疫力",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA3MjAzMDMwMg==&mid=2654602270&idx=1&sn=ca9d95f4199d3294d492f0b0b8107984",
             "source": "CCTV生活圈",
-            "published_at": "2026-11-28T22:00:00.000Z",
+            "published_at": "2026-11-29T22:00:00.000Z",
             "score": null,
-            "summary": "相关研究显示，30岁以后，肌肉含量大约每10年下降6%；50岁后流失加快，每年下降1%到2%；到60岁，肌肉总量总体可下降约30%；若不加干预，到80岁左右，肌肉含量下降甚至可能超过一半。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=511044a8&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FHDvbibrBuRgcElyZj1V7VHnCqNmDEaJdzOVyls2XkkCwCWHcYhD8tL9d7SKiaHibiawrn8xP9kJkyS2fDxLA40tf7A3FPdBFlG8A52Uod9Cia0ibU%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "鸡蛋含有人体必需的多种氨基酸，且氨基酸比例与人体需求高度匹配，是接近理想状态的优质蛋白质来源。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=417a7738&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FHDvbibrBuRgeJuk4xpAhW1aWoEzeqpZp6CHmBibSLWkafacvkOEE8KoD7naWm4YmA5ibMKjeUvgBNqrKvj693UdeiaJibxgp5w8l6stKToC66Xxo%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 6710398,
-            "title": "它是冬季“小人参”，生吃熟吃效果不同，你吃对了吗？",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzA3MjAzMDMwMg==&mid=2654602212&idx=2&sn=20be9cabbbead6b29d22c79abfdd392e",
+            "id": 6723585,
+            "title": "红枣虽好，但这3类人要少吃",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA3MjAzMDMwMg==&mid=2654602270&idx=2&sn=e926c227b744878bcd7f8b369dbe061e",
             "source": "CCTV生活圈",
-            "published_at": "2026-11-28T22:00:00.000Z",
+            "published_at": "2026-11-29T22:00:00.000Z",
             "score": null,
-            "summary": "生吃白萝卜有助于清热生津、清肺化痰，适合体内有热的人，如咽喉干痛、风热咳嗽、痰黄黏稠，或容易上火、口苦、积食有内热者。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=c2b9e9a3&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FHDvbibrBuRgeFyFfdVy9q8Z7vP9Vy5zbAbIauRT1MlW7aRILWgnLeBazNRLdLVxODmN8icZPe6NxYDrfInYDb3j1nY5nKwJgUL5oic7nXSSyMk%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "圈友您好，红枣含糖量较高，食用后可能会使糖尿病患者血糖升高，不利于血糖控制。因此，血糖高的人不宜多吃红枣。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=403f7f0f&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FHDvbibrBuRgedKGrP40oGutq0TWybInFrlRUYZqQiaFyww4xVMPZU3sX0OFTkWH1cJVSiauOKqZSCxESjB5mXkLdsmYM7a47iboqLW6lyoq5bJ8%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 6703532,
-            "title": "The important iCloud security settings you should be using",
-            "url": "https://www.engadget.com/2326056/icloud-security-settings-most-important-use/",
+            "id": 6715735,
+            "title": "191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招",
+            "url": "https://www.xiaoyuzhoufm.com/episode/6b0ca19f37f8a4a2184d1be0",
+            "source": "晚点聊 LateTalk",
+            "published_at": "2026-11-29T22:00:00.000Z",
+            "score": null,
+            "summary": "这是一轮密集的三连招：扩大投资限制、审查远程高端算力、收紧芯片代工。一管钱，二管算力。",
+            "cover": "https://img.pagehost.cn/autoupload/heipn/20260902/CzNX/1412X292/11.png"
+          },
+          {
+            "id": 6715598,
+            "title": "This important Apple Mail security setting makes you harder to track",
+            "url": "https://www.engadget.com/2326749/important-apple-mail-security-setting-harder-to-track/",
             "source": "Engadget",
-            "published_at": "2026-11-28T22:00:00.000Z",
+            "published_at": "2026-11-29T22:00:00.000Z",
             "score": null,
-            "summary": "iCloud is the key to your digital life, if you&#39;re an Apple user. Here's how to make sure only you can use it.",
-            "cover": "https://www.engadget.com/img/gallery/the-important-icloud-security-settings-you-should-be-using/intro-1795196347.jpg"
+            "summary": "It hides your IP address and privately accesses remote content.",
+            "cover": "https://www.engadget.com/img/gallery/this-important-apple-mail-security-setting-makes-you-harder-to-track/intro-1795540302.jpg"
           },
           {
-            "id": 6703524,
-            "title": "来了！新闻早班车",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667047912&idx=1&sn=0e5354bf9b6915a4e3738b7d52673bc7",
-            "source": "人民日报",
-            "published_at": "2026-11-28T21:55:00.000Z",
+            "id": 6715477,
+            "title": "Microsoft Deprecates Its Telnet App in Windows",
+            "url": "https://tech.slashdot.org/story/26/11/29/1231234/microsoft-deprecates-its-telnet-app-in-windows?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+            "source": "Slashdot",
+            "published_at": "2026-11-29T22:00:00.000Z",
             "score": null,
-            "summary": "最新数据显示，今年1—10月，工程机械行业的代表产品挖掘机累计销售234499台，同比增长22%。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=f3f625a9&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FQaRWjMxooXscG4fV8VWoicIIVicry5U0EH0DWZibPfDWF4kNjoZx2LicwTUaYJMt48kBncnFVLsIvT3C3fOVsQZaRDbrhxibEtZcQ0IC3JWicPyZw%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "Microsoft has announced the deprecation of telnet.exe, its telnet client in Windows, reports BetaNews. They report that Microsoft will stop any active development on the decades-old tool, and it will ",
+            "cover": "https://a.fsdn.com/sd/twitter_icon_large.png"
           },
           {
-            "id": 6703533,
-            "title": "The risks of using alcohol wipes on your laptop screen",
-            "url": "https://www.engadget.com/2326053/using-alcohol-wipes-on-laptop-screen-risks/",
-            "source": "Engadget",
-            "published_at": "2026-11-28T21:45:00.000Z",
+            "id": 6715481,
+            "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+            "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+            "source": "TechCrunch",
+            "published_at": "2026-11-29T21:54:57.000Z",
             "score": null,
-            "summary": "Fingerprints on your laptop screen are a pain to clean. Before you reach for an alcohol wipe, see what the top laptop makers recommend and what to avoid.",
-            "cover": "https://www.engadget.com/img/gallery/the-risks-of-using-alcohol-wipes-on-your-laptop-screen/intro-1795107971.jpg"
+            "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+            "cover": null
           },
           {
-            "id": 6703525,
-            "title": "早啊！新闻来了〔2026.11.29〕",
-            "url": "https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2657993898&idx=1&sn=4439beec7697e6e15634150caa6b581b",
+            "id": 6716196,
+            "title": "早啊！新闻来了〔2026.11.30〕",
+            "url": "https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2657994158&idx=1&sn=ebb89a0dee31b1f3e7a193a7b519d97c",
             "source": "央视新闻",
-            "published_at": "2026-11-28T21:38:00.000Z",
+            "published_at": "2026-11-29T21:48:00.000Z",
             "score": null,
-            "summary": "11月28日，神舟二十三号和神舟二十四号航天员进行交接仪式，移交了中国空间站的钥匙。根据任务计划安排，首名外籍航天员穆罕默德·齐尚·阿里将乘坐神舟二十三号飞船返回，航天员朱杨柱将留轨完成一年期在轨驻留试验，与指令长汤洪波、航天员武毅共同执行神舟二十四号载人飞行任务。详情",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=45917985&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FJPu5lvAD1XGrsNa3nw6hwc9zcVMSPgyCEIBEorY6e3Mt0WJ8FaFtCBuDwQlLwx9ibxLoR3UicCA9Q9eGNV8W9ks3TM30PZTOl4kB8HkKPIvIQ%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "11月30日至12月5日，联合国教科文组织保护非物质文化遗产政府间委员会第21届常会（非遗大会）即将在福建厦门举办，大会将审议“中餐”等64项非遗申报，这也是大会首次在我国举办。主播说联播",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=814a7005&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FJPu5lvAD1XFUiaxztK0SVwkHIgYKqC4sgx4r8O2sjicUHrkjbn8kiaopqEFgkNZg6GG8MnbVJKC5uv70O2jjhPVJYssnyW70xpYm1LnVzibXYdY%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 6703433,
-            "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
-            "url": "https://www.wired.com/story/peak-design-black-friday-11-28-2026/",
-            "source": "Wired",
-            "published_at": "2026-11-28T21:30:00.000Z",
+            "id": 6715862,
+            "title": "欢迎返回地球家园！",
+            "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NjcwMzI1Mg==&mid=2247947763&idx=1&sn=03cc1cf1bf31faf12102f4da0f0d63d3",
+            "source": "央广网",
+            "published_at": "2026-11-29T21:45:00.000Z",
             "score": null,
-            "summary": "For Black Friday, Shop.com has deals on WIRED-tested favorites, including an expandable carry-on, a camera backpack that doubles as a laptop bag, and stretchy mesh packing cubes.",
-            "cover": null
-          },
-          {
-            "id": 6703382,
-            "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-            "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News — Science",
-            "published_at": "2026-11-28T21:24:22.000Z",
-            "score": null,
-            "summary": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
-            "cover": null
+            "summary": "央广网 2026-11-30 05:45 北京 今天航天员张志远、黎家盈穆罕默德·齐尚·阿里搭乘神舟二十三号载人飞船返回地球刚刚神舟二十三号载人飞船返回舱在东风着陆场成功着陆返回过程中飞船掠过天际丝路古遗址与返回舱交相辉映欢迎返回地球家园！来源：央广网综合央视新闻客户端本期编辑：王志瑶 跳转微信打开",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=685accde&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FeT2Hxs8JQmPYgQ8KiavdKvGMibwRLlAIBibdYTz8fX1CzqiaW1wLib3IvBJXxS2TUt5E9hV5s01q8nv5icSqlQ9gKUUBnGk6zgxcFGUoOoAxh1a8g%2F0%3Fwx_fmt%3Djpeg"
           }
         ]
       }
     ],
     "stats": {
       "schemaVersion": 1,
-      "candidates": 356,
-      "articles": 356,
+      "candidates": 346,
+      "articles": 346,
       "sections": 4,
       "prescreen": {
         "cap": 2,
-        "pool": 2744,
+        "pool": 2721,
         "poolSources": 243,
-        "kept": 386,
+        "kept": 383,
         "keptSources": 243
       },
       "totalItems": 41
     }
   },
-  "generated_at": "2026-11-29T09:18:05.414Z"
+  "generated_at": "2026-11-30T10:29:00.241Z"
 }
