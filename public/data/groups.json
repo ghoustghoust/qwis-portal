@@ -47,7 +47,7 @@
       "kind": "article",
       "name": "国际科技",
       "sort": 7,
-      "source_count": 5
+      "source_count": 6
     },
     {
       "id": 8,
@@ -117,14 +117,14 @@
       "kind": "article",
       "name": "人工智能",
       "sort": 18,
-      "source_count": 87
+      "source_count": 88
     },
     {
       "id": 19,
       "kind": "article",
       "name": "编程技术",
       "sort": 19,
-      "source_count": 70
+      "source_count": 69
     },
     {
       "id": 20,
@@ -138,14 +138,14 @@
       "kind": "article",
       "name": "生活方式与文化",
       "sort": 21,
-      "source_count": 17
+      "source_count": 18
     },
     {
       "id": 22,
       "kind": "article",
       "name": "商业科技",
       "sort": 22,
-      "source_count": 36
+      "source_count": 38
     },
     {
       "id": 23,
@@ -180,7 +180,7 @@
       "kind": "article",
       "name": "X 推文",
       "sort": 26,
-      "source_count": 68
+      "source_count": 64
     },
     {
       "id": 27,
@@ -232,5 +232,5 @@
       "source_count": 5
     }
   ],
-  "generated_at": "2026-12-01T17:59:59.427Z"
+  "generated_at": "2026-12-02T23:17:58.762Z"
 }
