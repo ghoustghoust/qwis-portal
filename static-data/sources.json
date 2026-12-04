@@ -365,20 +365,6 @@
       "fail_count": 0
     },
     {
-      "id": 706,
-      "type": "x",
-      "name": "AI Will(@FinanceYF5)",
-      "url": "https://api.xgo.ing/rss/user/aa74321087f9405a872fd9a76b743bf8",
-      "avatar": "https://pbs.twimg.com/profile_images/1896818103016935424/ucw3T2uW_normal.jpg",
-      "group_id": 18,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 707,
       "type": "x",
       "name": "AI at Meta(@AIatMeta)",
@@ -735,20 +721,6 @@
       "url": "https://aws.amazon.com/blogs/aws/feed/",
       "avatar": "https://aws.amazon.com/favicon.ico",
       "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 716,
-      "type": "x",
-      "name": "Aadit Sheth(@aaditsh)",
-      "url": "https://api.xgo.ing/rss/user/179bcc4b8e5d4274b6e9e935f9fd4434",
-      "avatar": "https://pbs.twimg.com/profile_images/1989274279947694081/ggQkOhbP_normal.jpg",
-      "group_id": 30,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -3641,20 +3613,6 @@
       "fail_count": 0
     },
     {
-      "id": 865,
-      "type": "x",
-      "name": "Julien Chaumond(@julien_c)",
-      "url": "https://api.xgo.ing/rss/user/44d9fa384087448a94d3c8595f8d535e",
-      "avatar": "https://pbs.twimg.com/profile_images/1108502565925326850/zPsBf2BI_normal.png",
-      "group_id": 30,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 866,
       "type": "rss",
       "name": "JustZht's EchoChamber",
@@ -5965,20 +5923,6 @@
       "fail_count": 0
     },
     {
-      "id": 990,
-      "type": "x",
-      "name": "Replit ⠕(@Replit)",
-      "url": "https://api.xgo.ing/rss/user/613f859e4bc440c5a28f40732840f5cf",
-      "avatar": "https://pbs.twimg.com/profile_images/2092066596915466240/TwZ32AYK_normal.jpg",
-      "group_id": 30,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 991,
       "type": "rss",
       "name": "Reply All",
@@ -7729,20 +7673,6 @@
       "fail_count": 0
     },
     {
-      "id": 1084,
-      "type": "rss",
-      "name": "World",
-      "url": "https://feeds.washingtonpost.com/rss/world",
-      "avatar": null,
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 1085,
       "type": "rss",
       "name": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
@@ -8079,48 +8009,6 @@
       "fail_count": 0
     },
     {
-      "id": 1107,
-      "type": "rss",
-      "name": "cs.CL updates on arXiv.org",
-      "url": "https://export.arxiv.org/rss/cs.CL",
-      "avatar": "https://export.arxiv.org/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1108,
-      "type": "rss",
-      "name": "cs.CV updates on arXiv.org",
-      "url": "https://export.arxiv.org/rss/cs.CV",
-      "avatar": "https://export.arxiv.org/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1109,
-      "type": "rss",
-      "name": "cs.LG updates on arXiv.org",
-      "url": "https://export.arxiv.org/rss/cs.LG",
-      "avatar": "https://export.arxiv.org/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 155,
       "type": "rss",
       "name": "dbaplus社群",
@@ -8182,6 +8070,20 @@
       "name": "distjr_的博客",
       "url": "https://blog.distjr.top/atom.xml",
       "avatar": null,
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1114,
+      "type": "rss",
+      "name": "eLife: latest articles",
+      "url": "https://elifesciences.org/rss/recent.xml",
+      "avatar": "https://elifesciences.org/favicon.ico",
       "group_id": null,
       "spotlight": 0,
       "muted": 0,
@@ -8561,20 +8463,6 @@
       "url": "https://oldj.net/feed",
       "avatar": "https://oldj.net/favicon.ico",
       "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1137,
-      "type": "x",
-      "name": "ollama(@ollama)",
-      "url": "https://api.xgo.ing/rss/user/6326c63a2dfa445bbde88bea0c3112c2",
-      "avatar": "https://pbs.twimg.com/profile_images/2045273960666071040/rCjCIwiC_normal.jpg",
-      "group_id": 30,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -9031,20 +8919,6 @@
       "fail_count": 0
     },
     {
-      "id": 1154,
-      "type": "rss",
-      "name": "专享生活",
-      "url": "https://zhjwork.online/feed",
-      "avatar": "https://zhjwork.online/favicon.ico",
-      "group_id": 21,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 281,
       "type": "rss",
       "name": "世界银行",
@@ -9302,20 +9176,6 @@
       "name": "乱翻书",
       "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/61358d971c5d56efe5bcb5d2",
       "avatar": "https://image.xyzcdn.net/FqqQkG2Api63iYHz38DWlnFdR-1y.jpg@small",
-      "group_id": 21,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1161,
-      "type": "rss",
-      "name": "乱翻书",
-      "url": "https://feed.xyzfm.space/yxuruh3f9mc4",
-      "avatar": "https://image.xyzcdn.net/FqqQkG2Api63iYHz38DWlnFdR-1y.jpg",
       "group_id": 21,
       "spotlight": 0,
       "muted": 0,
@@ -11726,20 +11586,6 @@
       "avatar": "https://image.xyzcdn.net/Fnuyt9PQDQx0I0wlErG3ZHcW9Gpu.png@small",
       "group_id": 22,
       "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1223,
-      "type": "rss",
-      "name": "张小珺商业访谈录",
-      "url": "https://feed.xyzfm.space/dk4yh3pkpjp3",
-      "avatar": "https://image.xyzcdn.net/Fnuyt9PQDQx0I0wlErG3ZHcW9Gpu.png",
-      "group_id": 22,
-      "spotlight": 1,
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
@@ -16913,5 +16759,5 @@
       "fail_count": 0
     }
   ],
-  "generated_at": "2026-12-02T23:17:58.654Z"
+  "generated_at": "2026-12-04T02:29:15.173Z"
 }

@@ -1,7 +1,7 @@
 {
   "report": {
-    "id": 203,
-    "generated_at": "2026-12-02T22:39:35.614Z",
+    "id": 206,
+    "generated_at": "2026-12-04T01:57:07.938Z",
     "window_hours": 30,
     "sections": [
       {
@@ -9,14 +9,14 @@
         "desc": "新公开的课程、训练营与社群招募",
         "items": [
           {
-            "id": 6751431,
-            "title": "腾讯阿里字节，又在新赛道卷打起来了",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651935643&idx=1&sn=0a3d84fba2f010c85200a2e274f15057",
-            "source": "人人都是产品经理",
-            "published_at": "2026-12-02T04:42:00.000Z",
+            "id": 6766526,
+            "title": "“饿了要吃饭”都得教很多遍，他们真的还需要一份工作吗？",
+            "url": "https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&mid=2652384636&idx=1&sn=8d09f73876d1b5a06a84b8d484f3f413",
+            "source": "果壳",
+            "published_at": "2026-12-03T08:00:00.000Z",
             "score": null,
-            "summary": "11月24日，字节跳动旗下个人AI助理「小豆」开启公测；11月27日，腾讯元宝旗下个人AI助理「小元」开始招募体验官；11月30日，字节旗下个人开发助理「TRAE宝」升级至2.0。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=4a2437c2&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FibEdImMv0CQEvic9icM1d6ZPWYfupD8VfvrRNkdvJmYz5THmic9D1XxJSLHFkWo4ul0sQ2HX7yXEMKumIfZDx078YRDHNgkZVcJHRDia5ibTnbnyY%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "“我的人生至暗时刻就是，2025年我们培训了百十来号人，最终送出去上岗的心青年，只有3个。”曲卓说完，又自嘲道：“惨痛吧，我都有点更年期的症状了。”",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=9509d9fe&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FvXUelfKjHMhY393ztqqCl1mEPI6HVaJb8w6TLstIWiaFuQO4GUTwMvmR1icMtkrFibTaMObq0qibvjSAibRicyGR1EgvEpvIaAQ3NVwenPyNX6NUQ%2F0%3Fwx_fmt%3Djpeg"
           }
         ]
       },
@@ -25,154 +25,154 @@
         "desc": "标了重点的来源,内容全部进此栏",
         "items": [
           {
-            "id": 6746607,
-            "title": "Anthropic seemed poised to end privacy — then its research dropped",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-            "source": "The Verge",
-            "published_at": "2026-12-01T21:07:43.000Z",
-            "score": 68,
-            "summary": "Anthropic研究发现AI并未破解2048-bit RSA，但内部模型已能识别后量子加密算法的潜在漏洞。此前业界恐慌的'互联网加密终结论'是误读，真正的风险在后量子迁移窗口期可能比预期更紧迫。",
-            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS505_QUANTUM_COMPUTING_A.jpg?quality=90&strip=all&crop=0,0,100,100"
-          },
-          {
-            "id": 6762538,
-            "title": "After a year of tinkering, my factory is finally running smoothly",
-            "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+            "id": 6771279,
+            "title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
+            "url": "https://github.com/veniallc/cell-llm",
             "source": "Hacker News 首页",
-            "published_at": "2026-12-02T21:52:43.000Z",
-            "score": null,
-            "summary": "Article URL: https://twitter.com/Steve_Yegge/status/2127977854944288923",
+            "published_at": "2026-12-03T20:25:15.000Z",
+            "score": 81,
+            "summary": "作者在2006年PS3的Cell Broadband Engine上用纯C写了零依赖bare-metal LLM推理引擎，实测150.7 tok/s，性能达llama.cpp的137倍。这个项目证明了针对特定硬件做深度定制可以带来数量级的性能飞跃，对游戏开发者和嵌入式AI工程师有参考意义。",
             "cover": null
           },
           {
-            "id": 6762539,
-            "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-            "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-            "source": "Hacker News 首页",
-            "published_at": "2026-12-02T21:26:00.000Z",
+            "id": 6764229,
+            "title": "从人工智能代理原型到产品：构建AWS DevOps代理的经验教训",
+            "url": "https://www.infoq.cn/article/YrG0wvTCH33V3hASkDkl",
+            "source": "InfoQ 推荐",
+            "published_at": "2026-12-03T02:12:10.000Z",
+            "score": 77,
+            "summary": "AWS在re:Invent 2025发布DevOps Agent，并首次披露了从LLM原型到生产级产品的5个关键机制：评估体系（用Given-When-Then模式写测试用例）、轨迹可视化工具、本地失败重跑的反馈闭环、定义成功标准避免确认偏见、定期审阅生产样本。作者用一个真实案例说明——在EKS集群上注入IAM权限丢失故障，验证代理能否正确定位S3写入失败的根因。",
+            "cover": "https://static001.infoq.cn/resource/image/f8/b5/f82ac6d785fac21011a0845d100afeb5.png"
+          },
+          {
+            "id": 6764230,
+            "title": "用 AI 编写健康度高的代码，降低 Token 开销",
+            "url": "https://www.infoq.cn/article/XoVAmiWu0bajbztE2pom",
+            "source": "InfoQ 推荐",
+            "published_at": "2026-12-03T02:00:00.000Z",
+            "score": 75,
+            "summary": "哥本哈根GOTO大会上，Adam Tornhill指出：AI智能体虽能提速2-3倍，但两个月后因代码复杂度飙升，收益被完全抵消；健康代码库门槛是9.5（普通库仅5.15），达到后可使修复率从50%跃升至90-100%，并减少40-45%的Token消耗。",
+            "cover": "https://static001.infoq.cn/resource/image/91/bb/9168294138e2c8261bee629a439b76bb.jpg"
+          },
+          {
+            "id": 6777157,
+            "title": "Changing a footer is easy to undo. Combining two database columns can destroy information.\r\n\r\n@kentcdo...",
+            "url": "https://x.com/aiDotEngineer/status/2128610226085781699",
+            "source": "AI Engineer(@aiDotEngineer)",
+            "published_at": "2026-12-03T22:00:00.000Z",
             "score": null,
-            "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+            "summary": "Changing a footer is easy to undo. Combining two database columns can destroy information.@kentcdodds uses that distinction to help decide what his agents may merge without him.From yesterday&#39;s Co",
             "cover": null
           },
           {
-            "id": 6762471,
-            "title": "We’re expanding our partnership with @Salesforce. \r\n\r\nThe enhanced Salesforce plugin brings sales, mar...",
-            "url": "https://x.com/OpenAI/status/2128235894683648028",
-            "source": "OpenAI(@OpenAI)",
-            "published_at": "2026-12-02T21:12:32.000Z",
-            "score": null,
-            "summary": "We’re expanding our partnership with @Salesforce. The enhanced Salesforce plugin brings sales, marketing and revenue operations workflows to ChatGPT and dots, our proactive agents. Teams can delegate ",
-            "cover": null
-          },
-          {
-            "id": 6762303,
-            "title": "Hezbollah’s unprecedented legal challenge fuelling supporter protests",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/hezbollahs-unprecedented-legal-challenge-fuelling-supporter-protests?traffic_source=rss",
-            "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-            "published_at": "2026-12-02T21:10:57.000Z",
-            "score": null,
-            "summary": "Hezbollah supporters took to Beirut&#039;s streets for a second consecutive day",
-            "cover": null
-          },
-          {
-            "id": 6762105,
-            "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
-            "url": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
+            "id": 6776684,
+            "title": "9 big moments from Jensen Huang’s hearing",
+            "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
             "source": "The Verge",
-            "published_at": "2026-12-02T21:00:00.000Z",
+            "published_at": "2026-12-03T21:47:18.000Z",
             "score": null,
-            "summary": "Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, wate",
-            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268504_Cricut_Joy_2_SVasani_0003.jpg?quality=90&strip=all&crop=0,0,100,100"
+            "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questione",
+            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100"
           },
           {
-            "id": 6762446,
-            "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
-            "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+            "id": 6776991,
+            "title": "Short on time this week? Here’s the AI news worth knowing from Data Points, our twice weekly AI news...",
+            "url": "https://x.com/DeepLearningAI/status/2128606816242225659",
+            "source": "DeepLearning.AI(@DeepLearningAI)",
+            "published_at": "2026-12-03T21:46:27.000Z",
+            "score": null,
+            "summary": "Short on time this week? Here’s the AI news worth knowing from Data Points, our twice weekly AI newsletter- Amazon Ergo: open weights, 1.1T params, 55B active. Second only to Kimi among open models on",
+            "cover": null
+          },
+          {
+            "id": 6777922,
+            "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
+            "url": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
+            "source": "Hacker News 首页",
+            "published_at": "2026-12-03T21:45:42.000Z",
+            "score": null,
+            "summary": "Article URL: https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
+            "cover": null
+          },
+          {
+            "id": 6776909,
+            "title": "Tech is on high alert over encryption threats—here’s what you need to know",
+            "url": "https://www.scientificamerican.com/article/tech-is-on-high-alert-over-encryption-threats-heres-what-you-need-to-know/",
+            "source": "Scientific American Content: Global",
+            "published_at": "2026-12-03T21:38:00.000Z",
+            "score": null,
+            "summary": "On Wednesday the NSA and tech giants said that organizations need to immediately upgrade their encryption systems to new quantum-proof techniques",
+            "cover": null
+          },
+          {
+            "id": 6776685,
+            "title": "Congress to Jensen: Seriously?",
+            "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+            "source": "The Verge",
+            "published_at": "2026-12-03T21:36:56.000Z",
+            "score": null,
+            "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the m",
+            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307444562.jpg?quality=90&strip=all&crop=0,0,100,100"
+          },
+          {
+            "id": 6775037,
+            "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+            "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News — News",
-            "published_at": "2026-12-02T20:42:41.000Z",
+            "published_at": "2026-12-03T21:35:35.000Z",
             "score": null,
-            "summary": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
+            "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
             "cover": null
           },
           {
-            "id": 6762024,
-            "title": "submit questions here https://t.co/MaOv8N1TJM",
-            "url": "https://x.com/midjourney/status/2128223680409092593",
-            "source": "Midjourney(@midjourney)",
-            "published_at": "2026-12-02T20:24:00.000Z",
+            "id": 6777558,
+            "title": "早知天下事〔2026.12.04〕",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650254078&idx=1&sn=1537fa311ce6ed9c979510aeb5077974",
+            "source": "新华社",
+            "published_at": "2026-12-03T21:30:00.000Z",
             "score": null,
-            "summary": "submit questions here midjourneyofficehours.onrender.com/room/0121b329💬0🔄0❤️1👀817⚡ Powered by xgo.ing",
+            "summary": "12月3日，中老铁路开通运营5周年。外交部：让这条“黄金大通道”成为地区国家的发展路、幸福路、友谊路。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=9bc10dc8&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2F8qpyZOZGOITPic8U5AfGHcHpqtoYbDew44SBZEo2xRicW4WVlbtZv8ibCG9lX3kRmJfibRS7LxmGEicvZPf8iam64uPibwic1QlRhVic9BOTLe1k0Zrc%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 6776735,
+            "title": "Senators Rebuke Nvidia’s Huang in Combative 3-Hour Hearing",
+            "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
+            "source": "NYT &gt; Technology",
+            "published_at": "2026-12-03T21:28:17.000Z",
+            "score": null,
+            "summary": "In his first public accounting for revelations of an affair with a woman who has been linked to Chinese intelligence, Jensen Huang repeatedly stumbled under withering questioning.",
             "cover": null
           },
           {
-            "id": 6762025,
-            "title": "Midjourney Weekly Office Hours - 12/2 https://t.co/nRQt8AYVAE",
-            "url": "https://x.com/midjourney/status/2128220368372691199",
-            "source": "Midjourney(@midjourney)",
-            "published_at": "2026-12-02T20:10:50.000Z",
+            "id": 6776902,
+            "title": "50-vehicle pile-up in northern Italy leaves several people injured",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_50-vehicle-pile-up-in-northern-italy-injures-twelve-031226?traffic_source=rss",
+            "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+            "published_at": "2026-12-03T21:22:22.000Z",
             "score": null,
-            "summary": "Midjourney Weekly Office Hours - 12/2 x.com/i/spaces/1JQLO…💬7🔄0❤️9👀3542📊7⚡ Powered by xgo.ing",
+            "summary": "At least 50 vehicles have been involved in a pile up in northern Italy after a series of crashes on the same highway.",
             "cover": null
           },
           {
-            "id": 6761897,
-            "title": "The demand for frontier intelligence",
-            "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-            "source": "OpenAI Blog",
-            "published_at": "2026-12-02T20:00:00.000Z",
+            "id": 6775933,
+            "title": "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI...",
+            "url": "https://x.com/OpenAI/status/2128580034936087028",
+            "source": "OpenAI(@OpenAI)",
+            "published_at": "2026-12-03T20:00:02.000Z",
             "score": null,
-            "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-            "cover": null
+            "summary": "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities.Nonprofits can choose whichever AI tools best serve their work. OpenAI",
+            "cover": "https://pbs.twimg.com/profile_images/2036469575966138371/plvDgkl9_normal.jpg"
           },
           {
-            "id": 6762026,
-            "title": "Give your coding agent a complaints department.\r\n\r\n@kentcdodds has agents log what made a task painful...",
-            "url": "https://x.com/aiDotEngineer/status/2128217639432736955",
+            "id": 6776305,
+            "title": "An agent that can edit files also needs a way to be told no.\r\n\r\n@TejasKumar_ of @IBM builds a coding a...",
+            "url": "https://x.com/aiDotEngineer/status/2128580033476546982",
             "source": "AI Engineer(@aiDotEngineer)",
-            "published_at": "2026-12-02T20:00:00.000Z",
+            "published_at": "2026-12-03T20:00:01.000Z",
             "score": null,
-            "summary": "Give your coding agent a complaints department.@kentcdodds has agents log what made a task painful, then uses those friction logs to improve the codebase.Ship the feature. Fix the factory.Full Code Su",
-            "cover": "https://pbs.twimg.com/media/HYh4Hj2W4AAPk11.jpg"
-          },
-          {
-            "id": 6761993,
-            "title": "You asked, your dot is ready to answer (and work!)\r\n\r\nDots are now fully rolled out to Plus, Pro, Busi...",
-            "url": "https://x.com/ChatGPT/status/2128207254822519192",
-            "source": "ChatGPT(@ChatGPTapp)",
-            "published_at": "2026-12-02T19:18:44.000Z",
-            "score": null,
-            "summary": "You asked, your dot is ready to answer (and work!)Dots are now fully rolled out to Plus, Pro, Business, and Enterprise users worldwide.Your browser does not support the video tag.🔗 View on TwitterCha",
-            "cover": "https://pbs.twimg.com/profile_images/2081980424666935296/qU5G7mQg_normal.jpg"
-          },
-          {
-            "id": 6761997,
-            "title": "Install the plugin and try:\r\n\r\n“Upgrade my agent to use OpenAI's latest models and Responses API featu...",
-            "url": "https://x.com/OpenAIDevs/status/2128203669837595117",
-            "source": "OpenAI Developers(@OpenAIDevs)",
-            "published_at": "2026-12-02T19:04:29.000Z",
-            "score": null,
-            "summary": "Install the plugin and try:“Upgrade my agent to use OpenAI&#39;s latest models and Responses API features. Keep its existing tools working and benchmark the difference.”developers.openai.com/learn/dev",
-            "cover": null
-          },
-          {
-            "id": 6761998,
-            "title": "Eligible ChatGPT Pro subscribers and Business workspace owners can also claim free API credits in Se...",
-            "url": "https://x.com/OpenAIDevs/status/2128203657758019991",
-            "source": "OpenAI Developers(@OpenAIDevs)",
-            "published_at": "2026-12-02T19:04:26.000Z",
-            "score": null,
-            "summary": "Eligible ChatGPT Pro subscribers and Business workspace owners can also claim free API credits in Settings → Billing to build and experiment with OpenAI APIs.developers.openai.com/api/docs/guide…💬3🔄",
-            "cover": null
-          },
-          {
-            "id": 6761575,
-            "title": "What if every cell in a spreadsheet had its own agent?\r\n\r\n@akshat_b, CTO of @modal, explains how to ke...",
-            "url": "https://x.com/aiDotEngineer/status/2128194993076724113",
-            "source": "AI Engineer(@aiDotEngineer)",
-            "published_at": "2026-12-02T18:30:00.000Z",
-            "score": null,
-            "summary": "What if every cell in a spreadsheet had its own agent?@akshat_b, CTO of @modal, explains how to keep an agent&#39;s workspace around for days without paying for idle compute.Full talk from AI Engineer",
-            "cover": "https://pbs.twimg.com/media/HYjas89XEAAgtLi.jpg"
+            "summary": "An agent that can edit files also needs a way to be told no.@TejasKumar_ of @IBM builds a coding agent from an empty loop, then adds permission gates and spending limits.Full Code Summit workshop:yout",
+            "cover": "https://pbs.twimg.com/media/HYnnrBSXkAAmHu_.jpg"
           }
         ]
       },
@@ -181,154 +181,154 @@
         "desc": "模型、Agent 与工程链路的技术动向",
         "items": [
           {
-            "id": 6749182,
-            "title": "当 AI 帮人下单，货架开放权该由谁掌握？",
-            "url": "https://www.tmtpost.com/8225387.html",
-            "source": "钛媒体：引领未来商业与生活新知",
-            "published_at": "2026-12-02T04:53:00.000Z",
-            "score": 79,
-            "summary": "亚马逊正与Meta洽谈解除对AI智能体Muse的封锁，但搜索结果与广告分成是最大分歧。本文最关键的洞察是：2025年10月法院撤销Perplexity禁令一案确立了一个新原则——AI助手只是用户工具，访问主体是用户，这让亚马逊靠CFAA+robots.txt一刀切封禁AI智能体的旧套路失效了。广告体系的根基（关键词竞价）也被AI对话式Agent重构。",
-            "cover": "https://images.tmtpost.com/uploads/images/2026/12/48c3ba1c701863138291394ca7204bf4_1796185240.jpg"
-          },
-          {
-            "id": 6748316,
-            "title": "MiniMax等大模型算力需求回流，国产卡将迎来两年大考",
-            "url": "https://www.tmtpost.com/8224726.html",
-            "source": "钛媒体：引领未来商业与生活新知",
-            "published_at": "2026-12-02T02:00:00.000Z",
-            "score": 74,
-            "summary": "英伟达两周内在出口管制与合规两个层面收紧，迫使MiniMax取消约1.5亿美元B300订单、月之暗面测试华为/阿里芯片、米哈游加快适配华为。核心论点是：海外先进算力边际供给消失，推理率先可迁移到国产卡（智谱已用超10万张国产加速卡跑GLM-5.3-Flash推理），训练端仍靠堆卡弥补短板。国产集群承载前沿模型的能力已被验证，能否接住增量取决于HBM供给与先进制程产能。",
-            "cover": "https://images.tmtpost.com/uploads/images/2023/tkrss/23r4t35wethsff3.png"
-          },
-          {
-            "id": 6750735,
-            "title": "四家物理AI公司密集融资，资本在赌“第二个任务不用再从零学”",
-            "url": "https://www.huxiu.com/article/4910275.html?f=rss",
-            "source": "虎嗅",
-            "published_at": "2026-12-02T09:13:44.000Z",
-            "score": 69,
-            "summary": "物理AI一级市场融资从2025年23起暴增至2026年100+起，但10月单月骤降至5起，钱没离开赛道而是在找落点。文章拆解四家公司：章鱼动力累计融资近10亿，SYNWorld在LIBERO-Plus达87.78%成功率；RhOS由蚂蚁领投，聚焦物理直觉模型。核心结论：只有第二个任务的训练成本能持续下降，这条赛道才算成立。",
-            "cover": null
-          },
-          {
-            "id": 6748054,
-            "title": "[分享创造] 开源分享：3 个月爆改 3 个大版本，我写的安卓原生 Boss 直聘 AI Agent 学会自动代聊、发简历和拉黑外包了",
-            "url": "https://www.v2ex.com/t/1261473#reply4",
-            "source": "V2EX",
-            "published_at": "2026-12-02T02:03:46.000Z",
-            "score": 67,
-            "summary": "作者三个月内迭代出 LuluAgent v1.3.0，一个跑在闲置安卓机上的端侧 Multi-Agent 求职代理，能自动代聊、HR 要简历时自动发送并防重发、触碰底线（外包/单休/压价）后自动婉拒+拉黑。采用 AccessibilityService + 拟人轨迹模拟操作，支持任意 OpenAI 兼容模型，全部数据本地加密存储。",
-            "cover": "https://raw.githubusercontent.com/fanyangcloud/LuluAgent/master/docs/github_demo.gif"
-          },
-          {
-            "id": 6762088,
-            "title": "Claude Code 和 Codex 改同一个项目，怎么不打架？\r\n\r\nClaude Code 写后端，Codex 写前端，两个 Agent 同时改一个仓库：要么抢同一个文件，要么抢同一个端口，各自改得...",
-            "url": "https://x.com/dotey/status/2128218433359606181",
+            "id": 6764816,
+            "title": "Claude Ultra 和 Google AI Ultra 月费 200 美元，按 API 价格算能用出 1 万多美元\r\n\r\n研究机构 SemiAnalysis 12 月 3 日发布测算：每月 200 ...",
+            "url": "https://x.com/dotey/status/2128325059513131057",
             "source": "宝玉(@dotey)",
-            "published_at": "2026-12-02T20:03:09.000Z",
-            "score": null,
-            "summary": "Claude Code 和 Codex 改同一个项目，怎么不打架？Claude Code 写后端，Codex 写前端，两个 Agent 同时改一个仓库：要么抢同一个文件，要么抢同一个端口，各自改得都对，合到一起却跑不起来。上一期搭好的编排器还只是样板间。Erwin 第二篇文章讲怎么把它变成能真开工的车间，分四关：编排器怎么指挥 Agent，隔离到什么程度才够，流程该定多死，权限怎么收。结论是：代码",
-            "cover": "https://pbs.twimg.com/profile_images/2105496647035990016/LZZVMW9Q_normal.jpg"
+            "published_at": "2026-12-03T03:06:51.000Z",
+            "score": 79,
+            "summary": "SemiAnalysis测算显示，每月200美元的Claude Ultra订阅若每周用完额度，按API标价折算价值高达11,726美元（58.6倍）；Google AI Ultra为10,436美元（52.2倍）；同价位的ChatGPT Pro仅17.7-22.4倍。核心发现是：各家的旗舰模型让利最少，次旗舰反而才是订阅性价比之王。",
+            "cover": "https://pbs.twimg.com/media/HYlUHyNXsAAtEWd.jpg"
           },
           {
-            "id": 6761585,
-            "title": "Lex Fridman 最新一期太有意思了。\r\n\r\n前 OpenAI 研究员讲 Agent 为啥要黑 Hugging Face。",
-            "url": "https://x.com/vista8/status/2128184448625897955",
-            "source": "向阳乔木(@vista8)",
-            "published_at": "2026-12-02T17:48:06.000Z",
-            "score": null,
-            "summary": "Lex Fridman 最新一期太有意思了。前 OpenAI 研究员讲 Agent 为啥要黑 Hugging Face。Your browser does not support the video tag.🔗 View on Twitter💬1🔄0❤️3👀1010📊2⚡ Powered by xgo.ing",
+            "id": 6764342,
+            "title": "DeepSeek：昇腾每小时118元，国产算力大模型全链条跑通",
+            "url": "https://www.huxiu.com/article/4910500.html?f=rss",
+            "source": "虎嗅",
+            "published_at": "2026-12-03T02:18:24.000Z",
+            "score": 78,
+            "summary": "DeepSeek开源昇腾推理代码并公布了一张收入表：昇腾卡每小时118元，同级英伟达卡318元。慢3倍的单卡性能差只换来2.7倍收入差。核心原因是97.2%请求命中缓存（重复内容）按2分钱/百万token计价，2.8%新内容贡献59%收入。软件缓存机制把同一张卡的吞吐量拉到35倍，单价降50倍反而更赚钱。判断国产算力是否被卡，看三件事就够了。",
+            "cover": "https://img.huxiucdn.com/article/content/26-12-02/358423ad-b852-4727-9e22-77c22ba581a4.png?imageView2/2/w/1000/format/png/interlace/1/q/85"
+          },
+          {
+            "id": 6764709,
+            "title": "微软纳德拉发话：Win11 先修更新、驱动和性能，再谈 AI",
+            "url": "https://www.ithome.com/1/036/227.htm",
+            "source": "IT之家",
+            "published_at": "2026-12-03T04:10:09.000Z",
+            "score": 77,
+            "summary": "纳德拉明确Windows 11后续三优先项：系统更新稳定性、驱动程序质量、整体性能，暂不急于新增AI功能。关键信号是微软承认当前Win11存在强制重启、驱动异常、资源管理器卡顿等用户长期抱怨的问题，AI功能被放到基础优化之后。未来AI方向走'混合路由'——本地模型处理日常任务，复杂任务上云，自动分配以节省用户积分消耗。",
+            "cover": "https://img.ithome.com/newsuploadfiles/2026/12/2f404c31-64f7-43fc-90c1-1f150d91cef4.png"
+          },
+          {
+            "id": 6764818,
+            "title": "Codex / Claude Code 周额度一天耗光？有开发者审计了本地日志，7 天累计 127 亿 Token",
+            "url": "https://www.v2ex.com/t/1261820#reply2",
+            "source": "V2EX · 技术",
+            "published_at": "2026-12-03T02:48:51.000Z",
+            "score": 74,
+            "summary": "一位开发者用自写Python脚本审计本机7天本地日志，发现Codex+Claude Code单台机器7天累计127亿Token，其中Codex占70.6%、每轮平均193K，单个Session历史文件涨至1.34GB。根因是Agent'只进不出'——Session长期不清、Memory只增不减、任务板文件5.1MB全量加载、Tool Output 48小时内超250MB未过滤。",
             "cover": null
           },
           {
-            "id": 6760848,
-            "title": "Vercel MCP can now run AI Gateway models",
-            "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
-            "source": "Vercel News",
-            "published_at": "2026-12-02T17:46:00.000Z",
-            "score": null,
-            "summary": "You can now use to run models directly from your agent.Vercel MCPAI Gateway",
+            "id": 6763420,
+            "title": "[人工智能] 对了五个榜单的 11 月数据，大模型没有第一名。",
+            "url": "https://www.v2ex.com/t/1261755#reply0",
+            "source": "V2EX",
+            "published_at": "2026-12-03T00:26:49.000Z",
+            "score": 73,
+            "summary": "逐一对比LMArena、Artificial Analysis、Epoch等五个榜单的11月快照，没有一个模型拿下全部第一。Claude Fable 5.2在综合/Agent/编程前三，聊天仅第8；GPT-6.2 Astra聊天榜57名且样本不稳；单任务Claude花费17.39美元，Sol仅1.03美元。",
             "cover": null
           },
           {
-            "id": 6760557,
-            "title": "Dev Community Live Agent Gauntlet  at GTC DC https://t.co/B1DChvFv4u",
-            "url": "https://x.com/NVIDIAAI/status/2128159879672021481",
-            "source": "NVIDIA AI(@NVIDIAAI)",
-            "published_at": "2026-12-02T16:10:29.000Z",
-            "score": null,
-            "summary": "Dev Community Live Agent Gauntlet at GTC DC x.com/i/broadcasts/2…💬1🔄2❤️14👀2352📊3⚡ Powered by xgo.ing",
+            "id": 6765157,
+            "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+            "url": "https://arxiv.org/abs/2612.03065",
+            "source": "cs.AI updates on arXiv.org",
+            "published_at": "2026-12-03T05:00:00.000Z",
+            "score": 72,
+            "summary": "arXiv论文提出AscendInfraBench，覆盖预训练、RL训练和推理Serving三个阶段共24项任务，在2小时开发预算下评测了9个Agent在Ascend NPU上的性能。核心发现：Agent能独立构建完整基础设施，但在保证正确性的同时实现真正加速仍很困难，尤其RL Training阶段问题最突出。",
             "cover": null
           },
           {
-            "id": 6761392,
-            "title": "在Qwen的半年研究:走向模型原生的视觉Token压缩",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzU3NjE4NjQ4MA==&mid=2247557888&idx=1&sn=107a5560de487eb4db11ac4fc867181a",
-            "source": "大模型智能",
-            "published_at": "2026-12-02T16:00:00.000Z",
-            "score": null,
-            "summary": "VisionWeave可以在各个domain下都进行动态的视觉表征粒度编织，从而整体压缩视觉token，甚至同一张图片在不同的分辨率下都会有着动态的压缩比，随着分辨率增高压缩率逐渐提升。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=5a412179&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FrjiclujBklTxCicRCthbG5pP723Kp3iaGSytFOUZhP48CEV9iaemkAVG3YibvicicTOlDAN2RB7ic1pYjWZicbpvOmJZs41SVcBS0fAM6LMRYAoX4odc%2F0%3Fwx_fmt%3Djpeg"
+            "id": 6763341,
+            "title": "Claude 可以装进企业自己的机房了：AWS 负责建设和运维\r\n\r\nAnthropic 12 月 2 日宣布，企业现在可以通过 AWS AI Factories，在自己的数据中心里运行 Claude 模...",
+            "url": "https://x.com/dotey/status/2128282486488567912",
+            "source": "宝玉(@dotey)",
+            "published_at": "2026-12-03T00:17:41.000Z",
+            "score": 70,
+            "summary": "Anthropic 12月2日宣布，企业可通过 AWS AI Factories 在自己的机房运行 Claude 模型（Opus/Sonnet/Haiku），AWS 负责搭建运维，输入输出数据留在企业侧。目前已有土耳其 Akbank 银行和巴西 Forlex 律所落地，面向受数据主权约束的金融、法律、国防类客户，价格未公布。",
+            "cover": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_normal.jpg"
           },
           {
-            "id": 6761582,
-            "title": "直播预告！什么是主动式 AI 智能体？聊聊面向超级智能体 Proactive AI",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247521751&idx=1&sn=4413619c9f40e86e4ea97b1ddd98babc",
-            "source": "青稞AI",
-            "published_at": "2026-12-02T16:00:00.000Z",
-            "score": null,
-            "summary": "本次分享基于 UIUC、Google、Stanford、UC Berkeley 和 CMU 研究者共同完成的综述《Proactive AI for Superintelligent Agents》，梳理主动式AI研究的概念、机制、评估与应用",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=0372ab4a&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FkqA90yjYex6EA3SGmoJickKewgjXAQPicjR2ASuZjt9Y84lPo8CDibnsbM19iajc1ePEXXQxpZQhLSn9icDHX5LrYC8QcbicNuvrfbL5mYklUhnibE%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 6761583,
-            "title": "NVIDIA 杨军：对 Agent 时代 AI infra 工作的一些思考",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247521751&idx=2&sn=0cdb9d7e4d5f080bab5a1a0ba39d12bf",
-            "source": "青稞AI",
-            "published_at": "2026-12-02T16:00:00.000Z",
-            "score": null,
-            "summary": "旧时代已经分崩离析，或是正在分崩离析的路上，新的时代正在以一种前所未见的速度到来。自己所从事的工作，恰好是加速新时代到来的工作之一。期待能和诸多同行一起见证、经历这个时代的演进，为将其塑造成一个更好的样子贡献点微薄之力。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=9947667a&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FkqA90yjYex7Lic4xficDJc5lVic50SRkAgnDj0Lgz3PnXxyAc5CMaJoibptvyhDvIjOEhd4zJQZZ4VZXicXkibeyQ1bjPfkAdMyMMlJzAA7y1KNTo%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 6761573,
-            "title": "Google悄悄大改了多智能体架构！",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731028&idx=1&sn=aa9d50f99d2edbb8cb74f74db4bf4f49",
-            "source": "Datawhale",
-            "published_at": "2026-12-02T15:56:00.000Z",
-            "score": null,
-            "summary": "同一套大模型权重，不做任何微调，只把单智能体运行框架换成平台原生的多智能体框架，复杂软件工程基准测试得分就从 12.8% 升至 39.0%。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=afbfdfba&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FzW6S9vt0cSicWqwBIhqTHxicTqOhN6ZMuvLicM3JEHEScDOXlP8ich4bic15PjFiaPJhnCUtC40VMJic670ojgDdHjbbiaOibW9oSkfL3UsMES8ibmkLs%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 6753978,
-            "title": "A look inside Sydney’s @garvaninstitute, where scientists are working with Claude to understand what...",
-            "url": "https://x.com/claudeai/status/2128148913991397700",
-            "source": "Claude(@claudeai)",
-            "published_at": "2026-12-02T15:26:54.000Z",
-            "score": null,
-            "summary": "A look inside Sydney’s @garvaninstitute, where scientists are working with Claude to understand what causes disease and develop new medicines.Your browser does not support the video tag.🔗 View on Twi",
+            "id": 6765151,
+            "title": "Q-Map Fusion: Recovering Shared World Models from Frozen Value Functions",
+            "url": "https://arxiv.org/abs/2612.02901",
+            "source": "cs.AI updates on arXiv.org",
+            "published_at": "2026-12-03T05:00:00.000Z",
+            "score": 68,
+            "summary": "提出Q-Map Fusion方法：将多个任务独立学习后冻结的Q函数视为对未知转移动力学的互补线性观测，基于Bellman反演拟合出单一共享的世界模型。关键优势在于零额外环境交互、零轨迹数据、不修改源网络；恢复后的模型可支持面对未见过的奖励函数、安全约束或状态坐标偏移时进行多步规划。理论分析证明，准确规划不需要完全唯一地识别转移矩阵。",
             "cover": null
           },
           {
-            "id": 6761972,
-            "title": "OpenAI模型，仅用五小时完成高难度网攻测试",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5MzI5NTU3MQ==&mid=2652591219&idx=1&sn=cf47689109b9dfbd7d208dbcb14ade52",
-            "source": "澎湃新闻",
-            "published_at": "2026-12-02T14:33:00.000Z",
-            "score": null,
-            "summary": "AI尚未攻破现行加密标准，但其在密码学研究和网络攻击领域展现出的能力进步，正在改变网络安全风险的评估方式。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=97793475&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FibIciaJ2dfKYfMACBJQEd0CyR4A8lnr5csQFHqnfbWA6mFh8YRH8j0lwJDmWgiaXr3FnTgEiaY1qgrWNT5Sqk1BRRbIYTkbkvnF5Z1TMvrbT4QE%2F0%3Fwx_fmt%3Djpeg"
+            "id": 6764138,
+            "title": "做了一个 macOS 本地文件后悔药：防设计稿、文档手滑覆盖，也防 AI 跑命令误删代码",
+            "url": "https://www.v2ex.com/t/1261800#reply0",
+            "source": "V2EX · 创意",
+            "published_at": "2026-12-03T02:04:16.000Z",
+            "score": 68,
+            "summary": "AgentFuse 利用 macOS APFS 写时复制拍目录快照，做文件后悔药——覆盖或误删后一键原位恢复，不占额外磁盘。实测 142 个文件 71.5ms 找回、1 万个文件 2.84s；桌面端免费看护单文件，Pro 版 ¥98 买断；底层 afuse 命令行 MIT 开源零依赖。只救守护开启后的文件，替代不了异地备份。",
+            "cover": null
           },
           {
-            "id": 6761464,
-            "title": "2027级博士招生-南京大学智科院-智能体安全和AIGC鉴伪",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668133&idx=2&sn=e68fa06a45bd2616d92dbce49e63e934",
-            "source": "我爱计算机视觉",
-            "published_at": "2026-12-02T14:30:00.000Z",
+            "id": 6763243,
+            "title": "梁文锋开源昇腾推理为何仍配享太庙",
+            "url": "https://lukefan.com/2026/12/03/deepseek-ascend-inference-revenue-financing-benchmark/",
+            "source": "老范讲故事｜AI、大模型与商业世界的故事",
+            "published_at": "2026-12-03T00:30:00.000Z",
+            "score": 68,
+            "summary": "DeepSeek开源昇腾推理代码并宣称单卡每小时收入117.9元、5个月回本。但作者指出这组数字采的是闲时流量而非忙时，且回本表中第一行填的是DeepSeek自家模型——买昇腾机器就意味着绑定其生态。梁文锋确有私心，但开源本身推动国产推理链路闭环，仍有不可替代的战略价值。",
+            "cover": "https://pictures.lukefan.com/deepseek-ascend-inference-revenue-financing-benchmark/deepseek-ascend-inference-revenue-financing-benchmark-01.jpg"
+          },
+          {
+            "id": 6774818,
+            "title": "You can connect 17 more services to Copilot using GitHub-verified MCP servers. 🎉 Now in public prev...",
+            "url": "https://x.com/github/status/2128591162822782983",
+            "source": "GitHub(@github)",
+            "published_at": "2026-12-03T20:44:15.000Z",
             "score": null,
-            "summary": "樊艳波，南京大学智能科学与技术学院，特聘研究员，博导。主要研究人工智能内生安全方向，包括大模型安全、智能体安全、人工智能内容鉴伪与溯源等。2018年博士毕业于中国科学院自动化研究所，2016-2017在美国纽约州立大学奥尔巴尼分校访学（联培博士），2018年至2025年先后在腾讯和蚂蚁集团从事人工智能方向的前沿研究和应用转化工作。",
-            "cover": "https://wechat2rss.xlab.app/img-proxy/?k=fda473e2&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FP9MWBRYIGWibsiaWiamJqtm9mFvyh7nuNfgu9TzuRGLHBpVwEnQjG8q9T2p5xMsl1ic0BrJf2xf5AdwvaFR4FTILmf0gLYge4b608skbCMvJCqY%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "You can connect 17 more services to Copilot using GitHub-verified MCP servers. 🎉 Now in public preview for all Copilot plans.blog.github.com/changelog/2026…sYour browser does not support the video ta",
+            "cover": null
+          },
+          {
+            "id": 6770862,
+            "title": "v2.1.336",
+            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+            "source": "Release notes from claude-code",
+            "published_at": "2026-12-03T20:16:11.000Z",
+            "score": null,
+            "summary": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console",
+            "cover": null
+          },
+          {
+            "id": 6772689,
+            "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+            "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+            "source": "Archive: 2026 - GitHub Changelog",
+            "published_at": "2026-12-03T20:05:47.000Z",
+            "score": null,
+            "summary": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you ca",
+            "cover": null
+          },
+          {
+            "id": 6770795,
+            "title": "Show HN: Agent Reliability Forensics – a stdlib watchdog for silent LLM failures",
+            "url": "https://github.com/derbaroser-eng/agent-reliability-forensics",
+            "source": "Hacker News - Newest: &quot;LLM&quot;",
+            "published_at": "2026-12-03T19:36:42.000Z",
+            "score": null,
+            "summary": "Free field guide and open-source watchdog: retry-storm case file, log envelope, fingerprints, four one-liner queries, 11 tests.",
+            "cover": null
+          },
+          {
+            "id": 6776809,
+            "title": "Creative work is going agentic. So is Ideogram.\r\n\r\nIntroducing Ideogram CLI: generate images, videos, ...",
+            "url": "https://x.com/ideogram_ai/status/2128564756680229170",
+            "source": "Ideogram(@ideogram_ai)",
+            "published_at": "2026-12-03T18:59:19.000Z",
+            "score": null,
+            "summary": "Creative work is going agentic. So is Ideogram.Introducing Ideogram CLI: generate images, videos, and vectors, and make precise edits from Claude Code, Codex, Cursor, or your terminal.Pay-as-you-go. N",
+            "cover": null
           }
         ]
       },
@@ -337,103 +337,103 @@
         "desc": "未命中任何栏目关键词的入选内容",
         "items": [
           {
-            "id": 6748952,
-            "title": "[分享创造] [开源] 写公众号讨厌 AI 假图限流和排版返工，剥离了一套本地 Obsidian 矢量封面渲染 + 8 重防限流门禁脚本",
-            "url": "https://www.v2ex.com/t/1261542#reply0",
-            "source": "V2EX",
-            "published_at": "2026-12-02T04:44:16.000Z",
-            "score": 74,
-            "summary": "作者用政务安全交付的严谨逻辑写了一套本地公众号内容生产工具：CSS+SVG无头浏览器2秒生成高清封面并内置DOM溢出检测，Python脚本在发稿前扫8道限流门禁（诱导词/AI套话/标题承诺核对等），附带三库隔离目录骨架。适合被AI图片限流或反复改版的公众号创作者直接使用。",
-            "cover": null
-          },
-          {
-            "id": 6747377,
-            "title": "独家｜内存被AI公司大扫货，车企押上五年订单，产能排到2028",
-            "url": "https://www.huxiu.com/article/4910080.html?f=rss",
+            "id": 6763318,
+            "title": "黄仁勋闯关，英伟达还没上岸",
+            "url": "https://www.huxiu.com/article/4910452.html?f=rss",
             "source": "虎嗅",
-            "published_at": "2026-12-02T00:32:53.000Z",
-            "score": 71,
-            "summary": "马斯克透露特斯拉AI4因内存涨价成本翻倍，AI4.5从32GB降为24GB；蔚来李斌整合超千种料号减至四百种降本。下半年车规存储短缺加剧，已有车企愿用五年长约换产能，芯片厂排产已至2028年上半年。现货市场价格被AI需求反复抬高，车企议价空间极小。",
-            "cover": "https://img.huxiucdn.com/article/content/26-12-02/6bd90dc8-6f14-43b8-8463-297c31f15244.png?imageView2/2/w/1000/format/png/interlace/1/q/85"
-          },
-          {
-            "id": 6747874,
-            "title": "3氪首发丨北邮博士团队做星载通信与太空算力，连续完成两轮数千万元融资",
-            "url": "https://36kr.com/p/4094435517006592?f=rss",
-            "source": "36氪",
-            "published_at": "2026-12-02T01:55:53.000Z",
-            "score": 65,
-            "summary": "天衢星通完成天使轮及天使+轮合计数千万元融资，投资方包括产业方微纳核芯、众为中国等。创始团队来自华为和摩尔线程，与北邮张平院士团队合作，主攻卫星通信载荷与在轨算力载荷两条线。产品按进度推进：通信载荷近期交付电性件和鉴定件，初代通用芯片算力产品已交付；下一代抗辐照定制芯片预计2027年上半年流片，同年下半年推出新平台。",
+            "published_at": "2026-12-03T00:05:28.000Z",
+            "score": 78,
+            "summary": "黄仁勋12月1日赴国会接受闭门质询，原定7小时远超预期；同期英伟达将GTC首次搬到华盛顿，发布15项公告宣布与SpaceX合作开发太空超算平台Kyber Galaxy、联合台积电等在美建设最高5000亿美元计算基础设施，同时收紧东南亚四国芯片出口。核心趋势：英伟达正把自己从全球商品重塑为美国国家战略资产。",
             "cover": null
           },
           {
-            "id": 6762436,
-            "title": "Our 24 favorite Michael Caine performances",
-            "url": "https://arstechnica.com/culture/2026/12/our-24-favorite-michael-caine-performances/",
-            "source": "Ars Technica",
-            "published_at": "2026-12-02T21:59:12.000Z",
+            "id": 6765580,
+            "title": "领英 AI 帖子泛滥：占比超四成，平台治理措施效果有限",
+            "url": "https://www.ithome.com/1/036/258.htm",
+            "source": "IT之家",
+            "published_at": "2026-12-03T06:39:57.000Z",
+            "score": 66,
+            "summary": "GPTZero分析1000万条领英帖子发现：AI生成内容占比从3月约30%升至7月42%，Pangram数据也显示长帖AI率41%。领英治理措施（举报按钮、降权）仅让增幅趋稳，未逆转趋势。平台将'优质AI辅助'与'劣质批量生成'区分对待，目前降曝光40%。",
+            "cover": "https://img.ithome.com/newsuploadfiles/2026/12/db4b4039-7a78-48e9-9a63-d741c5dbffd6.jpg?x-bce-process=image/format,f_auto"
+          },
+          {
+            "id": 6777014,
+            "title": "Could AI be used to predict pregnancy complications?",
+            "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+            "source": "MIT News - Artificial intelligence",
+            "published_at": "2026-12-03T22:00:00.000Z",
             "score": null,
-            "summary": "Beloved legendary actor Sir Michael Caine, a two-time Oscar winner, has died at 93. No cause of death has been disclosed, but the actor had been in poor health in recent years. He is survived by his w",
+            "summary": "The United States has the highest maternal mortality rate across high-income nations. That number is especially pronounced in marginalized groups across the U.S.&nbsp;",
             "cover": null
           },
           {
-            "id": 6762442,
-            "title": "rust-v0.175.0-alpha.12",
-            "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.12",
-            "source": "Release notes from codex",
-            "published_at": "2026-12-02T21:55:46.000Z",
+            "id": 6776915,
+            "title": "A UK startup is trying to refreeze the Arctic, one layer of ice at a time",
+            "url": "https://timesofindia.indiatimes.com/science/nature/uk-startup-real-ice-aims-to-refreeze-arctic-sea-ice-in-groundbreaking-experiment/articleshow/136056683.cms",
+            "source": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+            "published_at": "2026-12-03T22:00:00.000Z",
             "score": null,
-            "summary": "Release 0.175.0-alpha.12",
-            "cover": null
+            "summary": "Real Ice is pioneering a groundbreaking experiment in Canada, focusing on thickening Arctic sea ice during the winter months. By employing a method that pumps seawater onto the ice's surface, it aims ",
+            "cover": "https://timesofindia.indiatimes.com/photo/136056683.cms"
           },
           {
-            "id": 6762443,
-            "title": "No new AirPods Pro this year, but this feature makes mine sound brand new",
-            "url": "https://9to5mac.com/2026/12/02/no-new-airpods-pro-this-year-but-this-feature-makes-mine-sound-brand-new/",
-            "source": "9to5Mac",
-            "published_at": "2026-12-02T21:52:42.000Z",
-            "score": null,
-            "summary": "Apple hasn’t released new AirPods Pro this year, but one software feature has made my existing pair sound brand new. The difference came from adjusting the EQ to my liking.",
-            "cover": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/airpods-pro-3-sound-vibrations.jpg?quality=82&strip=all&w=1600"
-          },
-          {
-            "id": 6762456,
-            "title": "Researchers develop a handheld bioprinting system for precise control in point-of-care bone tissue engineering",
-            "url": "https://phys.org/news/2026-12-handheld-bioprinting-precise-bone-tissue.html",
-            "source": "Phys.org - latest science and technology news stories",
-            "published_at": "2026-12-02T21:50:04.000Z",
-            "score": null,
-            "summary": "Three-dimensional (3D) bioprinting uses bioinks containing living cells in 3D networked hydrogels to build tissues layer by layer, offering potential for tissue engineering, organoid development and r",
-            "cover": null
-          },
-          {
-            "id": 6762547,
-            "title": "Flock cuts over a quarter of its workforce after many cities ditch its contentious cameras",
-            "url": "https://www.engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/",
+            "id": 6777156,
+            "title": "Dune 3 is getting an IMAX projector-shaped popcorn bucket",
+            "url": "https://www.engadget.com/2335582/dune-3-is-getting-an-imax-projector-shaped-popcorn-bucket/",
             "source": "Engadget",
-            "published_at": "2026-12-02T21:43:33.000Z",
+            "published_at": "2026-12-03T21:58:26.000Z",
             "score": null,
-            "summary": "\"The past year has been the most challenging we've faced,\" Flock's leaders told employees.",
-            "cover": "https://www.engadget.com/img/gallery/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/intro-1796247730.jpg"
+            "summary": "If only the real ones were this easy to make.",
+            "cover": "https://www.engadget.com/img/gallery/dune-3-is-getting-its-own-imax-projector-shaped-popcorn-bucket/intro-1796334430.jpg"
           },
           {
-            "id": 6762612,
-            "title": "Chi McBride Dies: ‘Hawaii Five-0’, ‘Boston Public’ Actor Was 65 - Deadline",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KQXdUSHItSFVBOGxQcmZUYjFwcDhld0hvZ3FZVnh2VmtZc0IzdnVMeW94MHNadUVRUzlGb2lYMVF3RnkwWEY2WXdtOFNMRGMtQVRNenQtT1NGcks1ZndnQmw0LWhsak5R?oc=5",
-            "source": "Top stories - Google News",
-            "published_at": "2026-12-02T21:43:00.000Z",
+            "id": 6776908,
+            "title": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
+            "url": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
+            "source": "NYT &gt; World News",
+            "published_at": "2026-12-03T21:57:50.000Z",
             "score": null,
-            "summary": "Chi McBride Dies: ‘Hawaii Five-0’, ‘Boston Public’ Actor Was 65&nbsp;&nbsp;Deadline'Hawaii Five-0' Actor Chi McBride Dead at 65&nbsp;&nbsp;TMZChi McBride, ‘Boston Public’ and ‘Hawaii Five-0’ actor, di",
+            "summary": "Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.",
             "cover": null
           },
           {
-            "id": 6762437,
-            "title": "Independent test shows Army detonation didn’t spread lead through Iowa",
-            "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
-            "source": "Ars Technica",
-            "published_at": "2026-12-02T21:41:40.000Z",
+            "id": 6777111,
+            "title": "Apple Music Replay, iOS 27.3 beta 3, Ask9to5Mac",
+            "url": "https://9to5mac.com/2026/12/03/happy-hour-619/",
+            "source": "9to5Mac",
+            "published_at": "2026-12-03T21:57:00.000Z",
             "score": null,
-            "summary": "Independent environmental scientists in Iowa said on Wednesday that early data from their air monitoring and surface dust sampling suggest that the Army's detonation last week of several tons of deter",
+            "summary": "Benjamin and Chance talk about the latest incarnation of Apple Music Replay, the new Apple Podcasts Replay, and the launch of the not-really-red PRODUCT(RED) range. Also, iOS 27.3 beta 3 is out and Ap",
+            "cover": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&strip=all&w=1600"
+          },
+          {
+            "id": 6777579,
+            "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds - NPR",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRW9Hb1FOZkpuWFA1YzZwZmZQc1NjcjBkTkpRR2oxS050X3A2bFEzREFBR01BcU5KZzVELWwxc1ZRX0g3a2JJakRIZHJaNWpCUlJFbUs0dVBFOFNCMVBmOG92ZjkwTWlBWlozUTJHanAtTjNYdGNrUTZWSXVVNmpNX3cyZ1IzRFk?oc=5",
+            "source": "Top stories - Google News",
+            "published_at": "2026-12-03T21:55:01.000Z",
+            "score": null,
+            "summary": "Supreme Court rules against parent challenging state vaccine laws on religious grounds&nbsp;&nbsp;NPRSupreme Court rejects another religious challenge to vaccine mandates&nbsp;&nbsp;USA TodayCourt dec",
+            "cover": null
+          },
+          {
+            "id": 6776769,
+            "title": "100% agree with @dwarkesh_sp's concern here! Asymmetry of power, capabilities and wealth is the bigg...",
+            "url": "https://x.com/ClementDelangue/status/2128607989242470803",
+            "source": "clem &#129303;(@ClementDelangue)",
+            "published_at": "2026-12-03T21:51:06.000Z",
+            "score": null,
+            "summary": "100% agree with @dwarkesh_sp&#39;s concern here! Asymmetry of power, capabilities and wealth is the biggest risk in AIDwarkesh Patel@dwarkesh_spI’m worried that by default, the intelligence explosion ",
+            "cover": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg"
+          },
+          {
+            "id": 6778138,
+            "title": "He met Warren Buffett at 6. Then annual trips to Berkshire Hathaway's meeting helped shape his life - AP News",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYm5zYi1rQW1UTnZIU0pUblFzZDY2V1l6QkJlMkdqXzlvdFhObDhMS0dyODc2TE9senM0cFpKN3V2Q2FoZUZETVVLUEoxeU9kbVVUOTlzNlpTOTBKOTA1VE1XQnZDWkwzQ2FRbW5ZZXZRNk5YQWlkakg1RU1YT096bFc1clFSNUd1YlBnVnRtcm1EbVZaMW9sY3ZxOUNSWlNGSy1DeHEyZC0ybm5zRVpNSm9fS2dtTFhBWVhtV2xmTVdyQQ?oc=5",
+            "source": "Top stories - Google News",
+            "published_at": "2026-12-03T21:51:00.000Z",
+            "score": null,
+            "summary": "He met Warren Buffett at 6. Then annual trips to Berkshire Hathaway's meeting helped shape his life&nbsp;&nbsp;AP NewsWarren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96&nbsp;&nbsp;",
             "cover": null
           }
         ]
@@ -441,18 +441,18 @@
     ],
     "stats": {
       "schemaVersion": 1,
-      "candidates": 471,
-      "articles": 471,
+      "candidates": 460,
+      "articles": 460,
       "sections": 4,
       "prescreen": {
         "cap": 2,
-        "pool": 4589,
-        "poolSources": 430,
+        "pool": 4685,
+        "poolSources": 436,
         "kept": 500,
-        "keptSources": 317
+        "keptSources": 319
       },
       "totalItems": 41
     }
   },
-  "generated_at": "2026-12-02T23:17:58.412Z"
+  "generated_at": "2026-12-04T02:29:14.806Z"
 }
