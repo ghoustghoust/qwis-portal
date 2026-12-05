@@ -6287,20 +6287,6 @@
       "fail_count": 0
     },
     {
-      "id": 1012,
-      "type": "rss",
-      "name": "ShineKid",
-      "url": "https://shinekid.com/feed/",
-      "avatar": "https://shinekid.com/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 1013,
       "type": "rss",
       "name": "Show HN",
@@ -7687,6 +7673,20 @@
       "fail_count": 0
     },
     {
+      "id": 1086,
+      "type": "rss",
+      "name": "World news | The Guardian",
+      "url": "https://www.theguardian.com/world/rss",
+      "avatar": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png",
+      "group_id": 34,
+      "spotlight": 1,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1087,
       "type": "rss",
       "name": "WuSiYu Blog",
@@ -7776,20 +7776,6 @@
       "name": "YOLO Blog",
       "url": "https://www.yolo.blue/blog/rss.xml",
       "avatar": null,
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1092,
-      "type": "rss",
-      "name": "YangXuan's Blog",
-      "url": "https://yangxuan.ai/feed/",
-      "avatar": "https://yangxuan.ai/favicon.ico",
       "group_id": null,
       "spotlight": 0,
       "muted": 0,
@@ -8001,6 +7987,34 @@
       "url": "https://rss.arxiv.org/rss/cs.AI",
       "avatar": "https://rss.arxiv.org/favicon.ico",
       "group_id": 18,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1108,
+      "type": "rss",
+      "name": "cs.CV updates on arXiv.org",
+      "url": "https://export.arxiv.org/rss/cs.CV",
+      "avatar": "https://export.arxiv.org/favicon.ico",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1109,
+      "type": "rss",
+      "name": "cs.LG updates on arXiv.org",
+      "url": "https://export.arxiv.org/rss/cs.LG",
+      "avatar": "https://export.arxiv.org/favicon.ico",
+      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -8463,20 +8477,6 @@
       "url": "https://oldj.net/feed",
       "avatar": "https://oldj.net/favicon.ico",
       "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1138,
-      "type": "x",
-      "name": "orange.ai(@oran_ge)",
-      "url": "https://api.xgo.ing/rss/user/0277b0bbefd54df7bc6b7880122da8f7",
-      "avatar": "https://pbs.twimg.com/profile_images/1760074488073629696/ceSsuVCY_normal.png",
-      "group_id": 18,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -12419,20 +12419,6 @@
       "fail_count": 0
     },
     {
-      "id": 1245,
-      "type": "rss",
-      "name": "晓空blog",
-      "url": "https://blog.moeworld.tech/feed/",
-      "avatar": "https://blog.moeworld.tech/wp-content/uploads/2024/08/cropped-favicon-32x32.png",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 392,
       "type": "rss",
       "name": "晚点AI",
@@ -12653,8 +12639,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 2
     },
     {
       "id": 1248,
@@ -13853,6 +13839,20 @@
       "url": "https://wechat2rss.bestblogs.dev/feed/9ebca45070e74a337b19ca8ff87490194a2b4060.xml",
       "avatar": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM6ia10h7IrXtuTfNgWyUtOGib9ZV7q7tgbF6YibpJ4IkoU9Q/0",
       "group_id": 15,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1279,
+      "type": "rss",
+      "name": "王圆圆 - ICONPIK",
+      "url": "https://www.iconpik.com/rss/",
+      "avatar": "https://www.iconpik.com/favicon.png",
+      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -16759,5 +16759,5 @@
       "fail_count": 0
     }
   ],
-  "generated_at": "2026-12-04T02:29:15.173Z"
+  "generated_at": "2026-12-05T09:42:01.768Z"
 }

@@ -1,7 +1,7 @@
 {
   "report": {
-    "id": 206,
-    "generated_at": "2026-12-04T01:57:07.938Z",
+    "id": 209,
+    "generated_at": "2026-12-05T08:57:39.824Z",
     "window_hours": 30,
     "sections": [
       {
@@ -9,14 +9,14 @@
         "desc": "新公开的课程、训练营与社群招募",
         "items": [
           {
-            "id": 6766526,
-            "title": "“饿了要吃饭”都得教很多遍，他们真的还需要一份工作吗？",
-            "url": "https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&mid=2652384636&idx=1&sn=8d09f73876d1b5a06a84b8d484f3f413",
-            "source": "果壳",
-            "published_at": "2026-12-03T08:00:00.000Z",
+            "id": 6782254,
+            "title": "2026 JueJin X-Lab 年度大会，观众招募",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzU2NjU3Nzg2Mg==&mid=2247548688&idx=1&sn=214a8a393a071fa58f748f0b70bd771e",
+            "source": "稀土掘金技术社区",
+            "published_at": "2026-12-04T08:42:00.000Z",
             "score": null,
-            "summary": "“我的人生至暗时刻就是，2025年我们培训了百十来号人，最终送出去上岗的心青年，只有3个。”曲卓说完，又自嘲道：“惨痛吧，我都有点更年期的症状了。”",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=9509d9fe&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FvXUelfKjHMhY393ztqqCl1mEPI6HVaJb8w6TLstIWiaFuQO4GUTwMvmR1icMtkrFibTaMObq0qibvjSAibRicyGR1EgvEpvIaAQ3NVwenPyNX6NUQ%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "从 AI 技术趋势、产品创业到出海增长、Agent 实践，四大分论坛 + 嘉宾圆桌，现场还有创作者开放麦和 AI 作品展区，60+ 个项目申请参展，能听、能聊、还能上手体验！",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=8109e6d0&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FBRUibSegkTcOEvXaOuZjhsKYqy0Pzian7A4ZJ0sYF9TLKaWjEwdGlqg9oWqdbzwdIice3iacA2A9ArWVGqIHPtYnhNaKnsAfia78PIenlAta0VOE%2F0%3Fwx_fmt%3Djpeg"
           }
         ]
       },
@@ -24,6 +24,16 @@
         "column": "重点更新",
         "desc": "标了重点的来源,内容全部进此栏",
         "items": [
+          {
+            "id": 6778961,
+            "title": "Qwen4-35B-A3B",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+            "source": "Hacker News 首页",
+            "published_at": "2026-12-04T02:12:12.000Z",
+            "score": 85,
+            "summary": "Qwen4-35B-A3B通过动态稀疏激活技术，仅调用3B参数完成全部推理，性能对标传统35B密集模型。这对硬件资源受限且需控制推理成本的AI工程团队具有直接意义。",
+            "cover": null
+          },
           {
             "id": 6771279,
             "title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
@@ -35,144 +45,134 @@
             "cover": null
           },
           {
-            "id": 6764229,
-            "title": "从人工智能代理原型到产品：构建AWS DevOps代理的经验教训",
-            "url": "https://www.infoq.cn/article/YrG0wvTCH33V3hASkDkl",
-            "source": "InfoQ 推荐",
-            "published_at": "2026-12-03T02:12:10.000Z",
-            "score": 77,
-            "summary": "AWS在re:Invent 2025发布DevOps Agent，并首次披露了从LLM原型到生产级产品的5个关键机制：评估体系（用Given-When-Then模式写测试用例）、轨迹可视化工具、本地失败重跑的反馈闭环、定义成功标准避免确认偏见、定期审阅生产样本。作者用一个真实案例说明——在EKS集群上注入IAM权限丢失故障，验证代理能否正确定位S3写入失败的根因。",
-            "cover": "https://static001.infoq.cn/resource/image/f8/b5/f82ac6d785fac21011a0845d100afeb5.png"
-          },
-          {
-            "id": 6764230,
-            "title": "用 AI 编写健康度高的代码，降低 Token 开销",
-            "url": "https://www.infoq.cn/article/XoVAmiWu0bajbztE2pom",
-            "source": "InfoQ 推荐",
-            "published_at": "2026-12-03T02:00:00.000Z",
-            "score": 75,
-            "summary": "哥本哈根GOTO大会上，Adam Tornhill指出：AI智能体虽能提速2-3倍，但两个月后因代码复杂度飙升，收益被完全抵消；健康代码库门槛是9.5（普通库仅5.15），达到后可使修复率从50%跃升至90-100%，并减少40-45%的Token消耗。",
-            "cover": "https://static001.infoq.cn/resource/image/91/bb/9168294138e2c8261bee629a439b76bb.jpg"
-          },
-          {
-            "id": 6777157,
-            "title": "Changing a footer is easy to undo. Combining two database columns can destroy information.\r\n\r\n@kentcdo...",
-            "url": "https://x.com/aiDotEngineer/status/2128610226085781699",
-            "source": "AI Engineer(@aiDotEngineer)",
-            "published_at": "2026-12-03T22:00:00.000Z",
-            "score": null,
-            "summary": "Changing a footer is easy to undo. Combining two database columns can destroy information.@kentcdodds uses that distinction to help decide what his agents may merge without him.From yesterday&#39;s Co",
-            "cover": null
-          },
-          {
-            "id": 6776684,
-            "title": "9 big moments from Jensen Huang’s hearing",
-            "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-            "source": "The Verge",
-            "published_at": "2026-12-03T21:47:18.000Z",
-            "score": null,
-            "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questione",
-            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100"
-          },
-          {
-            "id": 6776991,
-            "title": "Short on time this week? Here’s the AI news worth knowing from Data Points, our twice weekly AI news...",
-            "url": "https://x.com/DeepLearningAI/status/2128606816242225659",
-            "source": "DeepLearning.AI(@DeepLearningAI)",
-            "published_at": "2026-12-03T21:46:27.000Z",
-            "score": null,
-            "summary": "Short on time this week? Here’s the AI news worth knowing from Data Points, our twice weekly AI newsletter- Amazon Ergo: open weights, 1.1T params, 55B active. Second only to Kimi among open models on",
-            "cover": null
-          },
-          {
-            "id": 6777922,
-            "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
-            "url": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
-            "source": "Hacker News 首页",
-            "published_at": "2026-12-03T21:45:42.000Z",
-            "score": null,
-            "summary": "Article URL: https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
-            "cover": null
-          },
-          {
-            "id": 6776909,
-            "title": "Tech is on high alert over encryption threats—here’s what you need to know",
-            "url": "https://www.scientificamerican.com/article/tech-is-on-high-alert-over-encryption-threats-heres-what-you-need-to-know/",
-            "source": "Scientific American Content: Global",
-            "published_at": "2026-12-03T21:38:00.000Z",
-            "score": null,
-            "summary": "On Wednesday the NSA and tech giants said that organizations need to immediately upgrade their encryption systems to new quantum-proof techniques",
-            "cover": null
-          },
-          {
-            "id": 6776685,
-            "title": "Congress to Jensen: Seriously?",
-            "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-            "source": "The Verge",
-            "published_at": "2026-12-03T21:36:56.000Z",
-            "score": null,
-            "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the m",
-            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307444562.jpg?quality=90&strip=all&crop=0,0,100,100"
-          },
-          {
-            "id": 6775037,
-            "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-            "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News — News",
-            "published_at": "2026-12-03T21:35:35.000Z",
-            "score": null,
-            "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-            "cover": null
-          },
-          {
-            "id": 6777558,
-            "title": "早知天下事〔2026.12.04〕",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650254078&idx=1&sn=1537fa311ce6ed9c979510aeb5077974",
+            "id": 6786212,
+            "title": "早知天下事〔2026.12.05〕",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650254262&idx=1&sn=ee7f33aac39c0ab997e607afbe05cf7e",
             "source": "新华社",
-            "published_at": "2026-12-03T21:30:00.000Z",
+            "published_at": "2026-12-04T22:00:00.000Z",
             "score": null,
-            "summary": "12月3日，中老铁路开通运营5周年。外交部：让这条“黄金大通道”成为地区国家的发展路、幸福路、友谊路。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=9bc10dc8&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2F8qpyZOZGOITPic8U5AfGHcHpqtoYbDew44SBZEo2xRicW4WVlbtZv8ibCG9lX3kRmJfibRS7LxmGEicvZPf8iam64uPibwic1QlRhVic9BOTLe1k0Zrc%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "工业和信息化部4日发布通知，公布2026年国家先进制造业集群名单，上海人工智能集群、深广韶人工智能集群、杭甬人工智能集群等16个集群位列其中。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=e0277e96&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2F8qpyZOZGOIQktlrkwoMyAHwVhFP9ibA9sQiaLTmbREE2fpjKse6X8u7ZxlaC1C2UOQaibSZz3uYAXsUMJbegibH5TWB52nO3mkD7TmFq0TrS2Qk%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 6776735,
-            "title": "Senators Rebuke Nvidia’s Huang in Combative 3-Hour Hearing",
-            "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
-            "source": "NYT &gt; Technology",
-            "published_at": "2026-12-03T21:28:17.000Z",
+            "id": 6785997,
+            "title": "Trump posthumously pardons jazz legend Billie Holiday",
+            "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News — News",
+            "published_at": "2026-12-04T21:55:57.000Z",
             "score": null,
-            "summary": "In his first public accounting for revelations of an affair with a woman who has been linked to Chinese intelligence, Jensen Huang repeatedly stumbled under withering questioning.",
+            "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
             "cover": null
           },
           {
-            "id": 6776902,
-            "title": "50-vehicle pile-up in northern Italy leaves several people injured",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_50-vehicle-pile-up-in-northern-italy-injures-twelve-031226?traffic_source=rss",
+            "id": 6786145,
+            "title": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
             "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-            "published_at": "2026-12-03T21:22:22.000Z",
+            "published_at": "2026-12-04T21:50:58.000Z",
             "score": null,
-            "summary": "At least 50 vehicles have been involved in a pile up in northern Italy after a series of crashes on the same highway.",
+            "summary": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
             "cover": null
           },
           {
-            "id": 6775933,
-            "title": "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI...",
-            "url": "https://x.com/OpenAI/status/2128580034936087028",
-            "source": "OpenAI(@OpenAI)",
-            "published_at": "2026-12-03T20:00:02.000Z",
+            "id": 6786062,
+            "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+            "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+            "source": "The Verge",
+            "published_at": "2026-12-04T21:42:36.000Z",
             "score": null,
-            "summary": "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities.Nonprofits can choose whichever AI tools best serve their work. OpenAI",
-            "cover": "https://pbs.twimg.com/profile_images/2036469575966138371/plvDgkl9_normal.jpg"
+            "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Sou",
+            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&strip=all&crop=0,0,100,100"
           },
           {
-            "id": 6776305,
-            "title": "An agent that can edit files also needs a way to be told no.\r\n\r\n@TejasKumar_ of @IBM builds a coding a...",
-            "url": "https://x.com/aiDotEngineer/status/2128580033476546982",
-            "source": "AI Engineer(@aiDotEngineer)",
-            "published_at": "2026-12-03T20:00:01.000Z",
+            "id": 6786146,
+            "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+            "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+            "published_at": "2026-12-04T21:35:44.000Z",
             "score": null,
-            "summary": "An agent that can edit files also needs a way to be told no.@TejasKumar_ of @IBM builds a coding agent from an empty loop, then adds permission gates and spending limits.Full Code Summit workshop:yout",
-            "cover": "https://pbs.twimg.com/media/HYnnrBSXkAAmHu_.jpg"
+            "summary": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
+            "cover": null
+          },
+          {
+            "id": 6785796,
+            "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+            "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News — News",
+            "published_at": "2026-12-04T21:00:52.000Z",
+            "score": null,
+            "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times.",
+            "cover": null
+          },
+          {
+            "id": 6785578,
+            "title": "Alphabetical order is a strange way to review a feature.\r\n\r\n@ross_cefalu and @dexhorthy of @factory on...",
+            "url": "https://x.com/aiDotEngineer/status/2128942423346753694",
+            "source": "AI Engineer(@aiDotEngineer)",
+            "published_at": "2026-12-04T20:00:02.000Z",
+            "score": null,
+            "summary": "Alphabetical order is a strange way to review a feature.@ross_cefalu and @dexhorthy of @factory on making agent PRs easier to review: database first, then API, then UI, with evidence of what changed.F",
+            "cover": "https://pbs.twimg.com/media/HYsUZ5DWsAAxJWQ.jpg"
+          },
+          {
+            "id": 6785876,
+            "title": "The Verge’s 2026 holiday gift guide",
+            "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+            "source": "The Verge",
+            "published_at": "2026-12-04T19:27:07.000Z",
+            "score": null,
+            "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to ",
+            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0,0,100,100"
+          },
+          {
+            "id": 6785550,
+            "title": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science...",
+            "url": "https://x.com/AnthropicAI/status/2128932614069444731",
+            "source": "Anthropic(@AnthropicAI)",
+            "published_at": "2026-12-04T19:21:03.000Z",
+            "score": null,
+            "summary": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.Jared also discusses the advantages and drawbacks of loss as",
+            "cover": "https://pbs.twimg.com/media/HYt8flGa8AAaHvI.jpg"
+          },
+          {
+            "id": 6785167,
+            "title": "For his CS107E final at Stanford, @tttorynnn built an LED cube that turns sound into waves of light....",
+            "url": "https://x.com/OpenAIDevs/status/2128925705765605485",
+            "source": "OpenAI Developers(@OpenAIDevs)",
+            "published_at": "2026-12-04T18:53:36.000Z",
+            "score": null,
+            "summary": "For his CS107E final at Stanford, @tttorynnn built an LED cube that turns sound into waves of light.Toryn used Astra to design a custom PCB, soldered all 512 LEDs by hand, and wrote a program in C tha",
+            "cover": null
+          },
+          {
+            "id": 6785166,
+            "title": "Michael (@sound4movement) makes music.\r\n\r\nHis dot handles the business side of being a musician, so he...",
+            "url": "https://x.com/ChatGPT/status/2128919769042600214",
+            "source": "ChatGPT(@ChatGPTapp)",
+            "published_at": "2026-12-04T18:30:01.000Z",
+            "score": null,
+            "summary": "Michael (@sound4movement) makes music.His dot handles the business side of being a musician, so he can get back to making sounds only he could dream up.Dots are now available to Plus and Pro users wor",
+            "cover": null
+          },
+          {
+            "id": 6785303,
+            "title": "Trump administration cuts to key NASA center eroded space science, technology and safety, new report says",
+            "url": "https://www.scientificamerican.com/article/trump-administration-cuts-to-key-nasa-center-eroded-space-science-technology-and-safety-new-report-says/",
+            "source": "Scientific American Content: Global",
+            "published_at": "2026-12-04T18:00:00.000Z",
+            "score": null,
+            "summary": "The 137-page report paints a troubling picture of NASA Goddard&rsquo;s Maryland campus and its relations with employees and sows doubt as to its future capabilities to further U.S. space exploration",
+            "cover": null
+          },
+          {
+            "id": 6784997,
+            "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+            "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+            "source": "NPR Topics: World",
+            "published_at": "2026-12-04T17:45:22.000Z",
+            "score": null,
+            "summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+            "cover": null
           }
         ]
       },
@@ -181,154 +181,154 @@
         "desc": "模型、Agent 与工程链路的技术动向",
         "items": [
           {
-            "id": 6764816,
-            "title": "Claude Ultra 和 Google AI Ultra 月费 200 美元，按 API 价格算能用出 1 万多美元\r\n\r\n研究机构 SemiAnalysis 12 月 3 日发布测算：每月 200 ...",
-            "url": "https://x.com/dotey/status/2128325059513131057",
-            "source": "宝玉(@dotey)",
-            "published_at": "2026-12-03T03:06:51.000Z",
-            "score": 79,
-            "summary": "SemiAnalysis测算显示，每月200美元的Claude Ultra订阅若每周用完额度，按API标价折算价值高达11,726美元（58.6倍）；Google AI Ultra为10,436美元（52.2倍）；同价位的ChatGPT Pro仅17.7-22.4倍。核心发现是：各家的旗舰模型让利最少，次旗舰反而才是订阅性价比之王。",
-            "cover": "https://pbs.twimg.com/media/HYlUHyNXsAAtEWd.jpg"
+            "id": 6778321,
+            "title": "AI 上车容易算账难：从工具插件到硅基员工，企业 AI 的价值兑现困境",
+            "url": "https://www.tmtpost.com/8227963.html",
+            "source": "钛媒体：引领未来商业与生活新知",
+            "published_at": "2026-12-04T00:47:48.000Z",
+            "score": 82,
+            "summary": "德勤报告显示64.4%企业已部署AI生产环境，但48.5%项目回报低于预期、44.4%无法核算ROI。瓶颈不在模型能力，而在组织流程与衡量体系缺失，必须将AI从外挂工具升级为对业务结果负责的'硅基员工'。",
+            "cover": "https://images.tmtpost.com/uploads/images/2023/tkrss/r4t3qegrsdfbvf3.png"
           },
           {
-            "id": 6764342,
-            "title": "DeepSeek：昇腾每小时118元，国产算力大模型全链条跑通",
-            "url": "https://www.huxiu.com/article/4910500.html?f=rss",
-            "source": "虎嗅",
-            "published_at": "2026-12-03T02:18:24.000Z",
-            "score": 78,
-            "summary": "DeepSeek开源昇腾推理代码并公布了一张收入表：昇腾卡每小时118元，同级英伟达卡318元。慢3倍的单卡性能差只换来2.7倍收入差。核心原因是97.2%请求命中缓存（重复内容）按2分钱/百万token计价，2.8%新内容贡献59%收入。软件缓存机制把同一张卡的吞吐量拉到35倍，单价降50倍反而更赚钱。判断国产算力是否被卡，看三件事就够了。",
-            "cover": "https://img.huxiucdn.com/article/content/26-12-02/358423ad-b852-4727-9e22-77c22ba581a4.png?imageView2/2/w/1000/format/png/interlace/1/q/85"
-          },
-          {
-            "id": 6764709,
-            "title": "微软纳德拉发话：Win11 先修更新、驱动和性能，再谈 AI",
-            "url": "https://www.ithome.com/1/036/227.htm",
-            "source": "IT之家",
-            "published_at": "2026-12-03T04:10:09.000Z",
-            "score": 77,
-            "summary": "纳德拉明确Windows 11后续三优先项：系统更新稳定性、驱动程序质量、整体性能，暂不急于新增AI功能。关键信号是微软承认当前Win11存在强制重启、驱动异常、资源管理器卡顿等用户长期抱怨的问题，AI功能被放到基础优化之后。未来AI方向走'混合路由'——本地模型处理日常任务，复杂任务上云，自动分配以节省用户积分消耗。",
-            "cover": "https://img.ithome.com/newsuploadfiles/2026/12/2f404c31-64f7-43fc-90c1-1f150d91cef4.png"
-          },
-          {
-            "id": 6764818,
-            "title": "Codex / Claude Code 周额度一天耗光？有开发者审计了本地日志，7 天累计 127 亿 Token",
-            "url": "https://www.v2ex.com/t/1261820#reply2",
-            "source": "V2EX · 技术",
-            "published_at": "2026-12-03T02:48:51.000Z",
-            "score": 74,
-            "summary": "一位开发者用自写Python脚本审计本机7天本地日志，发现Codex+Claude Code单台机器7天累计127亿Token，其中Codex占70.6%、每轮平均193K，单个Session历史文件涨至1.34GB。根因是Agent'只进不出'——Session长期不清、Memory只增不减、任务板文件5.1MB全量加载、Tool Output 48小时内超250MB未过滤。",
-            "cover": null
-          },
-          {
-            "id": 6763420,
-            "title": "[人工智能] 对了五个榜单的 11 月数据，大模型没有第一名。",
-            "url": "https://www.v2ex.com/t/1261755#reply0",
-            "source": "V2EX",
-            "published_at": "2026-12-03T00:26:49.000Z",
-            "score": 73,
-            "summary": "逐一对比LMArena、Artificial Analysis、Epoch等五个榜单的11月快照，没有一个模型拿下全部第一。Claude Fable 5.2在综合/Agent/编程前三，聊天仅第8；GPT-6.2 Astra聊天榜57名且样本不稳；单任务Claude花费17.39美元，Sol仅1.03美元。",
-            "cover": null
-          },
-          {
-            "id": 6765157,
-            "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
-            "url": "https://arxiv.org/abs/2612.03065",
-            "source": "cs.AI updates on arXiv.org",
-            "published_at": "2026-12-03T05:00:00.000Z",
+            "id": 6779277,
+            "title": "算力围城里的极限工程：MiniMax把2.74万亿参数搬上了昇腾",
+            "url": "https://www.tmtpost.com/8228490.html",
+            "source": "钛媒体：引领未来商业与生活新知",
+            "published_at": "2026-12-04T03:21:43.000Z",
             "score": 72,
-            "summary": "arXiv论文提出AscendInfraBench，覆盖预训练、RL训练和推理Serving三个阶段共24项任务，在2小时开发预算下评测了9个Agent在Ascend NPU上的性能。核心发现：Agent能独立构建完整基础设施，但在保证正确性的同时实现真正加速仍很困难，尤其RL Training阶段问题最突出。",
-            "cover": null
+            "summary": "MiniMax将2.74万亿参数模型M4部署在昇腾950DT上（HBM仅GB300的50%、算力仅13%），却实现了比GB300上Kimi-K3.1高3倍的吞吐量。靠的是两项工程创新：稀疏注意力MSA2将KV缓存降至四分之一、吞吐提升4-8倍；以及MFlashKV用SSD分担历史缓存，HBM只留索引与高频数据，单芯片解码达1589 Token/秒。",
+            "cover": "https://images.tmtpost.com/uploads/images/2026/12/20261204105411612.png"
           },
           {
-            "id": 6763341,
-            "title": "Claude 可以装进企业自己的机房了：AWS 负责建设和运维\r\n\r\nAnthropic 12 月 2 日宣布，企业现在可以通过 AWS AI Factories，在自己的数据中心里运行 Claude 模...",
-            "url": "https://x.com/dotey/status/2128282486488567912",
-            "source": "宝玉(@dotey)",
-            "published_at": "2026-12-03T00:17:41.000Z",
-            "score": 70,
-            "summary": "Anthropic 12月2日宣布，企业可通过 AWS AI Factories 在自己的机房运行 Claude 模型（Opus/Sonnet/Haiku），AWS 负责搭建运维，输入输出数据留在企业侧。目前已有土耳其 Akbank 银行和巴西 Forlex 律所落地，面向受数据主权约束的金融、法律、国防类客户，价格未公布。",
-            "cover": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_normal.jpg"
-          },
-          {
-            "id": 6765151,
-            "title": "Q-Map Fusion: Recovering Shared World Models from Frozen Value Functions",
-            "url": "https://arxiv.org/abs/2612.02901",
-            "source": "cs.AI updates on arXiv.org",
-            "published_at": "2026-12-03T05:00:00.000Z",
-            "score": 68,
-            "summary": "提出Q-Map Fusion方法：将多个任务独立学习后冻结的Q函数视为对未知转移动力学的互补线性观测，基于Bellman反演拟合出单一共享的世界模型。关键优势在于零额外环境交互、零轨迹数据、不修改源网络；恢复后的模型可支持面对未见过的奖励函数、安全约束或状态坐标偏移时进行多步规划。理论分析证明，准确规划不需要完全唯一地识别转移矩阵。",
-            "cover": null
-          },
-          {
-            "id": 6764138,
-            "title": "做了一个 macOS 本地文件后悔药：防设计稿、文档手滑覆盖，也防 AI 跑命令误删代码",
-            "url": "https://www.v2ex.com/t/1261800#reply0",
-            "source": "V2EX · 创意",
-            "published_at": "2026-12-03T02:04:16.000Z",
-            "score": 68,
-            "summary": "AgentFuse 利用 macOS APFS 写时复制拍目录快照，做文件后悔药——覆盖或误删后一键原位恢复，不占额外磁盘。实测 142 个文件 71.5ms 找回、1 万个文件 2.84s；桌面端免费看护单文件，Pro 版 ¥98 买断；底层 afuse 命令行 MIT 开源零依赖。只救守护开启后的文件，替代不了异地备份。",
-            "cover": null
-          },
-          {
-            "id": 6763243,
-            "title": "梁文锋开源昇腾推理为何仍配享太庙",
-            "url": "https://lukefan.com/2026/12/03/deepseek-ascend-inference-revenue-financing-benchmark/",
-            "source": "老范讲故事｜AI、大模型与商业世界的故事",
-            "published_at": "2026-12-03T00:30:00.000Z",
-            "score": 68,
-            "summary": "DeepSeek开源昇腾推理代码并宣称单卡每小时收入117.9元、5个月回本。但作者指出这组数字采的是闲时流量而非忙时，且回本表中第一行填的是DeepSeek自家模型——买昇腾机器就意味着绑定其生态。梁文锋确有私心，但开源本身推动国产推理链路闭环，仍有不可替代的战略价值。",
-            "cover": "https://pictures.lukefan.com/deepseek-ascend-inference-revenue-financing-benchmark/deepseek-ascend-inference-revenue-financing-benchmark-01.jpg"
-          },
-          {
-            "id": 6774818,
-            "title": "You can connect 17 more services to Copilot using GitHub-verified MCP servers. 🎉 Now in public prev...",
-            "url": "https://x.com/github/status/2128591162822782983",
-            "source": "GitHub(@github)",
-            "published_at": "2026-12-03T20:44:15.000Z",
+            "id": 6785653,
+            "title": "https://t.co/14cXBg7GJX",
+            "url": "https://x.com/arena/status/2128945729108672907",
+            "source": "lmarena.ai(@lmarena_ai)",
+            "published_at": "2026-12-04T20:13:10.000Z",
             "score": null,
-            "summary": "You can connect 17 more services to Copilot using GitHub-verified MCP servers. 🎉 Now in public preview for all Copilot plans.blog.github.com/changelog/2026…sYour browser does not support the video ta",
+            "summary": "x.com/arena/status/2…Arena.ai@arenaIntroducing the Arena 3D leaderboard in Code Arena! The first scores are in:- #1 Claude Fable 5.2 (xHigh): 1933 pts- #2 Claude Opus 5.5 (Max): 1915 pts- #3 GPT-6.2 S",
+            "cover": "https://pbs.twimg.com/profile_images/2017015061454438400/iNKfXZ_I_normal.jpg"
+          },
+          {
+            "id": 6785774,
+            "title": "No one has ever enjoyed hitting \"Press 1.\"\r\n\r\nAt ElevenLabs Summit NYC, guests tried ElevenAgents acro...",
+            "url": "https://x.com/ElevenLabs/status/2128930083750437306",
+            "source": "ElevenLabs(@elevenlabsio)",
+            "published_at": "2026-12-04T19:11:00.000Z",
+            "score": null,
+            "summary": "No one has ever enjoyed hitting &quot;Press 1.&quot;At ElevenLabs Summit NYC, guests tried ElevenAgents across seven industries, from healthcare and telecom to travel and financial services, to see wh",
             "cover": null
           },
           {
-            "id": 6770862,
-            "title": "v2.1.336",
-            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-            "source": "Release notes from claude-code",
-            "published_at": "2026-12-03T20:16:11.000Z",
+            "id": 6785175,
+            "title": "2026.49: Agent Questions",
+            "url": "https://stratechery.com/2026/agent-questions/",
+            "source": "Stratechery by Ben Thompson",
+            "published_at": "2026-12-04T18:00:00.000Z",
             "score": null,
-            "summary": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console",
+            "summary": "Welcome back to This Week in Stratechery!",
+            "cover": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/12/GettyImages-2307265617.jpg?resize=1700%2C1133&ssl=1"
+          },
+          {
+            "id": 6784908,
+            "title": "Qwen4-35B-A3B 开源，开源社区反馈不错。\r\n\r\n模型命名小科普（知道的忽略）：\r\n\r\nQwen 不用解释，就是阿里巴巴千问系列模型。\r\n\r\nB 是 Billion（十亿），35B 就是 350 亿参数...",
+            "url": "https://x.com/vista8/status/2128895470613516542",
+            "source": "向阳乔木(@vista8)",
+            "published_at": "2026-12-04T16:53:27.000Z",
+            "score": null,
+            "summary": "Qwen4-35B-A3B 开源，开源社区反馈不错。模型命名小科普（知道的忽略）：Qwen 不用解释，就是阿里巴巴千问系列模型。B 是 Billion（十亿），35B 就是 350 亿参数。A 是 Active（激活），A3B 就是&quot;每次只激活 30 亿参数&quot;。💬8🔄1❤️5👀1595📊8⚡ Powered by xgo.ing",
+            "cover": "https://pbs.twimg.com/media/HYta9EsbMAA4WB_.jpg"
+          },
+          {
+            "id": 6785552,
+            "title": "Build iOS & Android Apps with Claude Code, Expo, and Parallel AI Agents",
+            "url": "https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/",
+            "source": "freeCodeCamp.org",
+            "published_at": "2026-12-04T15:49:01.000Z",
+            "score": null,
+            "summary": "Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI coding agents access to them. Expo's QA Swarm workflow ",
             "cover": null
           },
           {
-            "id": 6772689,
-            "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-            "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-            "source": "Archive: 2026 - GitHub Changelog",
-            "published_at": "2026-12-03T20:05:47.000Z",
+            "id": 6783863,
+            "title": "本地 AMD 显卡部署 vLLM 复盘：从 Ubuntu 到并发压测",
+            "url": "https://paugram.com/tech/local-amd-gpu-vllm-review-from-ubuntu-to-testing.html",
+            "source": "保罗的小宇宙",
+            "published_at": "2026-12-04T13:06:00.000Z",
             "score": null,
-            "summary": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you ca",
+            "summary": "前面在学习大语言模型的部署实战，接触到 Ollama、vLLM、SGLang 三种常见方案。这次主要尝试 vLLM：本地部署，希望借助它的 KV / prefix cache 能力，支持多用户并发请求，提高 GPU 利用率。",
             "cover": null
           },
           {
-            "id": 6770795,
-            "title": "Show HN: Agent Reliability Forensics – a stdlib watchdog for silent LLM failures",
-            "url": "https://github.com/derbaroser-eng/agent-reliability-forensics",
-            "source": "Hacker News - Newest: &quot;LLM&quot;",
-            "published_at": "2026-12-03T19:36:42.000Z",
+            "id": 6784177,
+            "title": "AI Agent 做营销，已经强到能接手哪些工作？丨Greg Isenberg",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489704&idx=1&sn=d147ffbd46448f37b01d00a887955e18",
+            "source": "晚点再听LaterCast",
+            "published_at": "2026-12-04T12:53:00.000Z",
             "score": null,
-            "summary": "Free field guide and open-source watchdog: retry-storm case file, log envelope, fingerprints, four one-liner queries, 11 tests.",
-            "cover": null
+            "summary": "从数据接入到静态广告、数字人口播和真人协作，Cody Schneider演示AI营销流程，并讨论怎样检查质量、回收投放结果。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=6b8acdfd&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FUNwPtic6UWKYJglI43wrgq1VWM6Q2KdRPlqqwKnbfoUhuv0NjRzf7TknG12nwzQicO6SgEj9RDDSwfkqda1ic4fIpVEibrQRel79jFmjbCfs6BE%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 6776809,
-            "title": "Creative work is going agentic. So is Ideogram.\r\n\r\nIntroducing Ideogram CLI: generate images, videos, ...",
-            "url": "https://x.com/ideogram_ai/status/2128564756680229170",
-            "source": "Ideogram(@ideogram_ai)",
-            "published_at": "2026-12-03T18:59:19.000Z",
+            "id": 6783727,
+            "title": "甲小姐对话白硕：后量子密码时代的攻与防｜甲子光年",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzU5OTI0NTc3Mg==&mid=2247560948&idx=1&sn=87ee237a17bf76cfda79c18d8e619a2f",
+            "source": "甲子光年",
+            "published_at": "2026-12-04T12:49:00.000Z",
             "score": null,
-            "summary": "Creative work is going agentic. So is Ideogram.Introducing Ideogram CLI: generate images, videos, and vectors, and make precise edits from Claude Code, Codex, Cursor, or your terminal.Pay-as-you-go. N",
-            "cover": null
+            "summary": "2026年11月30日，Anthropic公开了四篇由Claude协助完成的格密码研究论文。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=2b40c354&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FbFSTWKiaqt9icVR5EfoscTeO5fjw0DGMjSR3mTNbybXyrcxVkKibWcEy7EhOluglpA7ia0D3htrUVQfEMLibOo6DHa5xV93k0WicOiaTQwWCOnXWdc%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 6783750,
+            "title": "借助幽灵粒子，检验时空的基本对称性",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA4NDU1MDY5OA==&mid=2653247461&idx=1&sn=e5062ed83c6e0637b0a7677ed3ef1698",
+            "source": "原理",
+            "published_at": "2026-12-04T12:30:00.000Z",
+            "score": null,
+            "summary": "洛伦兹不变性（Lorentz invariance）是粒子物理学标准模型和广义相对论所依赖的一种基本对称性，也是理解时空结构的核心原理。它意味着，对于所有惯性观测者而言，物理定律都具有相同的形式，实验结果也不受实验装置的空间取向和匀速运动状态的影响。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=6de2d8ff&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FtIcW54Co1nObVNza82PsicqLEhK5gclBpJHWeHWDAibumBCv0mM904RQcp8h4gw1W50H268rNdhPia6rbUZxEcDRljkHpeVys4X9hp7tCB1oe4%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 6783187,
+            "title": "完整剔除Claude偷写的毒代码！公开1套Gemini 4 Neon和Step 5的新工作流",
+            "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw==&mid=2247514377&idx=1&sn=7a92b4c69d48f3c1fa60fca3b4abc325",
+            "source": "卡尔的AI沃茨",
+            "published_at": "2026-12-04T11:09:00.000Z",
+            "score": null,
+            "summary": "前段时间我搭的AI提示语案例网站GoodCase，几乎全是Claude Opus5.5写出来的。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=94c024c6&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FVNz1x8bH8FzC29xDWRrz4Ku9olCfhzSibdskeFicqgNCEF36OfLl8db4Qx5A8v0bjly3fnVDmVMGZceNSpw90tgLlMBVGFzbMXxgASlPukv0g%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 6782949,
+            "title": "【大模型百科59】全网最全，最新Claude Code，Codex，Antigravity实际额度表",
+            "url": "https://linux.do/t/topic/3302172",
+            "source": "LINUX DO · 文档共建",
+            "published_at": "2026-12-04T11:01:39.000Z",
+            "score": null,
+            "summary": "数据来源：https://semianalysis.com/ 实测，付费行业数据库",
+            "cover": "https://cdn3.ldstatic.com/original/4X/b/4/9/b4921b9ebfa91dfd90d4cd7445b6a80e75be6269.png"
+          },
+          {
+            "id": 6784630,
+            "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
+            "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118101&idx=1&sn=f4e0fb1ab5a3dbda5d42c470bc007df2",
+            "source": "极客公园",
+            "published_at": "2026-12-04T11:00:00.000Z",
+            "score": null,
+            "summary": "20 年前，2006 年的春天。在那个还以自建机房为主流的年代里，亚马逊云科技推出了 Amazon S3，几个月后，Amazon EC2 也正式上线。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=58c88c06&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2Fz6JAVpoB67RpL4Zt0icFRfZQwH4DGKVBK2N3kiaYhGibDYzyeBCYdJJLhHIpdn2brXqQr4H1XtucVRej5Nus4AdicUzibbV9UoIGjicRxNoQXic8a0%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 6783169,
+            "title": "如何用国产芯片做出大参数前沿模型？深度拆解 MiniMax-M4 技术报告",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247839538&idx=1&sn=a2d1ea5acd3804d8a851a77294bfc2c1",
+            "source": "CSDN",
+            "published_at": "2026-12-04T10:42:00.000Z",
+            "score": null,
+            "summary": "当外部高端算力与显存规格双双受限，国产大模型已很难继续靠单纯堆卡支撑大规模训练与部署，竞争重心正转向模型架构与系统工程对每一单位算力和每一字节显存的压榨效率。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=428fd389&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FS1iaf4GgGjEyiaOVYDkYT3jPDnQ0ZKLwVFRE4Gj4ibBYicBZicTdYHhlPM9v14dSKLlLVw2h3jHehoicOEugZSUsL4Hwyn2tjS0LqYDnsLLf17W8o%2F0%3Fwx_fmt%3Djpeg"
           }
         ]
       },
@@ -337,103 +337,103 @@
         "desc": "未命中任何栏目关键词的入选内容",
         "items": [
           {
-            "id": 6763318,
-            "title": "黄仁勋闯关，英伟达还没上岸",
-            "url": "https://www.huxiu.com/article/4910452.html?f=rss",
+            "id": 6777919,
+            "title": "Customers are using Perplexity Multiagent for supply chain research: identifying suppliers who can g...",
+            "url": "https://x.com/AravSrinivas/status/2128632619307045194",
+            "source": "Aravind Srinivas(@AravSrinivas)",
+            "published_at": "2026-12-03T23:28:59.000Z",
+            "score": 72,
+            "summary": "Perplexity多智能体帮助一家美国机器人厂商将中国37.5%关税转移到墨西哥0%关税工厂，并拒绝了93%中国零件的越南方案（原产地规则不通过），最终把毛利率从11.5%提升至24.4%，还生成了交互式3D供应链沙盘。证明了多智能体在处理复杂跨境决策时的验证能力。",
+            "cover": "https://pbs.twimg.com/profile_images/1615440606456864769/FgBZT7uE_normal.jpg"
+          },
+          {
+            "id": 6778352,
+            "title": "黄仁勋听证会听感",
+            "url": "https://www.huxiu.com/article/4910796.html?f=rss",
             "source": "虎嗅",
-            "published_at": "2026-12-03T00:05:28.000Z",
-            "score": 78,
-            "summary": "黄仁勋12月1日赴国会接受闭门质询，原定7小时远超预期；同期英伟达将GTC首次搬到华盛顿，发布15项公告宣布与SpaceX合作开发太空超算平台Kyber Galaxy、联合台积电等在美建设最高5000亿美元计算基础设施，同时收紧东南亚四国芯片出口。核心趋势：英伟达正把自己从全球商品重塑为美国国家战略资产。",
-            "cover": null
+            "published_at": "2026-12-04T00:59:22.000Z",
+            "score": 71,
+            "summary": "黄仁勋12月3日在美国参议院银行委员会公开质询中，罕见承认英伟达芯片存在走私现象，与此前坚决否认的立场形成转变。两党议员对其回答普遍不满，尤其质疑其过往说法的真实性。出口管制立场也随之软化，默认最先进芯片不应出口。参议员Elizabeth Warren明确表示明年将再次传唤黄仁勋。",
+            "cover": "https://img.huxiucdn.com/article/content/26-12-04/47e2dc7c-1a09-44be-87bc-f7f962d39210.png?imageView2/2/w/1000/format/png/interlace/1/q/85"
           },
           {
-            "id": 6765580,
-            "title": "领英 AI 帖子泛滥：占比超四成，平台治理措施效果有限",
-            "url": "https://www.ithome.com/1/036/258.htm",
-            "source": "IT之家",
-            "published_at": "2026-12-03T06:39:57.000Z",
-            "score": 66,
-            "summary": "GPTZero分析1000万条领英帖子发现：AI生成内容占比从3月约30%升至7月42%，Pangram数据也显示长帖AI率41%。领英治理措施（举报按钮、降权）仅让增幅趋稳，未逆转趋势。平台将'优质AI辅助'与'劣质批量生成'区分对待，目前降曝光40%。",
-            "cover": "https://img.ithome.com/newsuploadfiles/2026/12/db4b4039-7a78-48e9-9a63-d741c5dbffd6.jpg?x-bce-process=image/format,f_auto"
-          },
-          {
-            "id": 6777014,
-            "title": "Could AI be used to predict pregnancy complications?",
-            "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-            "source": "MIT News - Artificial intelligence",
-            "published_at": "2026-12-03T22:00:00.000Z",
+            "id": 6793256,
+            "title": "一位101岁老人的“长寿密码”+这套“长寿公式”：每天做好3件事，或可延寿近10年！现在开始不晚",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA3MjAzMDMwMg==&mid=2654602655&idx=1&sn=fea06948721d5e217a5f5218b2ab3c1f",
+            "source": "CCTV生活圈",
+            "published_at": "2026-12-04T22:00:00.000Z",
             "score": null,
-            "summary": "The United States has the highest maternal mortality rate across high-income nations. That number is especially pronounced in marginalized groups across the U.S.&nbsp;",
-            "cover": null
+            "summary": "在四川成都，101岁的丁奶奶是远近闻名的运动达人：打篮球、网球、乒乓球、转呼啦圈、抛接球，动作利落、笑声爽朗。刮风下雨出不了门，家里处处都是健身器材——沙发能练全身，借助栏杆能做俯卧撑和下肢练习，躺在床上也能练腹部肌肉。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=dba19ebf&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FHDvbibrBuRgdcEYTH4tWr0ZHG2jF17hEM7p82SNlrWbC0sOHdaiaHXGpnOWBOZiap9nnvlBNoZKwib5HTDQMIIHtUPGVTaU8d3O4rs9WjAQiazMg%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 6776915,
-            "title": "A UK startup is trying to refreeze the Arctic, one layer of ice at a time",
-            "url": "https://timesofindia.indiatimes.com/science/nature/uk-startup-real-ice-aims-to-refreeze-arctic-sea-ice-in-groundbreaking-experiment/articleshow/136056683.cms",
-            "source": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-            "published_at": "2026-12-03T22:00:00.000Z",
+            "id": 6793257,
+            "title": "冬主闭藏，别乱进补！分清4种不适，调理不走弯路",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA3MjAzMDMwMg==&mid=2654602655&idx=2&sn=294a5193684e260b04581dc26c10aba3",
+            "source": "CCTV生活圈",
+            "published_at": "2026-12-04T22:00:00.000Z",
             "score": null,
-            "summary": "Real Ice is pioneering a groundbreaking experiment in Canada, focusing on thickening Arctic sea ice during the winter months. By employing a method that pumps seawater onto the ice's surface, it aims ",
-            "cover": "https://timesofindia.indiatimes.com/photo/136056683.cms"
+            "summary": "冬天本该是“藏”的季节可很多人做的恰恰相反屋里热得像夏天白天不见太阳晚上熬夜忙着进补结果导致情绪低落、身体发",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=29250fa0&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FHDvbibrBuRgfRs6iaGt38Z58TPKJY1uic2UZNsgjwXrGjKX7RKE4nQc3ZtGiaENeSlJSKP8nX2B4TcRWBlEwtFEW4HzwG0JW0XdvP9oTDmKY7X4%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 6777156,
-            "title": "Dune 3 is getting an IMAX projector-shaped popcorn bucket",
-            "url": "https://www.engadget.com/2335582/dune-3-is-getting-an-imax-projector-shaped-popcorn-bucket/",
-            "source": "Engadget",
-            "published_at": "2026-12-03T21:58:26.000Z",
+            "id": 6786057,
+            "title": "Chinese-Linked Hackers Said to Have Used Artex AI Tool To Breach US Agencies",
+            "url": "https://it.slashdot.org/story/26/12/04/2157220/chinese-linked-hackers-said-to-have-used-artex-ai-tool-to-breach-us-agencies?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+            "source": "Slashdot",
+            "published_at": "2026-12-04T22:00:00.000Z",
             "score": null,
-            "summary": "If only the real ones were this easy to make.",
-            "cover": "https://www.engadget.com/img/gallery/dune-3-is-getting-its-own-imax-projector-shaped-popcorn-bucket/intro-1796334430.jpg"
+            "summary": "U.S. officials believe China-linked hackers used an advanced AI-powered hacking tool called Artex to breach several federal agencies (source may be paywalled; alternative source), including the CIA, F",
+            "cover": "https://a.fsdn.com/sd/twitter_icon_large.png"
           },
           {
-            "id": 6776908,
-            "title": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
-            "url": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
-            "source": "NYT &gt; World News",
-            "published_at": "2026-12-03T21:57:50.000Z",
-            "score": null,
-            "summary": "Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.",
-            "cover": null
-          },
-          {
-            "id": 6777111,
-            "title": "Apple Music Replay, iOS 27.3 beta 3, Ask9to5Mac",
-            "url": "https://9to5mac.com/2026/12/03/happy-hour-619/",
-            "source": "9to5Mac",
-            "published_at": "2026-12-03T21:57:00.000Z",
-            "score": null,
-            "summary": "Benjamin and Chance talk about the latest incarnation of Apple Music Replay, the new Apple Podcasts Replay, and the launch of the not-really-red PRODUCT(RED) range. Also, iOS 27.3 beta 3 is out and Ap",
-            "cover": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&strip=all&w=1600"
-          },
-          {
-            "id": 6777579,
-            "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds - NPR",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRW9Hb1FOZkpuWFA1YzZwZmZQc1NjcjBkTkpRR2oxS050X3A2bFEzREFBR01BcU5KZzVELWwxc1ZRX0g3a2JJakRIZHJaNWpCUlJFbUs0dVBFOFNCMVBmOG92ZjkwTWlBWlozUTJHanAtTjNYdGNrUTZWSXVVNmpNX3cyZ1IzRFk?oc=5",
+            "id": 6792374,
+            "title": "San Diego State vs Boise State Prediction, Top Picks Tonight: College Football Pac-12 Championship - Covers.com",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWxLdWtVREJ5WHRhMnd4N0F4WFpCTU1ndFViaWRFRjdRbW14UjFnSlBkWlp3YklXanZsWlFuZEJ6ZXpLSkJRWjROX3lCMzZXT2lMV2VkNHRhVC1fNEtHbkxrS1l3M3pSMmtuSVRqOHNuenRsWjZwUDR1aWRzcjAwRVpCajVIODZWeW1Pb1ZUdE04NFQ0aEU3TTlZR0toYmVpREZwaWFDRXU?oc=5",
             "source": "Top stories - Google News",
-            "published_at": "2026-12-03T21:55:01.000Z",
+            "published_at": "2026-12-04T21:59:00.000Z",
             "score": null,
-            "summary": "Supreme Court rules against parent challenging state vaccine laws on religious grounds&nbsp;&nbsp;NPRSupreme Court rejects another religious challenge to vaccine mandates&nbsp;&nbsp;USA TodayCourt dec",
+            "summary": "San Diego State vs Boise State Prediction, Top Picks Tonight: College Football Pac-12 Championship&nbsp;&nbsp;Covers.comLIVE game thread: At the half Boise State leads San Diego State 21-3&nbsp;&nbsp;",
             "cover": null
           },
           {
-            "id": 6776769,
-            "title": "100% agree with @dwarkesh_sp's concern here! Asymmetry of power, capabilities and wealth is the bigg...",
-            "url": "https://x.com/ClementDelangue/status/2128607989242470803",
-            "source": "clem &#129303;(@ClementDelangue)",
-            "published_at": "2026-12-03T21:51:06.000Z",
+            "id": 6785996,
+            "title": "Kubernetes Ingress Occasionally Routes Requests to an Older Version of My Application After Deployment",
+            "url": "https://discuss.kubernetes.io/t/kubernetes-ingress-occasionally-routes-requests-to-an-older-version-of-my-application-after-deployment/35780",
+            "source": "Kubernetes · General Discussions",
+            "published_at": "2026-12-04T21:53:51.000Z",
             "score": null,
-            "summary": "100% agree with @dwarkesh_sp&#39;s concern here! Asymmetry of power, capabilities and wealth is the biggest risk in AIDwarkesh Patel@dwarkesh_spI’m worried that by default, the intelligence explosion ",
-            "cover": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_normal.jpg"
+            "summary": "I am developing an application that runs inside a Kubernetes cluster, with multiple application replicas handling incoming requests through a Kubernetes Ingress resource. The application is updated re",
+            "cover": null
           },
           {
-            "id": 6778138,
-            "title": "He met Warren Buffett at 6. Then annual trips to Berkshire Hathaway's meeting helped shape his life - AP News",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYm5zYi1rQW1UTnZIU0pUblFzZDY2V1l6QkJlMkdqXzlvdFhObDhMS0dyODc2TE9senM0cFpKN3V2Q2FoZUZETVVLUEoxeU9kbVVUOTlzNlpTOTBKOTA1VE1XQnZDWkwzQ2FRbW5ZZXZRNk5YQWlkakg1RU1YT096bFc1clFSNUd1YlBnVnRtcm1EbVZaMW9sY3ZxOUNSWlNGSy1DeHEyZC0ybm5zRVpNSm9fS2dtTFhBWVhtV2xmTVdyQQ?oc=5",
-            "source": "Top stories - Google News",
-            "published_at": "2026-12-03T21:51:00.000Z",
+            "id": 6786024,
+            "title": "rust-v0.176.0-alpha.12",
+            "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.12",
+            "source": "Release notes from codex",
+            "published_at": "2026-12-04T21:53:25.000Z",
             "score": null,
-            "summary": "He met Warren Buffett at 6. Then annual trips to Berkshire Hathaway's meeting helped shape his life&nbsp;&nbsp;AP NewsWarren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96&nbsp;&nbsp;",
+            "summary": "Release 0.176.0-alpha.12",
+            "cover": null
+          },
+          {
+            "id": 6794035,
+            "title": "How Disney Became Vexed by ‘Hexed’ - The Hollywood Reporter",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb055b2huVFVOTUtRX0dkU2VwZURDSGlvWDJIQkFQLVdDcHdXY3Jad1d2WE9RNTVoSGk3bk1MS29icDhaWUpBLW9sdFZWM25KTmJoR2tJMEZQdzRIN3ZHb3Z0ZTRaODh1dXJfSEJLS3VweHdMSm9SNmhTbVl0N1ZHZTdJbTVFVEpfS0tSeFFnWW9QZUR1bUs4dw?oc=5",
+            "source": "Top stories - Google News",
+            "published_at": "2026-12-04T21:52:47.000Z",
+            "score": null,
+            "summary": "How Disney Became Vexed by ‘Hexed’&nbsp;&nbsp;The Hollywood ReporterDisney’s ‘Hexed’ Is Hollywood’s Latest Original Animated Film to Flop&nbsp;&nbsp;WSJ10 other films to watch if you liked Disney’s ‘H",
+            "cover": null
+          },
+          {
+            "id": 6785962,
+            "title": "A Statement on Replacing Ed25519, and on Quantum-Secure polyproto",
+            "url": "https://polyproto.org/blog/2026/12/04/pqc-situation",
+            "source": "Lobsters",
+            "published_at": "2026-12-04T21:51:50.000Z",
+            "score": null,
+            "summary": "Comments",
             "cover": null
           }
         ]
@@ -441,18 +441,18 @@
     ],
     "stats": {
       "schemaVersion": 1,
-      "candidates": 460,
-      "articles": 460,
+      "candidates": 456,
+      "articles": 456,
       "sections": 4,
       "prescreen": {
         "cap": 2,
-        "pool": 4685,
-        "poolSources": 436,
+        "pool": 4563,
+        "poolSources": 413,
         "kept": 500,
-        "keptSources": 319
+        "keptSources": 309
       },
       "totalItems": 41
     }
   },
-  "generated_at": "2026-12-04T02:29:14.806Z"
+  "generated_at": "2026-12-05T09:42:01.389Z"
 }
