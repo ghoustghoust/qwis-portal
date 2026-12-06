@@ -645,6 +645,20 @@
       "fail_count": 0
     },
     {
+      "id": 710,
+      "type": "x",
+      "name": "AK(@_akhaliq)",
+      "url": "https://api.xgo.ing/rss/user/341f7b9f8d9b477e8bb200caa7f32c6e",
+      "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
+      "group_id": 30,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 711,
       "type": "rss",
       "name": "ALBERTAZ",
@@ -7085,6 +7099,20 @@
       "fail_count": 0
     },
     {
+      "id": 1057,
+      "type": "x",
+      "name": "The Rundown AI(@TheRundownAI)",
+      "url": "https://api.xgo.ing/rss/user/83b1ea38940b4a1d81ea57d1ffb12ad7",
+      "avatar": "https://pbs.twimg.com/profile_images/1672707817197965312/zsxkJv_T_normal.jpg",
+      "group_id": 18,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1058,
       "type": "rss",
       "name": "The Startup Junkies Podcast",
@@ -7673,20 +7701,6 @@
       "fail_count": 0
     },
     {
-      "id": 1086,
-      "type": "rss",
-      "name": "World news | The Guardian",
-      "url": "https://www.theguardian.com/world/rss",
-      "avatar": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png",
-      "group_id": 34,
-      "spotlight": 1,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 1087,
       "type": "rss",
       "name": "WuSiYu Blog",
@@ -7987,34 +8001,6 @@
       "url": "https://rss.arxiv.org/rss/cs.AI",
       "avatar": "https://rss.arxiv.org/favicon.ico",
       "group_id": 18,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1108,
-      "type": "rss",
-      "name": "cs.CV updates on arXiv.org",
-      "url": "https://export.arxiv.org/rss/cs.CV",
-      "avatar": "https://export.arxiv.org/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1109,
-      "type": "rss",
-      "name": "cs.LG updates on arXiv.org",
-      "url": "https://export.arxiv.org/rss/cs.LG",
-      "avatar": "https://export.arxiv.org/favicon.ico",
-      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -9107,20 +9093,6 @@
       "url": "https://wechat2rss.bestblogs.dev/feed/3b6a03a990ff85053770442121052b9c769306ca.xml",
       "avatar": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM6iceJUXc0DRpibTw5PgajUhTc0ZGIXLRfK3QyKLghf2ibIg/0",
       "group_id": 15,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1160,
-      "type": "rss",
-      "name": "九仞之行",
-      "url": "https://styunlen.cn/feed",
-      "avatar": "https://styunlen.cn/favicon.ico",
-      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -10445,20 +10417,6 @@
       "fail_count": 0
     },
     {
-      "id": 1193,
-      "type": "x",
-      "name": "向阳乔木(@vista8)",
-      "url": "https://api.xgo.ing/rss/user/9de19c78f7454ad08c956c1a00d237fe",
-      "avatar": "https://pbs.twimg.com/profile_images/1960882043249942533/h4J39ERy_normal.jpg",
-      "group_id": 30,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 168,
       "type": "rss",
       "name": "向阳乔木推荐看",
@@ -10647,6 +10605,20 @@
       "url": "https://wechat2rss.bestblogs.dev/feed/be3f8c28433331ae342e0c3dd77da3a4b29a1f0a.xml",
       "avatar": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM4oPzoLTqL3SCZTkh3J719Bn6iauHV979lY7cicDWU94vDA/0",
       "group_id": 15,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1199,
+      "type": "rss",
+      "name": "土木坛子",
+      "url": "https://tumutanzi.com/feed",
+      "avatar": "https://tumutanzi.com/favicon.ico",
+      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -12639,8 +12611,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 2
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1248,
@@ -14701,20 +14673,6 @@
       "fail_count": 0
     },
     {
-      "id": 1295,
-      "type": "rss",
-      "name": "维基萌",
-      "url": "https://www.wikimoe.com/rss.php",
-      "avatar": "https://www.wikimoe.com/upload/siteImg/siteLogo.webp?v=1775921949781",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 336,
       "type": "rss",
       "name": "网信中国",
@@ -15933,6 +15891,20 @@
       "fail_count": 0
     },
     {
+      "id": 1322,
+      "type": "rss",
+      "name": "迷途小书童的Note",
+      "url": "https://xugaoxiang.com/feed",
+      "avatar": "https://xugaoxiang.com/wp-content/uploads/2020/05/cropped-logo-32x32.png",
+      "group_id": 21,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 172,
       "type": "rss",
       "name": "通义实验室",
@@ -16759,5 +16731,5 @@
       "fail_count": 0
     }
   ],
-  "generated_at": "2026-12-05T09:42:01.768Z"
+  "generated_at": "2026-12-06T09:23:57.280Z"
 }
