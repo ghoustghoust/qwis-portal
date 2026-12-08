@@ -1457,20 +1457,6 @@
       "fail_count": 0
     },
     {
-      "id": 754,
-      "type": "rss",
-      "name": "Blog | Phodal - A Growth Engineer",
-      "url": "https://www.phodal.com/blog/feeds/rss/",
-      "avatar": null,
-      "group_id": 19,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 501,
       "type": "rss",
       "name": "BranD的好奇心",
@@ -2723,20 +2709,6 @@
       "url": "https://bili33.top/atom.xml",
       "avatar": "https://bili33.top/favicon.ico",
       "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 815,
-      "type": "x",
-      "name": "Gary Marcus(@GaryMarcus)",
-      "url": "https://api.xgo.ing/rss/user/35a38c5646d946fb894d8c30c1d9629e",
-      "avatar": "https://pbs.twimg.com/profile_images/2048405471900606464/kPeRHI2z_normal.jpg",
-      "group_id": 30,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -4263,20 +4235,6 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMLtBahI5DMrt0NPvDSoIRQ",
       "avatar": null,
       "group_id": 26,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 900,
-      "type": "rss",
-      "name": "Macin",
-      "url": "https://www.macin.org/atom.xml",
-      "avatar": null,
-      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -6329,20 +6287,6 @@
       "fail_count": 0
     },
     {
-      "id": 1013,
-      "type": "rss",
-      "name": "Show HN",
-      "url": "https://hnrss.org/show",
-      "avatar": "https://hnrss.org/favicon.ico",
-      "group_id": 34,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 572,
       "type": "youtube",
       "name": "Silicon Valley Girl",
@@ -7547,20 +7491,6 @@
       "fail_count": 0
     },
     {
-      "id": 1081,
-      "type": "rss",
-      "name": "WSH",
-      "url": "https://www.wsh233.cn/feed.xml",
-      "avatar": null,
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 503,
       "type": "rss",
       "name": "Wallpaper中文版",
@@ -8023,10 +7953,10 @@
       "fail_count": 0
     },
     {
-      "id": 1107,
+      "id": 1109,
       "type": "rss",
-      "name": "cs.CL updates on arXiv.org",
-      "url": "https://export.arxiv.org/rss/cs.CL",
+      "name": "cs.LG updates on arXiv.org",
+      "url": "https://export.arxiv.org/rss/cs.LG",
       "avatar": "https://export.arxiv.org/favicon.ico",
       "group_id": null,
       "spotlight": 0,
@@ -8379,20 +8309,6 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZMli3czZnd1uoc1ShTouQw",
       "avatar": null,
       "group_id": 26,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1131,
-      "type": "x",
-      "name": "lmarena.ai(@lmarena_ai)",
-      "url": "https://api.xgo.ing/rss/user/f01b088d5a39473e854b07143df77ec5",
-      "avatar": "https://pbs.twimg.com/profile_images/2017015061454438400/iNKfXZ_I_normal.jpg",
-      "group_id": 18,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -9045,20 +8961,6 @@
       "fail_count": 0
     },
     {
-      "id": 363,
-      "type": "rss",
-      "name": "中国新闻周刊",
-      "url": "https://wechat2rss.bestblogs.dev/feed/d54b08f4e62345d5516c26fbff3de9e499f18cfb.xml",
-      "avatar": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM7IPhF5bMgNmQicGMYMOWiciaZp8Npj7VspibYbuGyNa4G0Tw/0",
-      "group_id": 20,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 494,
       "type": "rss",
       "name": "中国金融四十人论坛",
@@ -9135,6 +9037,20 @@
       "url": "https://wechat2rss.bestblogs.dev/feed/3b6a03a990ff85053770442121052b9c769306ca.xml",
       "avatar": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM6iceJUXc0DRpibTw5PgajUhTc0ZGIXLRfK3QyKLghf2ibIg/0",
       "group_id": 15,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1160,
+      "type": "rss",
+      "name": "九仞之行",
+      "url": "https://styunlen.cn/feed",
+      "avatar": "https://styunlen.cn/favicon.ico",
+      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -13133,6 +13049,20 @@
       "fail_count": 0
     },
     {
+      "id": 64,
+      "type": "hotlist",
+      "name": "每天60秒读懂世界",
+      "url": "hotlist60s://60s",
+      "avatar": null,
+      "group_id": 2,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 382,
       "type": "rss",
       "name": "每日经济新闻",
@@ -14665,6 +14595,20 @@
       "url": "https://wechat2rss.bestblogs.dev/feed/05efb1c4cf91e5a37443cc323150ea38a838e9fd.xml",
       "avatar": "https://wx.qlogo.cn/mmhead/Hp9HAaP9GFBVmbU3pqVVPwf1ic2JzbBfvNN5HPmYABicgUtEPNAtJtaUetgoI7VMmKutksEn9JVUw/0",
       "group_id": 22,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1295,
+      "type": "rss",
+      "name": "维基萌",
+      "url": "https://www.wikimoe.com/rss.php",
+      "avatar": "https://www.wikimoe.com/upload/siteImg/siteLogo.webp?v=1775921949781",
+      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -16423,20 +16367,6 @@
       "fail_count": 0
     },
     {
-      "id": 1334,
-      "type": "rss",
-      "name": "青石坞",
-      "url": "https://www.qs5.org/feed/",
-      "avatar": "https://www.qs5.org/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 261,
       "type": "rss",
       "name": "青稞AI",
@@ -16717,5 +16647,5 @@
       "fail_count": 0
     }
   ],
-  "generated_at": "2026-12-07T10:27:07.259Z"
+  "generated_at": "2026-12-08T12:18:24.149Z"
 }
