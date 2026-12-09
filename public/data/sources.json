@@ -323,20 +323,6 @@
       "fail_count": 0
     },
     {
-      "id": 705,
-      "type": "x",
-      "name": "AI SDK(@aisdk)",
-      "url": "https://api.xgo.ing/rss/user/22af005b21ec45b1a4503acca777b7f0",
-      "avatar": "https://pbs.twimg.com/profile_images/1856739755280527360/qPyTbiar_normal.jpg",
-      "group_id": 18,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 512,
       "type": "youtube",
       "name": "AI Search",
@@ -2479,6 +2465,20 @@
       "fail_count": 0
     },
     {
+      "id": 800,
+      "type": "rss",
+      "name": "Fei's Tours &amp; Tales",
+      "url": "https://www.feifun.cn/feed.xml",
+      "avatar": "https://www.feifun.cn/favicon.ico",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 801,
       "type": "rss",
       "name": "Feld Thoughts",
@@ -2569,6 +2569,20 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA",
       "avatar": null,
       "group_id": 16,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 807,
+      "type": "x",
+      "name": "Fireworks AI(@FireworksAI_HQ)",
+      "url": "https://api.xgo.ing/rss/user/9f35c76341554bd78c2b9e63dc4fa5d8",
+      "avatar": "https://pbs.twimg.com/profile_images/1776371265839980544/PUpa_Ui0_normal.jpg",
+      "group_id": 18,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -2737,6 +2751,20 @@
       "url": "https://api.xgo.ing/rss/user/9cb3b60e689e4445a7fbdfd0be144126",
       "avatar": "https://pbs.twimg.com/profile_images/1644898947272671233/7959WGOK_normal.jpg",
       "group_id": 30,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 818,
+      "type": "x",
+      "name": "Genspark(@genspark_ai)",
+      "url": "https://api.xgo.ing/rss/user/71ffd342cb5d478185ef7d55bdfca011",
+      "avatar": "https://pbs.twimg.com/profile_images/1782715833099382784/R6nadR8G_normal.jpg",
+      "group_id": 18,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -3662,6 +3690,20 @@
       "avatar": "https://pbs.twimg.com/profile_images/2059297321695793152/EA6xt7NP_normal.jpg",
       "group_id": 30,
       "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 868,
+      "type": "x",
+      "name": "Justine Moore(@venturetwins)",
+      "url": "https://api.xgo.ing/rss/user/c61046471f174d86bc0eb76cb44a21c3",
+      "avatar": "https://pbs.twimg.com/profile_images/2080756230893838336/q4VqZuw2_normal.jpg",
+      "group_id": 30,
+      "spotlight": 1,
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
@@ -6287,6 +6329,20 @@
       "fail_count": 0
     },
     {
+      "id": 1012,
+      "type": "rss",
+      "name": "ShineKid",
+      "url": "https://shinekid.com/feed/",
+      "avatar": "https://shinekid.com/favicon.ico",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 572,
       "type": "youtube",
       "name": "Silicon Valley Girl",
@@ -7323,6 +7379,20 @@
       "fail_count": 0
     },
     {
+      "id": 1069,
+      "type": "x",
+      "name": "Tw93(@HiTw93)",
+      "url": "https://api.xgo.ing/rss/user/665fc88440fd4436acbc2e630d824926",
+      "avatar": "https://pbs.twimg.com/profile_images/1960753219115868169/EOxKSK4w_normal.jpg",
+      "group_id": 30,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 544,
       "type": "youtube",
       "name": "Two Minute Papers",
@@ -7743,6 +7813,20 @@
       "fail_count": 0
     },
     {
+      "id": 1093,
+      "type": "x",
+      "name": "Yangyi(@Yangyixxxx)",
+      "url": "https://api.xgo.ing/rss/user/66c40de71a9842fda4853b7d9d1d20da",
+      "avatar": "https://pbs.twimg.com/profile_images/2006199964930879488/FCF1YJ0u_normal.jpg",
+      "group_id": 30,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1094,
       "type": "x",
       "name": "Yann LeCun(@ylecun)",
@@ -7945,6 +8029,20 @@
       "url": "https://rss.arxiv.org/rss/cs.AI",
       "avatar": "https://rss.arxiv.org/favicon.ico",
       "group_id": 18,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1108,
+      "type": "rss",
+      "name": "cs.CV updates on arXiv.org",
+      "url": "https://export.arxiv.org/rss/cs.CV",
+      "avatar": "https://export.arxiv.org/favicon.ico",
+      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -10329,8 +10427,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 1
     },
     {
       "id": 486,
@@ -12881,6 +12979,20 @@
       "fail_count": 0
     },
     {
+      "id": 675,
+      "type": "rss",
+      "name": "梁永安的播客",
+      "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/61bc1762e5fdeb81a8db115c",
+      "avatar": "https://image.xyzcdn.net/FvIoHGddh56FQPpqqZbG5QrDapdy.jpg@small",
+      "group_id": 17,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1254,
       "type": "rss",
       "name": "梅之夏",
@@ -13041,20 +13153,6 @@
       "url": "https://blog.canyie.top/atom.xml",
       "avatar": null,
       "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 64,
-      "type": "hotlist",
-      "name": "每天60秒读懂世界",
-      "url": "hotlist60s://60s",
-      "avatar": null,
-      "group_id": 2,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -14189,6 +14287,20 @@
       "url": "http://mercurychong.blogspot.com/feeds/posts/default",
       "avatar": "http://mercurychong.blogspot.com/favicon.ico",
       "group_id": 23,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1287,
+      "type": "rss",
+      "name": "码录集",
+      "url": "https://www.coderlog.net/rss.xml",
+      "avatar": "https://www.coderlog.net/favicon.ico",
+      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -16647,5 +16759,5 @@
       "fail_count": 0
     }
   ],
-  "generated_at": "2026-12-08T12:18:24.149Z"
+  "generated_at": "2026-12-09T13:29:48.653Z"
 }
