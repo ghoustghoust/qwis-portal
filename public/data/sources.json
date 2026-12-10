@@ -351,6 +351,20 @@
       "fail_count": 0
     },
     {
+      "id": 706,
+      "type": "x",
+      "name": "AI Will(@FinanceYF5)",
+      "url": "https://api.xgo.ing/rss/user/aa74321087f9405a872fd9a76b743bf8",
+      "avatar": "https://pbs.twimg.com/profile_images/1896818103016935424/ucw3T2uW_normal.jpg",
+      "group_id": 18,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 707,
       "type": "x",
       "name": "AI at Meta(@AIatMeta)",
@@ -1435,6 +1449,20 @@
       "url": "https://blog.lyunvy.top/atom.xml",
       "avatar": "https://blog.lyunvy.top/images/favicon.webp",
       "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 754,
+      "type": "rss",
+      "name": "Blog | Phodal - A Growth Engineer",
+      "url": "https://www.phodal.com/blog/feeds/rss/",
+      "avatar": null,
+      "group_id": 19,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -2751,20 +2779,6 @@
       "url": "https://api.xgo.ing/rss/user/9cb3b60e689e4445a7fbdfd0be144126",
       "avatar": "https://pbs.twimg.com/profile_images/1644898947272671233/7959WGOK_normal.jpg",
       "group_id": 30,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 818,
-      "type": "x",
-      "name": "Genspark(@genspark_ai)",
-      "url": "https://api.xgo.ing/rss/user/71ffd342cb5d478185ef7d55bdfca011",
-      "avatar": "https://pbs.twimg.com/profile_images/1782715833099382784/R6nadR8G_normal.jpg",
-      "group_id": 18,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -5181,20 +5195,6 @@
       "fail_count": 0
     },
     {
-      "id": 944,
-      "type": "rss",
-      "name": "PLOS One",
-      "url": "https://journals.plos.org/plosone/feed/atom",
-      "avatar": null,
-      "group_id": null,
-      "spotlight": 1,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 253,
       "type": "rss",
       "name": "PM圈子",
@@ -5271,6 +5271,20 @@
       "url": "https://api.xgo.ing/rss/user/b9912ac9a29042cf8c834419dc44cb1f",
       "avatar": "https://pbs.twimg.com/profile_images/1635194645612208129/CdsMv5Hz_normal.jpg",
       "group_id": 18,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 947,
+      "type": "x",
+      "name": "Paul Graham(@paulg)",
+      "url": "https://api.xgo.ing/rss/user/900549ddadf04e839d3f7a17ebaba3fc",
+      "avatar": "https://pbs.twimg.com/profile_images/1824002576/pg-railsconf_normal.jpg",
+      "group_id": 30,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -6329,12 +6343,12 @@
       "fail_count": 0
     },
     {
-      "id": 1012,
+      "id": 1013,
       "type": "rss",
-      "name": "ShineKid",
-      "url": "https://shinekid.com/feed/",
-      "avatar": "https://shinekid.com/favicon.ico",
-      "group_id": null,
+      "name": "Show HN",
+      "url": "https://hnrss.org/show",
+      "avatar": "https://hnrss.org/favicon.ico",
+      "group_id": 34,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -7463,34 +7477,6 @@
       "fail_count": 0
     },
     {
-      "id": 1073,
-      "type": "rss",
-      "name": "V2EX",
-      "url": "https://v2ex.com/index.xml",
-      "avatar": "https://v2ex.com/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1074,
-      "type": "rss",
-      "name": "V2EX · 创意",
-      "url": "https://www.v2ex.com/feed/tab/creative.xml",
-      "avatar": "https://www.v2ex.com/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 1075,
       "type": "rss",
       "name": "V2EX · 技术",
@@ -7525,20 +7511,6 @@
       "url": "https://vercel.com/atom",
       "avatar": "https://vercel.com/favicon.ico",
       "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1079,
-      "type": "x",
-      "name": "Viking(@vikingmute)",
-      "url": "https://api.xgo.ing/rss/user/aab44cb2665a49258cd81f63b0b55192",
-      "avatar": "https://pbs.twimg.com/profile_images/725179208528322560/TPjU7qop_normal.jpg",
-      "group_id": 30,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -7953,6 +7925,20 @@
       "fail_count": 0
     },
     {
+      "id": 1100,
+      "type": "x",
+      "name": "andrew chen(@andrewchen)",
+      "url": "https://api.xgo.ing/rss/user/a3eb6beb2d894da3a9b7ab6d2e46790e",
+      "avatar": "https://pbs.twimg.com/profile_images/1610236905643249664/OdYs6aWP_normal.jpg",
+      "group_id": 30,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1102,
       "type": "rss",
       "name": "by Upsangel",
@@ -8029,34 +8015,6 @@
       "url": "https://rss.arxiv.org/rss/cs.AI",
       "avatar": "https://rss.arxiv.org/favicon.ico",
       "group_id": 18,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1108,
-      "type": "rss",
-      "name": "cs.CV updates on arXiv.org",
-      "url": "https://export.arxiv.org/rss/cs.CV",
-      "avatar": "https://export.arxiv.org/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1109,
-      "type": "rss",
-      "name": "cs.LG updates on arXiv.org",
-      "url": "https://export.arxiv.org/rss/cs.LG",
-      "avatar": "https://export.arxiv.org/favicon.ico",
-      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -8961,6 +8919,20 @@
       "fail_count": 0
     },
     {
+      "id": 1154,
+      "type": "rss",
+      "name": "专享生活",
+      "url": "https://zhjwork.online/feed",
+      "avatar": "https://zhjwork.online/favicon.ico",
+      "group_id": 21,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 281,
       "type": "rss",
       "name": "世界银行",
@@ -9051,6 +9023,20 @@
       "url": "https://wechat2rss.bestblogs.dev/feed/7bd19c521ac941dc14c425a562c80b6db2914e0d.xml",
       "avatar": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM7plsUHVYR9uI3UiaZwVsRMgkBCPtPtAA53cwnib44ZdrvQ/0",
       "group_id": 15,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 363,
+      "type": "rss",
+      "name": "中国新闻周刊",
+      "url": "https://wechat2rss.bestblogs.dev/feed/d54b08f4e62345d5516c26fbff3de9e499f18cfb.xml",
+      "avatar": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM7IPhF5bMgNmQicGMYMOWiciaZp8Npj7VspibYbuGyNa4G0Tw/0",
+      "group_id": 20,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -10427,8 +10413,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 486,
@@ -12993,20 +12979,6 @@
       "fail_count": 0
     },
     {
-      "id": 1254,
-      "type": "rss",
-      "name": "梅之夏",
-      "url": "https://blog.mcenahle.page/feed.xml",
-      "avatar": "https://blog.mcenahle.page/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 399,
       "type": "rss",
       "name": "梅斯医学",
@@ -13125,6 +13097,20 @@
       "url": "https://wechat2rss.bestblogs.dev/feed/7f1dc0e04603db8e1ddadfc4beea4a190af49cf6.xml",
       "avatar": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM4MvOm7CBFRTpZkBic7fHzrJyf039VsNo1DH7nmKOMCjQA/0",
       "group_id": 15,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1258,
+      "type": "x",
+      "name": "歸藏(guizang.ai)(@op7418)",
+      "url": "https://api.xgo.ing/rss/user/831fac36aa0a49a9af79f35dc1c9b5d9",
+      "avatar": "https://pbs.twimg.com/profile_images/1636981205504786434/xDl77JIw_normal.jpg",
+      "group_id": 18,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -16759,5 +16745,5 @@
       "fail_count": 0
     }
   ],
-  "generated_at": "2026-12-09T13:29:48.653Z"
+  "generated_at": "2026-12-10T15:55:54.406Z"
 }
