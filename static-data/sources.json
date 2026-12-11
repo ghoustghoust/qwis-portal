@@ -2815,6 +2815,20 @@
       "fail_count": 0
     },
     {
+      "id": 821,
+      "type": "rss",
+      "name": "Gino Notes",
+      "url": "https://www.ginonotes.com/feed.xml",
+      "avatar": null,
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 622,
       "type": "youtube",
       "name": "GitHub",
@@ -3109,20 +3123,6 @@
       "fail_count": 0
     },
     {
-      "id": 70,
-      "type": "rss",
-      "name": "Hacker News 首页",
-      "url": "https://hnrss.org/frontpage",
-      "avatar": "https://news.ycombinator.com/favicon.ico",
-      "group_id": 7,
-      "spotlight": 1,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 835,
       "type": "rss",
       "name": "Hacking Humans",
@@ -3256,20 +3256,6 @@
       "avatar": "https://huggingface.co/favicon.ico",
       "group_id": 1,
       "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 842,
-      "type": "x",
-      "name": "Hugging Face(@huggingface)",
-      "url": "https://api.xgo.ing/rss/user/fc16750ce50741f1b1f05ea1fb29436f",
-      "avatar": "https://pbs.twimg.com/profile_images/1991559933473497089/mbrRS49P_normal.jpg",
-      "group_id": 30,
-      "spotlight": 1,
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
@@ -4775,20 +4761,6 @@
       "fail_count": 0
     },
     {
-      "id": 923,
-      "type": "x",
-      "name": "NVIDIA AI(@NVIDIAAI)",
-      "url": "https://api.xgo.ing/rss/user/05f1492e43514dc3862a076d3697c390",
-      "avatar": "https://pbs.twimg.com/profile_images/2055340743552831488/me-KUIug_normal.png",
-      "group_id": 18,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 924,
       "type": "rss",
       "name": "NYT &gt; Climate and Environment",
@@ -5635,20 +5607,6 @@
       "url": "https://qwenlm.github.io/blog/index.xml",
       "avatar": "https://github.com/QwenLM.png",
       "group_id": 1,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 966,
-      "type": "x",
-      "name": "Qwen(@Alibaba_Qwen)",
-      "url": "https://api.xgo.ing/rss/user/80032d016d654eb4afe741ff34b7643d",
-      "avatar": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_normal.jpg",
-      "group_id": 30,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -6693,20 +6651,6 @@
       "fail_count": 0
     },
     {
-      "id": 1032,
-      "type": "x",
-      "name": "Suhail(@Suhail)",
-      "url": "https://api.xgo.ing/rss/user/c961547e08df4396b3ab69367a07a1cd",
-      "avatar": "https://pbs.twimg.com/profile_images/1898611158330077184/oCfpUSm-_normal.jpg",
-      "group_id": 18,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 1033,
       "type": "x",
       "name": "Sundar Pichai(@sundarpichai)",
@@ -6782,6 +6726,20 @@
       "name": "SuperTechFans",
       "url": "https://www.supertechfans.com/cn/index.xml",
       "avatar": null,
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1039,
+      "type": "rss",
+      "name": "Surmon.me",
+      "url": "https://surmon.me/rss.xml",
+      "avatar": "https://surmon.me/icon.png",
       "group_id": null,
       "spotlight": 0,
       "muted": 0,
@@ -7785,6 +7743,20 @@
       "fail_count": 0
     },
     {
+      "id": 1092,
+      "type": "rss",
+      "name": "YangXuan's Blog",
+      "url": "https://yangxuan.ai/feed/",
+      "avatar": "https://yangxuan.ai/favicon.ico",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1093,
       "type": "x",
       "name": "Yangyi(@Yangyixxxx)",
@@ -7917,20 +7889,6 @@
       "url": "https://blog.liua.us.ci/rss.xml",
       "avatar": "https://blog.liua.us.ci/favicon.ico",
       "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1100,
-      "type": "x",
-      "name": "andrew chen(@andrewchen)",
-      "url": "https://api.xgo.ing/rss/user/a3eb6beb2d894da3a9b7ab6d2e46790e",
-      "avatar": "https://pbs.twimg.com/profile_images/1610236905643249664/OdYs6aWP_normal.jpg",
-      "group_id": 30,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -8463,6 +8421,20 @@
       "url": "https://oldj.net/feed",
       "avatar": "https://oldj.net/favicon.ico",
       "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1137,
+      "type": "x",
+      "name": "ollama(@ollama)",
+      "url": "https://api.xgo.ing/rss/user/6326c63a2dfa445bbde88bea0c3112c2",
+      "avatar": "https://pbs.twimg.com/profile_images/2045273960666071040/rCjCIwiC_normal.jpg",
+      "group_id": 30,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -15317,20 +15289,6 @@
       "fail_count": 0
     },
     {
-      "id": 1310,
-      "type": "rss",
-      "name": "蓝点网",
-      "url": "https://www.landiannews.com/feed",
-      "avatar": null,
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 1311,
       "type": "rss",
       "name": "虎嗅",
@@ -16745,5 +16703,5 @@
       "fail_count": 0
     }
   ],
-  "generated_at": "2026-12-10T15:55:54.406Z"
+  "generated_at": "2026-12-11T17:01:25.762Z"
 }

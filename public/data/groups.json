@@ -47,7 +47,7 @@
       "kind": "article",
       "name": "国际科技",
       "sort": 7,
-      "source_count": 6
+      "source_count": 5
     },
     {
       "id": 8,
@@ -117,7 +117,7 @@
       "kind": "article",
       "name": "人工智能",
       "sort": 18,
-      "source_count": 88
+      "source_count": 86
     },
     {
       "id": 19,
@@ -180,7 +180,7 @@
       "kind": "article",
       "name": "X 推文",
       "sort": 26,
-      "source_count": 63
+      "source_count": 61
     },
     {
       "id": 27,
@@ -232,5 +232,5 @@
       "source_count": 5
     }
   ],
-  "generated_at": "2026-12-10T15:55:54.537Z"
+  "generated_at": "2026-12-11T17:01:25.898Z"
 }
