@@ -1037,20 +1037,6 @@
       "fail_count": 0
     },
     {
-      "id": 612,
-      "type": "youtube",
-      "name": "Anthony Vicino",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpTupIxGdmt3sTpOHjegwxQ",
-      "avatar": null,
-      "group_id": 16,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 21,
       "type": "rss",
       "name": "Anthropic",
@@ -3119,8 +3105,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 1
     },
     {
       "id": 835,
@@ -4705,20 +4691,6 @@
       "fail_count": 0
     },
     {
-      "id": 606,
-      "type": "youtube",
-      "name": "NNgroup",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2oCugzU6W8-h95W7eBTUEg",
-      "avatar": null,
-      "group_id": 28,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 343,
       "type": "rss",
       "name": "NOV心理",
@@ -5167,6 +5139,20 @@
       "fail_count": 0
     },
     {
+      "id": 944,
+      "type": "rss",
+      "name": "PLOS One",
+      "url": "https://journals.plos.org/plosone/feed/atom",
+      "avatar": null,
+      "group_id": null,
+      "spotlight": 1,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 253,
       "type": "rss",
       "name": "PM圈子",
@@ -5313,6 +5299,20 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0SclYU4iiQRihtmDnak-gQ",
       "avatar": null,
       "group_id": 26,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 951,
+      "type": "x",
+      "name": "Pika(@pika_labs)",
+      "url": "https://api.xgo.ing/rss/user/3306d8b253ec4e03aca3c2e9967e7119",
+      "avatar": "https://pbs.twimg.com/profile_images/2084681725800861696/_N_l4Le5_normal.jpg",
+      "group_id": 30,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -6125,20 +6125,6 @@
       "url": "https://wechat2rss.bestblogs.dev/feed/a0f20f6277c356668a2567632a67e15b0413f395.xml",
       "avatar": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM6LOaKgaYFhaWTQxfLIiammpurGejhDrZCmLnOZM0hTdmA/0",
       "group_id": 15,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 571,
-      "type": "youtube",
-      "name": "Sabin Civil Engineering",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqZQJ4600a9wIfMPbYc60OQ",
-      "avatar": null,
-      "group_id": 27,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -7435,6 +7421,34 @@
       "fail_count": 0
     },
     {
+      "id": 1073,
+      "type": "rss",
+      "name": "V2EX",
+      "url": "https://v2ex.com/index.xml",
+      "avatar": "https://v2ex.com/favicon.ico",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1074,
+      "type": "rss",
+      "name": "V2EX · 创意",
+      "url": "https://www.v2ex.com/feed/tab/creative.xml",
+      "avatar": "https://www.v2ex.com/favicon.ico",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1075,
       "type": "rss",
       "name": "V2EX · 技术",
@@ -7482,6 +7496,20 @@
       "name": "Visual Studio Blog",
       "url": "https://devblogs.microsoft.com/visualstudio/feed/",
       "avatar": "https://devblogs.microsoft.com/visualstudio/wp-content/uploads/sites/4/2018/10/Microsoft-Favicon.png",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1081,
+      "type": "rss",
+      "name": "WSH",
+      "url": "https://www.wsh233.cn/feed.xml",
+      "avatar": null,
       "group_id": null,
       "spotlight": 0,
       "muted": 0,
@@ -9779,20 +9807,6 @@
       "url": "https://wechat2rss.bestblogs.dev/feed/0bbf4e1271c70b60721eb2ce4126f11943d14558.xml",
       "avatar": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM5rKbz5Aodmeb1tWIAMeh8fh7VUwmLWtQCgXYPKBEoibvg/0",
       "group_id": 15,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1175,
-      "type": "rss",
-      "name": "刘郎阁",
-      "url": "https://vjo.cc/feed/",
-      "avatar": null,
-      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -12943,6 +12957,20 @@
       "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/61bc1762e5fdeb81a8db115c",
       "avatar": "https://image.xyzcdn.net/FvIoHGddh56FQPpqqZbG5QrDapdy.jpg@small",
       "group_id": 17,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1254,
+      "type": "rss",
+      "name": "梅之夏",
+      "url": "https://blog.mcenahle.page/feed.xml",
+      "avatar": "https://blog.mcenahle.page/favicon.ico",
+      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -16703,5 +16731,5 @@
       "fail_count": 0
     }
   ],
-  "generated_at": "2026-12-11T17:01:25.762Z"
+  "generated_at": "2026-12-12T16:00:08.993Z"
 }
