@@ -1,7 +1,7 @@
 {
   "report": {
-    "id": 231,
-    "generated_at": "2026-12-12T15:32:55.371Z",
+    "id": 234,
+    "generated_at": "2026-12-13T14:22:17.073Z",
     "window_hours": 30,
     "sections": [
       {
@@ -9,44 +9,24 @@
         "desc": "新公开的课程、训练营与社群招募",
         "items": [
           {
-            "id": 6881621,
-            "title": "Design Lab第一课｜用AI开启作品集全新表达",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzkzMzQ5MDA5Ng==&mid=2247512326&idx=1&sn=f21b61745f32eb20e6a5cde8cd93022c",
-            "source": "通往AGI之路",
-            "published_at": "2026-12-11T12:51:00.000Z",
+            "id": 6884983,
+            "title": "别嘲笑塔图姆的MVP，这是篮球的真谛",
+            "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTAzMjY2NQ==&mid=2656300298&idx=1&sn=d42df45a7d95671046f3d0babdc55b9c",
+            "source": "杨毅侃球",
+            "published_at": "2026-12-12T07:08:00.000Z",
             "score": null,
-            "summary": "由 WaytoAGI 与 AIGC 先锋学会共同发起的「Design Lab 设计系列课程」正式开启！",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=92fea8da&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FOviaV5sL7k5JuqKbleXCJKph0sqR46Lrsicz6wibuCQfUqwlsGeNmqQBDicvWY9JBQ32eUoyF1DTeejj3K6UFThWNWlgHYlmhjQjjichO0GTYU3s%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "在为巴特勒大学招募高中毕业生时，布拉德·史蒂文斯一直相信，光通过球员对球队主场的反应，他就能看出这是一个什么样的人。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=a9398bd8&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2Foe6jvXo9jhXuM5ckhljDJwCK3q1yhTtHzQvmehmzxSou4YWc5iaVV4qia2Z5MAINM2xjqmKW6CWeIkQ1xx3fjZjGQd7POvTDtR0k91H5I6fLc%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 6885957,
-            "title": "上海活动招募｜陈冲首次艺术展特别对谈：从《猫鱼》到“魔豆”",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5NzIwMTIyMQ==&mid=2650542476&idx=2&sn=87d288254fca8f0a0e817a82139138b4",
-            "source": "理想国imaginist",
-            "published_at": "2026-12-11T04:45:00.000Z",
+            "id": 6884154,
+            "title": "GPT-6.3 Astra发布，解锁音频理解；央视曝光 AI 短剧课程骗局；《GTA 6》获 TGA 2026 年度游戏｜极客早知道",
+            "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118870&idx=1&sn=e13ffa1435c7aa09212367873cdaed13",
+            "source": "极客公园",
+            "published_at": "2026-12-12T00:43:00.000Z",
             "score": null,
-            "summary": "“‘我叫陈冲，我爸爸叫陈星荣，我妈妈叫张安中，我家住在平江路170弄10号’。在那些动荡的岁月，这句话让我安心—我知道自己是谁，我有归属。”",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=ab8187eb&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2F8yXlU3aKA9s7V5tS0UJFCK2ia4tsYtDfyT7WDbYLFqOViaNUERDV2iaxvoEqLMhuicDknJSiaRq10CsoAP8BzIqf1vFL0755Wt4iaWD5885p8QibF0%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 6885233,
-            "title": "年费社群",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzU1MDQwNTgzMg==&mid=2247566846&idx=2&sn=41278be2df9f80979357a5f186afd6e0",
-            "source": "一天一篇经济学人",
-            "published_at": "2026-12-11T01:13:00.000Z",
-            "score": null,
-            "summary": "打开就有原文、译文、注释和音频，工作日一篇精读加一份双语早报。先试读一篇完整的，再决定要不要加入。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=a1c739fe&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FNJwcCSVB39mANFJtIYEqaf6tpiataiakT4oQ5deS9wQib069KjbLVibZf7b6AC6icUpVviacXiaQq6F2pB7VrNic8A2qlAWtxba7va94Pa1vbmfvwAw%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 6870892,
-            "title": "世界顶级媒体是怎么卖课的",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDI5OTkyOA==&mid=2665923116&idx=2&sn=dbcdacef2bb38f64ccff564c4930086b",
-            "source": "一条",
-            "published_at": "2026-12-11T01:00:00.000Z",
-            "score": null,
-            "summary": "要知道 BBC 也是有课程的，纽约时报也是有课程的。就纽约时报的教育课程的这个事业部的收入，一年也有好几千万美金。纽约时报、华盛顿邮报这样的顶尖媒体都有自己的夏校，而且这部分的收入是他们近年增长最快的。像纽约时报的夏校是面对十五岁到十八岁的高中生，收费非常贵。走读的大概六千多美金，要是住宿的，应该是七千多美金。百分之四十是由中国人、韩国人、日本人这些亚裔贡献的。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=a4cc0784&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FibicDQQkq5lsJjRicU0Lj8WIGW2094QOcicD1ICO52o3iaX9XhURyJmeaxKvmicj64nYB8CGDPBkeEbicib6XaYI98rATplhTqNI4VvEZgZz4gd4oKI%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "DeepMind 推出 AlphaFold Kinome 模型；曝 Kimi 将发布首款 Flash 模型；消息称苹果新测 4 款 Pro 机型。",
+            "cover": "https://wechat2rss.xlab.app/img-proxy/?k=6ddc90ec&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2Fz6JAVpoB67SMFpNvaHaKibryF1PI0OAm94ERZvgCr53S5O2Est9vPqjOwtPssp3Z7GNOPctlRUHo4uh7gFyXqeWia8G3omGZGGiaHtDxgoJSHQ%2F0%3Fwx_fmt%3Djpeg"
           }
         ]
       },
@@ -55,154 +35,154 @@
         "desc": "标了重点的来源,内容全部进此栏",
         "items": [
           {
-            "id": 6882651,
-            "title": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again",
-            "url": "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-            "source": "InfoQ — News",
-            "published_at": "2026-12-11T22:00:00.000Z",
-            "score": null,
-            "summary": "For the first time in C++ history, the C++ 26 draft, finalized last March, lost the national-body ballot and was sent back to theISO committee for further review. Most objections were centered on Cont",
-            "cover": "https://res.infoq.com/news/2026/12/cpp-26-contracts-objections/en/headerimage/cpp-26-feature-complete-1797025941583.jpeg"
-          },
-          {
-            "id": 6882801,
-            "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
-            "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
+            "id": 6894925,
+            "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+            "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
             "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-            "published_at": "2026-12-11T21:57:05.000Z",
+            "published_at": "2026-12-12T21:41:21.000Z",
             "score": null,
-            "summary": "As the Indian leader&#039;s supporters welcome renewed ties, Sikh activists claim Canada is prioritising trade over safety.",
+            "summary": "Local Muslim leaders say anti-Muslim rhetoric helped fuel the attack and call for elected officials to act.",
             "cover": null
           },
           {
-            "id": 6882539,
-            "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-            "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
-            "source": "The Verge",
-            "published_at": "2026-12-11T21:30:00.000Z",
+            "id": 6894887,
+            "title": "Man GPT-6.3 Astra is really good at video editing. \r\n\r\nI asked it to watch viral hype videos on TikTok...",
+            "url": "https://x.com/venturetwins/status/2131858940925448696",
+            "source": "Justine Moore(@venturetwins)",
+            "published_at": "2026-12-12T21:09:14.000Z",
             "score": null,
-            "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem",
-            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/microsdexpress.jpg?quality=90&strip=all&crop=0,0,100,100"
-          },
-          {
-            "id": 6882625,
-            "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
-            "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
-            "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-            "published_at": "2026-12-11T21:26:44.000Z",
-            "score": null,
-            "summary": "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays.",
+            "summary": "Man GPT-6.3 Astra is really good at video editing. I asked it to watch viral hype videos on TikTok and make one for Jensen.It pulled and downloaded all of these clips itself, fit them to the lyrics, a",
             "cover": null
           },
           {
-            "id": 6882734,
-            "title": "Build with audio understanding in GPT-6.3 Astra: https://t.co/1e3uZmHAhL\r\n\r\nBuild with video understan...",
-            "url": "https://x.com/OpenAIDevs/status/2131497492093288662",
-            "source": "OpenAI Developers(@OpenAIDevs)",
-            "published_at": "2026-12-11T21:12:58.000Z",
-            "score": null,
-            "summary": "Build with audio understanding in GPT-6.3 Astra: developers.openai.com/api/docs/guide…Build with video understanding in GPT-6.3 Astra: developers.openai.com/api/docs/guide…💬0🔄2❤️36👀5931📊5⚡ Powered",
-            "cover": null
-          },
-          {
-            "id": 6882735,
-            "title": "A few things you can try with audio and video understanding:\r\n\r\n• Analyze a product feedback video as ...",
-            "url": "https://x.com/OpenAIDevs/status/2131497015427342416",
-            "source": "OpenAI Developers(@OpenAIDevs)",
-            "published_at": "2026-12-11T21:11:04.000Z",
-            "score": null,
-            "summary": "A few things you can try with audio and video understanding:• Analyze a product feedback video as input and give it to your agents to file a ticket • Edit videos and animations to refine timing, motio",
-            "cover": null
-          },
-          {
-            "id": 6882653,
-            "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-            "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News — News",
-            "published_at": "2026-12-11T20:56:01.000Z",
-            "score": null,
-            "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-            "cover": null
-          },
-          {
-            "id": 6882385,
-            "title": "Trump set to meet Xi for the fourth time this year at G20 summit",
-            "url": "https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit",
-            "source": "NPR Topics: World",
-            "published_at": "2026-12-11T20:54:21.000Z",
-            "score": null,
-            "summary": "Leaders from the world's biggest economies gather in Florida next week. A fourth in-person meeting between President Trump and China's Xi Jinping is one of the most consequential events expected.",
-            "cover": null
-          },
-          {
-            "id": 6882540,
-            "title": "Matic is making a robot with arms",
-            "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
-            "source": "The Verge",
-            "published_at": "2026-12-11T20:46:00.000Z",
-            "score": null,
-            "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes,",
-            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all&crop=0,0,100,100"
-          },
-          {
-            "id": 6882634,
-            "title": "How encryption works, and why AI has cryptographers worried",
-            "url": "https://www.scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried/",
-            "source": "Scientific American Content: Global",
-            "published_at": "2026-12-11T20:43:00.000Z",
-            "score": null,
-            "summary": "AI is getting better at solving the kinds of math problems we count on to keep our digital secrets safe. What does that mean for the future of cryptography?",
-            "cover": null
-          },
-          {
-            "id": 6882555,
-            "title": "3 cheers for 3x usage!\r\n\r\nChatGPT Plus, Pro and Business users get 3× more usage with GPT-6.3 Astra th...",
-            "url": "https://x.com/ChatGPT/status/2131484928181407932",
-            "source": "ChatGPT(@ChatGPTapp)",
-            "published_at": "2026-12-11T20:23:02.000Z",
-            "score": null,
-            "summary": "3 cheers for 3x usage!ChatGPT Plus, Pro and Business users get 3× more usage with GPT-6.3 Astra than GPT-6.2 Astra on the same plan.Explore your biggest ideas in areas like design, gaming, and enterta",
-            "cover": null
-          },
-          {
-            "id": 6882556,
-            "title": "GPT-6.3 is incredible at completing complex professional polished work.\r\n\r\nThis model is also substant...",
-            "url": "https://x.com/ChatGPT/status/2131484877002555572",
-            "source": "ChatGPT(@ChatGPTapp)",
-            "published_at": "2026-12-11T20:22:50.000Z",
-            "score": null,
-            "summary": "GPT-6.3 is incredible at completing complex professional polished work.This model is also substantially better at creating and editing videos and animations—bringing vivid worlds to life, with more na",
-            "cover": null
-          },
-          {
-            "id": 6882476,
-            "title": "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise,...",
-            "url": "https://x.com/OpenAI/status/2131479599213351401",
-            "source": "OpenAI(@OpenAI)",
-            "published_at": "2026-12-11T20:01:52.000Z",
-            "score": null,
-            "summary": "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users.In the API, gpt-6.3-astra is our fastest frontier model to date, with the same standa",
-            "cover": null
-          },
-          {
-            "id": 6882477,
-            "title": "With Persistent mode, GPT-6.3 Astra can spend more time, even over a day, on one request.\r\n\r\nThat extr...",
-            "url": "https://x.com/OpenAI/status/2131479151567843480",
-            "source": "OpenAI(@OpenAI)",
-            "published_at": "2026-12-11T20:00:05.000Z",
-            "score": null,
-            "summary": "With Persistent mode, GPT-6.3 Astra can spend more time, even over a day, on one request.That extra time allows it to explore more ambitious approaches and improve its work through repeated experiment",
-            "cover": "https://pbs.twimg.com/media/HZSI-vMbAAA4njs.png"
-          },
-          {
-            "id": 6882558,
-            "title": "If the review agent says there's a bug, make it reproduce the bug.\r\n\r\n@lucasmeijer asks for proof a us...",
-            "url": "https://x.com/aiDotEngineer/status/2131479134652235813",
+            "id": 6894632,
+            "title": "Some alerts can wait until morning.\r\n\r\n@KaranVaidya6 of @composio on security agents that page a human...",
+            "url": "https://x.com/aiDotEngineer/status/2131841525646602457",
             "source": "AI Engineer(@aiDotEngineer)",
-            "published_at": "2026-12-11T20:00:01.000Z",
+            "published_at": "2026-12-12T20:00:02.000Z",
             "score": null,
-            "summary": "If the review agent says there&#39;s a bug, make it reproduce the bug.@lucasmeijer asks for proof a user can actually hit each finding. It helps with imaginary edge cases, though the review still cost",
-            "cover": "https://pbs.twimg.com/media/HZQC-hDXUAAzFNz.jpg"
+            "summary": "Some alerts can wait until morning.@KaranVaidya6 of @composio on security agents that page a human for suspicious activity and queue the rest, plus SRE agents that check what changed after a deploy.Fu",
+            "cover": "https://pbs.twimg.com/media/HZE8IiDWIAEQtfs.jpg"
+          },
+          {
+            "id": 6894531,
+            "title": "Researchers derailed AI cyberattacks with video games",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+            "source": "The Verge",
+            "published_at": "2026-12-12T19:13:02.000Z",
+            "score": null,
+            "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perfor",
+            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100"
+          },
+          {
+            "id": 6894488,
+            "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+            "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News — News",
+            "published_at": "2026-12-12T18:15:40.000Z",
+            "score": null,
+            "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+            "cover": null
+          },
+          {
+            "id": 6894361,
+            "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+            "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+            "source": "The Verge",
+            "published_at": "2026-12-12T18:00:00.000Z",
+            "score": null,
+            "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as pos",
+            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/glossyRAWshowcase.jpg?quality=90&strip=all&crop=0,0,100,100"
+          },
+          {
+            "id": 6894272,
+            "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+            "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC News — News",
+            "published_at": "2026-12-12T17:59:21.000Z",
+            "score": null,
+            "summary": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
+            "cover": null
+          },
+          {
+            "id": 6894084,
+            "title": "This week, Andrew Ng argues that chatbots are poor tools for learning.\r\n\r\nIn a University of Pennsylva...",
+            "url": "https://x.com/DeepLearningAI/status/2131781244060930499",
+            "source": "DeepLearning.AI(@DeepLearningAI)",
+            "published_at": "2026-12-12T16:00:29.000Z",
+            "score": null,
+            "summary": "This week, Andrew Ng argues that chatbots are poor tools for learning.In a University of Pennsylvania study, students with GPT-4 access did much better on practice problems but scored 17% lower on a c",
+            "cover": "https://pbs.twimg.com/media/HZWbvntWMAASuVr.jpg"
+          },
+          {
+            "id": 6893489,
+            "title": "How often do you have to fix the fix?\r\n\r\n@luke_alvoeiro of @factory tracks changes that merge without ...",
+            "url": "https://x.com/aiDotEngineer/status/2131762572680741052",
+            "source": "AI Engineer(@aiDotEngineer)",
+            "published_at": "2026-12-12T14:46:18.000Z",
+            "score": null,
+            "summary": "How often do you have to fix the fix?@luke_alvoeiro of @factory tracks changes that merge without needing a revert or another repair. Compare human and agent PRs, then decide how much autonomy the age",
+            "cover": "https://pbs.twimg.com/media/HZWKhLQXEAEy90-.jpg"
+          },
+          {
+            "id": 6892436,
+            "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+            "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+            "source": "NPR Topics: World",
+            "published_at": "2026-12-12T14:05:15.000Z",
+            "score": null,
+            "summary": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
+            "cover": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7936x5291+0+0/resize/7936x5291!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fca%2Fc5%2F24f0fb6d41dcad13cb74e84294be%2Fap26346353838663.jpg"
+          },
+          {
+            "id": 6891745,
+            "title": "Will the UN enter the new year without a secretary-general?",
+            "url": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general",
+            "source": "NPR Topics: World",
+            "published_at": "2026-12-12T12:40:41.000Z",
+            "score": null,
+            "summary": "Will the Security Council finally agree on who should be the next Secretary General or will the world body be leaderless in the new year? That's the question many UN watchers are asking these days",
+            "cover": null
+          },
+          {
+            "id": 6892526,
+            "title": "Meet the mysterious life lurking under the polar ice caps",
+            "url": "https://www.scientificamerican.com/article/meet-the-mysterious-life-lurking-under-the-polar-ice-caps/",
+            "source": "Scientific American Content: Global",
+            "published_at": "2026-12-12T12:00:00.000Z",
+            "score": null,
+            "summary": "To the bacteria, algae and viruses that have lived in this inhospitable world for millennia, it&rsquo;s a place to survive and thrive&mdash;and it offers clues about possible life on other planets",
+            "cover": null
+          },
+          {
+            "id": 6889166,
+            "title": "She Listened to Misinformation About Vitamin K Shots. Then Her Son’s Brain Started Bleeding.",
+            "url": "https://www.propublica.org/article/vitamin-k-shots-maha-misinformation-influencers",
+            "source": "ProPublica",
+            "published_at": "2026-12-12T11:00:00.000Z",
+            "score": null,
+            "summary": "Late one night in 2020, after she put her daughter to bed, Kelli came across an Instagram reel that made a familiar assertion in an unfamiliar context: God doesn’t make mistakes.&nbsp;",
+            "cover": "https://www.propublica.org/wp-content/uploads/2026/12/0G6A1906_maxHeight_3000_maxWidth_3000.jpg?w=1149"
+          },
+          {
+            "id": 6891780,
+            "title": "Shower epiphanies are real. Neuroscience explains why they happen",
+            "url": "https://www.scientificamerican.com/article/shower-epiphanies-are-real-neuroscience-explains-why-they-happen/",
+            "source": "Scientific American Content: Global",
+            "published_at": "2026-12-12T11:00:00.000Z",
+            "score": null,
+            "summary": "Showers may be the &ldquo;perfect incubator&rdquo; for ideas",
+            "cover": null
+          },
+          {
+            "id": 6888691,
+            "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+            "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+            "source": "NYT &gt; Technology",
+            "published_at": "2026-12-12T10:00:09.000Z",
+            "score": null,
+            "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
+            "cover": null
           }
         ]
       },
@@ -211,154 +191,154 @@
         "desc": "模型、Agent 与工程链路的技术动向",
         "items": [
           {
-            "id": 6869725,
-            "title": "Claude密码学禁令能挡住多少风险",
-            "url": "https://lukefan.com/2026/12/11/claude-cryptography-ban-bitcoin-wallet-risks/",
-            "source": "老范讲故事｜AI、大模型与商业世界的故事",
-            "published_at": "2026-12-11T00:30:00.000Z",
-            "score": 78,
-            "summary": "Anthropic 12月8日禁止所有用户（含认证研究者）用Claude研究破解现有密码，叠加其11月30日发布的四篇格密码论文指出量子算法可加速破解ML-KEM/ML-DSA，比特币单周从59000跌到40800美元。做安全架构的工程师该重估格密码余量；做AI产品的PM该关注使用条款正成为安全研究的实际边界。",
-            "cover": "https://pictures.lukefan.com/claude-cryptography-ban-bitcoin-wallet-risks/claude-cryptography-ban-bitcoin-wallet-risks-01.jpg"
-          },
-          {
-            "id": 6870729,
-            "title": "Claude工程负责人：你把AI用的太小了",
-            "url": "https://chegva.com/6847.html",
-            "source": "CHEGVA",
-            "published_at": "2026-12-11T03:03:50.000Z",
-            "score": 70,
-            "summary": "Anthropic工程经理Felix Rieseberg指出：多数人的AI用法还停在'人拆解、AI执行最后一步'的传送带模式，应把完整目标和数据权限直接交给模型。他给出的分层判断——自动化（2小时变10分钟）vs 能力增强（让外行做内行的事）——可以用Pavo在NASA数据中用Claude发现潜在新行星的案例验证。对读者的意义：下次写提示词前，先问自己'我是在交动作还是交目标'，把任务往上推一层直",
-            "cover": "https://cdn.chegva.com/ueditor/php/upload/image/20261211/1796961136484720.png"
-          },
-          {
-            "id": 6869394,
-            "title": "DeepSeek谋IPO，估值或冲破1.6万亿超越阿里",
-            "url": "https://www.huxiu.com/article/4912615.html?f=rss",
+            "id": 6883433,
+            "title": "OpenAI和Anthropic的ARR，已经不够用了",
+            "url": "https://www.huxiu.com/article/4912923.html?f=rss",
             "source": "虎嗅",
-            "published_at": "2026-12-10T23:31:34.000Z",
-            "score": 68,
-            "summary": "DeepSeek拟以约2500亿美元（1.6763万亿人民币）估值于2027年2月递交科创板上市申请，将超阿里当前市值。底层支撑是R1训练总成本仅约600万美元即比肩OpenAI o1，半年间估值从4000亿→6000亿→1.67万亿三级跳，标志中国AI从'烧钱换算力'进入'低成本模型驱动资本定价'阶段。",
+            "published_at": "2026-12-12T02:35:03.000Z",
+            "score": 78,
+            "summary": "OpenAI 11月ARR约500亿美元、低于内部目标20%，但这不等于AI需求放缓——真正的增量已流向开源模型。OpenRouter数据显示开源Token占比一年内从31%飙至78%，Menlo Ventures调研400名美国企业AI负责人后发现，89%的开源模型支出流向中国模型。对中国工程师和PM，这意味着模型选型和推理成本决策的地缘逻辑已被改写。",
+            "cover": "https://img.huxiucdn.com/article/content/26-12-12/7d55f252-57b6-4e8b-b0e5-f1debb99be09.png?imageView2/2/w/1000/format/png/interlace/1/q/85"
+          },
+          {
+            "id": 6883454,
+            "title": "字节跳动AI视频模型路线图浮现",
+            "url": "https://www.tmtpost.com/8237831.html",
+            "source": "钛媒体：引领未来商业与生活新知",
+            "published_at": "2026-12-12T02:27:15.000Z",
+            "score": 65,
+            "summary": "字节将Seedance 2.6（45秒/70项素材）压到2026年12月底、3.0推迟至2027年2月，直接导火索是阿里HappyWan于12月8日抢先放出45秒/70项规格。2.6不是终局产品，而是一道防线：在旗舰就位前消除30秒对45秒的参数落差，防止创作者工作流被对手锁定。",
+            "cover": "https://images.tmtpost.com/uploads/images/2023/tkrss/235y46jytg3.png"
+          },
+          {
+            "id": 6894900,
+            "title": "Ask HN: What's Going on with ChatGPT MCP, Plugins, Apps, etc.?",
+            "url": "https://news.ycombinator.com/item?id=50869595",
+            "source": "Ask HN",
+            "published_at": "2026-12-12T21:06:02.000Z",
+            "score": null,
+            "summary": "I wrote a little recipe app for fun. I thought it'd be nice to have ChatGPT help me upload and organize my recipes. After an hour or two of frustration, I've given up on that.I didn't really want to i",
             "cover": null
           },
           {
-            "id": 6885204,
-            "title": "突发！OpenAI发布GPT-6.3 Astra：简直可以叫作 GPT-7，视觉能力逆天，重回巅峰",
-            "url": "https://mp.weixin.qq.com/s?__biz=Mzg3MTkxMjYzOA==&mid=2247520887&idx=1&sn=bfec0f0d8c94b9a1ab03c5d75b1055a8",
-            "source": "AI寒武纪",
-            "published_at": "2026-12-11T21:27:00.000Z",
+            "id": 6896351,
+            "title": "Vol. 180 AI 2026，像过了一个世纪",
+            "url": "https://www.xiaoyuzhoufm.com/episode/6b1e20103138cd2cca3c8d45",
+            "source": "枫言枫语",
+            "published_at": "2026-12-12T20:24:40.000Z",
             "score": null,
-            "summary": "OpenAI刚刚正式发布了全新的旗舰模型GPT-6.3 Astra扳回一局，在编程、工程设计和专业工作上全部刷新纪录，而且运行成本最低只要claude的十分之一，视觉能力更是强出天际线，无法形容的强大。 它好到简直可以叫作 GPT-7。 你想要的几乎任何东西，它都能变出来，同时原生支持音频和视频理解的世界模型。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=010c039a&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FkJjlNiczXgKqvPPTKp8Rgic30gzpeq83pReolQHlYCmMHFqsQXibIlg6BVxLIhFEC0QYyKd0icApo44L2qr6slmibD0Sl2cb1pOtjBvwhpGFytUs%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "2026年感觉过得很慢，因为AI的变化实在太快太大，年初的SOTA模型到了年底就变成牛夫人了。",
+            "cover": "https://cdn.justinbot.com/wp-content/uploads/2026/12/Podcast-Cover-v180-scaled.png"
           },
           {
-            "id": 6882267,
-            "title": "PolyLoss 家族：损失的多种形式",
-            "url": "https://dreams.plus/blog/2026/0021-poly-loss-jia-zu-sun-shi-de-duo-zhong-xing-shi",
-            "source": "Lex Blog",
-            "published_at": "2026-12-11T19:33:04.000Z",
+            "id": 6896333,
+            "title": "为什么我不建议给 Agent 封“运营官”？",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzI1MTUxNzgxMA==&mid=2247504027&idx=1&sn=eab229ea18a8467de38183210d11155d",
+            "source": "刘小排r",
+            "published_at": "2026-12-12T16:56:00.000Z",
             "score": null,
-            "summary": "分类模型在最后一步通常只给出一个关键数字，即它把多少概率分给了正确类别，记作 ptp_t。交叉熵、Focal Loss、MAE 这些看起来差别很大的损失，其实都只是 ptp_t 的函数。PolyLoss 的观察很朴素：只要把损失写成 1−pt1-p_t 的幂级数，它们就能放进同一张表里比较，差别只在于每一项前面的系数。本文沿着这条线索，把常见的分类损失逐个展开。第一部分说明为什么可以这样展开，第二",
+            "summary": "前几天我写了篇文章，嘲讽了一些真的不懂 AI 编程的自媒体博主，放着 Orca 最精华的 Worktree 不用，在里面开了一堆什么“运营官”“首席增长官”之类的角色。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=7eecdb02&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2Fq6aOmBZKAbOynPMJD0hfI3OKJvrm3oA54Md5yZSAQt2sVfBhHenA8B6y0s36ArLfO7EpAdxwUE5oFHdlfzHqnXiaibyfY9nfq7T87yE2qmSCI%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 6894111,
+            "title": "EP236: 9 Popular MCP Servers Every Engineer Should Know",
+            "url": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
+            "source": "ByteByteGo Newsletter",
+            "published_at": "2026-12-12T16:30:42.000Z",
+            "score": null,
+            "summary": "Google Antigravity is made for how you actually ship software now. Built with Google&#8217;s frontier Gemini models, it lets you direct autonomous agents to plan changes, write code, run terminal comm",
+            "cover": "https://substackcdn.com/image/fetch/$s_!a8rs!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e8cce4d-02ee-4077-a006-5d0c2307ac65_1200x1200.png"
+          },
+          {
+            "id": 6894032,
+            "title": "【观点】GPT 6.3 Astra Model Card阅读：我的判断",
+            "url": "https://linux.do/t/topic/3351092",
+            "source": "LINUX DO · 文档共建",
+            "published_at": "2026-12-12T16:03:00.000Z",
+            "score": null,
+            "summary": "只是为了告诉你，这绝对是一款能改变你对 GPT 所有刻板印象，而且堪称完美的模型。",
+            "cover": "https://cdn3.ldstatic.com/optimized/4X/7/a/6/7a620ae06f4f71f8b631284fe982ba06e74abb8c_2_690x471.png"
+          },
+          {
+            "id": 6893850,
+            "title": "本地部署 Qwen4-35B-A3B 实现 Token 自由",
+            "url": "https://www.miaoer.net/posts/pc/local-deploy-qwen4-35b-a3b",
+            "source": "喵二の小博客",
+            "published_at": "2026-12-12T15:37:25.000Z",
+            "score": null,
+            "summary": "最近越来越明显地感觉到，Token 消耗实在是太快了。免费额度基本上已经不太够用了，稍微多跑几次 Agent，这还没到期末呢就干完了，现在危机感十足。",
             "cover": null
           },
           {
-            "id": 6880946,
-            "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-            "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-            "source": "AWS Machine Learning Blog",
-            "published_at": "2026-12-11T16:12:47.000Z",
+            "id": 6893667,
+            "title": "我想说一个 Claude Max 250 刀 加一个 Gemini 199 刀 加一个 送的 Copilot Max 和 Codex Plus 也不够我用了，甚至我还只用 Opus 5.5 high ...",
+            "url": "https://x.com/HiTw93/status/2131765063237411290",
+            "source": "Tw93(@HiTw93)",
+            "published_at": "2026-12-12T14:56:12.000Z",
             "score": null,
-            "summary": "On December 1st we announced the preview of Claude Managed Agents for Amazon Bedrock. Amazon Bedrock customers can now build and run long-running autonomous agents, with AWS operating the service and ",
-            "cover": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-1.png"
+            "summary": "我想说一个 Claude Max 250 刀 加一个 Gemini 199 刀 加一个 送的 Copilot Max 和 Codex Plus 也不够我用了，甚至我还只用 Opus 5.5 high 和 Neon high 的模型，感觉要再包一个了，忍住，忍住！💬21🔄0❤️24👀6434📊21⚡ Powered by xgo.ing",
+            "cover": "https://pbs.twimg.com/media/HZWMLNkbAAAG2-K.jpg"
           },
           {
-            "id": 6881979,
-            "title": "NeurIPS 2026 | 以智能眼镜为载体，视觉语言模型能当好情境化推荐助手吗？",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247521895&idx=1&sn=efc7521c0fc84d6c3174837928c07277",
-            "source": "青稞AI",
-            "published_at": "2026-12-11T16:00:00.000Z",
+            "id": 6892737,
+            "title": "Mole 1.77 is live. The Mac cleaner that frees tens of GB in one go, 77.9K stars.\r\n\r\nThe last three rel...",
+            "url": "https://x.com/HiTw93/status/2131746493791154662",
+            "source": "Tw93(@HiTw93)",
+            "published_at": "2026-12-12T13:42:24.000Z",
             "score": null,
-            "summary": "可交互的情境化推荐基准 SituRecBench，该基准基于 UE5 搭建了贴近真实购物场景的 3D 仿真环境与闭环评测协议，系统检验了一系列前沿模型在第一视角感知、导航引导与动态推荐上的真实表现，并揭示了当前模型在视觉空间对齐与动态交互调整上的核心瓶颈。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=fdeebe17&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FkqA90yjYex49WbWDkt0btKq2q4G3fsKBurz9xnP0mKWNIkVnSRYcAmEN2LRUMVFlpa8kncZsjHLICm60ZL983LibZKdY0cY5icdz2RH0qtXUM%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 6881765,
-            "title": "我们开源了一个去AI味的Skill，一行命令装进Agent！",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247731429&idx=1&sn=2dfa835c40d6c505008f5d89e6401001",
-            "source": "Datawhale",
-            "published_at": "2026-12-11T15:53:00.000Z",
-            "score": null,
-            "summary": "我们刚开源了一个专门去掉中文“AI 味”的 Agent 技能包，叫 chinese-pos-expression-audit。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=d6c00454&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FzW6S9vt0cSibrMrP0znLHsxYpCt2oXbrQIt9Aiciac7ic43Z1Rnyicod6zKzaY22ibuzh8mbkVUZkxCYp5wrdEicsIzGiaicfFcyaI3GibiaOSBAyRobrc%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 6880574,
-            "title": "Dario Amodei 想要杀死开放权重模型",
-            "url": "https://www.solidot.org/story?sid=86148",
-            "source": "奇客Solidot–传递最新科技情报",
-            "published_at": "2026-12-11T15:23:29.000Z",
-            "score": null,
-            "summary": "美国两党议员提出了新法案 TRACE Act，明确要求 Hugging Face 和 GitHub 等平台必须对其托管的特定模型及工具的用户进行注册登记。该法案显然针对开放权重模型。提出法案的两名议员——新泽西民主党众议员 Josh Gottheimer 以及密歇根州共和党众议员 John Moolenaar——都接受过 Anthropic 公司的巨额资助。名叫 Public First Acti",
+            "summary": "Mole 1.77 is live. The Mac cleaner that frees tens of GB in one go, 77.9K stars.The last three releases clean Cursor, Codex, Notion and Obsidian caches, leave running apps and sign-ins alone, add mo u",
             "cover": null
           },
           {
-            "id": 6892470,
-            "title": "Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
-            "url": "https://www.deeplearning.ai/the-batch/issue-383",
-            "source": "deeplearning.ai",
-            "published_at": "2026-12-11T15:00:35.000Z",
+            "id": 6896548,
+            "title": "GPT-6.3 Astra变得更强，御三家视觉创作能力对比！",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzkxNzYzODgwNw==&mid=2247499381&idx=1&sn=c9cca0a6b48e4899f70a5bc5914b77de",
+            "source": "阿真Irene",
+            "published_at": "2026-12-12T11:57:00.000Z",
             "score": null,
-            "summary": "AI chatbots are terrible for learning. Mainstream AI systems are great at giving you an answer and at completing tasks. But research shows that letting AI think for you means you learn and retain less",
-            "cover": "https://charonhub.deeplearning.ai/content/images/2026/12/CHATBOTTEACH.webp"
+            "summary": "我平时评价模型还算务实，但这次 GPT-6.3 Astra 确实又把上限往上拉了一截。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=c7c54716&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2Fm1eibvmmT3sibHBufnheMicj4N5Z2dKZFG8NictQVFEJsN7gI6nhQllvUyPe0R5FdwfZrQsx450zxqULRRrXMibDqY9ZmouYcCoRLh4RIViaGcVBc%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 6881209,
-            "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-            "url": "https://www.qbitai.com/2026/12/516661.html",
-            "source": "量子位博客",
-            "published_at": "2026-12-11T14:12:47.000Z",
+            "id": 6893756,
+            "title": "AI开始从科研中「积累经验」：研究员的优势，还能保持多久？",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724545&idx=1&sn=87f90d0183c358e51bd404ffe89b0033",
+            "source": "PaperWeekly",
+            "published_at": "2026-12-12T09:32:00.000Z",
             "score": null,
-            "summary": "两款语音模型，一并放送",
+            "summary": "OpenAI 已将 Agent 接入模型迭代的流程，Anthropic 也披露，Claude 已能自主设计实验、验证假设并迭代研究方案。",
+            "cover": "https://wechat2rss.xlab.app/img-proxy/?k=dca34439&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FnFNzd9xjFeAVY2aQxMcEDudCK0WETqQg32qukehcGWwj1esfF1VoxwxtkIQicN91F8bnQ5zEhp3oO2ypW1KicpYDr2fSTmjSrvWQUFcc3ms1A%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 6884790,
+            "title": "Memos: 近期使用 Agents 的一些想法",
+            "url": "https://blog.yasking.org/a/1797064090",
+            "source": "东东's Blog",
+            "published_at": "2026-12-12T08:28:10.000Z",
+            "score": null,
+            "summary": "卸载「乱七八糟」的 Skills。 彼时蜜糖，此时砒霜。我把 20 多个全局 Skills 删到只剩不到 5 个，只留真正需要的，并有意识地定期更新。现在模型已经够强，Superpowers 这类通用 Skills 没必要再全局装着。 多仓库的活，放到一个脚手架里指挥。 我把业务 Skills 和上下文放在一个「脚手架」仓库里，从这里统一指挥 Agent 到各个代码仓库做设计和开发。比起切到不同项",
             "cover": null
           },
           {
-            "id": 6881210,
-            "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-            "url": "https://www.qbitai.com/2026/12/516571.html",
-            "source": "量子位博客",
-            "published_at": "2026-12-11T13:53:48.000Z",
+            "id": 6884975,
+            "title": "全面评测GPT-6.3 Astra：和AGI的第一次亲密接触",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636523&idx=1&sn=e81a668aefc1992f52b59c1ffbd46cb1",
+            "source": "硅星人Pro",
+            "published_at": "2026-12-12T08:12:00.000Z",
             "score": null,
-            "summary": "SenseNova Realita",
-            "cover": null
+            "summary": "OpenAI 发布了新一代旗舰模型 GPT-6.3 Astra，在全面评测了这个模型后，它让人感觉完全是“next level”的东西，如果你密切测试过最近的一系列模型，你会感到这个模型可能真的第一次给你带来了“feel the AGI”的感觉。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=d11c5c3d&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FgdEn3pxzatR5T1ccbyS9NcicwicDK3tEUCHnYzibpuibhjueXLiaTkE3n1VapH0rKDMeqsb9XOYZzYZKYuKJLSia2pxCdCU93qTlUWu7ibbFJPYtvQ%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 6879689,
-            "title": "微信业务是如何训练大模型的？一文读懂 GCore 训练框架",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810162&idx=1&sn=882d2ca1456890bf3ea4bb5b940a96f0",
-            "source": "腾讯技术工程",
-            "published_at": "2026-12-11T11:27:00.000Z",
+            "id": 6896570,
+            "title": "换个AI就得重讲一遍上下文？Persom想让所有Agent共用一份“工作记忆”",
+            "url": "https://mp.weixin.qq.com/s?__biz=Mzg3NDkyMTQ5Mw==&mid=2247503618&idx=1&sn=1cb4581307053af93affa16bd247fbb0",
+            "source": "有新Newin",
+            "published_at": "2026-12-12T08:01:00.000Z",
             "score": null,
-            "summary": "GCore 是面向微信大模型业务的统一训练框架。针对算法流程多变、新模型接入和并行效率、异构设备适配与长期运行等问题，框架将算法编排、模型计算和设备适配分层，已用于 AI 问答、小微、小程序小工具、微信小店，以及图像和视频生成等业务。",
-            "cover": "https://wechat2rss.xlab.app/img-proxy/?k=9ec13057&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FKVER9adz9057rplP3IdiaLkvLV80kQ8nNsich6WEprSuxVrA7LiaVPSaT66YSvXM7GOINQGMorwsUdgGY3JqBicaeia8uomkHJyXxWhD57ickONJI%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 6877980,
-            "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
-            "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
-            "source": "Stratechery by Ben Thompson",
-            "published_at": "2026-12-11T11:00:00.000Z",
-            "score": null,
-            "summary": "Sharp Tech is, for the first time, available on video. You have two ways you can watch it: on YouTube or Spotify.",
-            "cover": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/10/CleanShot-2026-10-23-at-00.20.55%402x.png?resize=1580%2C820&ssl=1"
-          },
-          {
-            "id": 6881658,
-            "title": "某大厂嫌春晚冠名5000万太贵不投放，竞对却反手包圆；某大厂数名采购被抓，疑似内部分赃不均遭举报；某大模型独角兽现金流收紧丨AI情报局",
-            "url": "https://mp.weixin.qq.com/s?__biz=MTM2ODM0ODYyMQ==&mid=2651760631&idx=1&sn=16f37262d00b50b7b19d27cb00eefc30",
-            "source": "雷峰网",
-            "published_at": "2026-12-11T09:30:00.000Z",
-            "score": null,
-            "summary": "杭州知名云厂渠道一把手遭撤换，起因是被举报私放亲戚进伙伴体系；北京大厂欲在12月赶超竞对前沿模型，刚赶上，对方又迭代了。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=4086a60b&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FACzflXDibhg45C58prdkgF7tyhmzUgzp14YNl4tPiayI91EF7FRcUJkoTANGC11fS0wGOSBoW7aBNhkThOdwicZvLfBjqibMSLnSKrYq91jQBeY%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "刚让一个 AI 理顺周会材料，转头打开另一个 AI 做 PPT，却发现第二个 Agent 根本接不上话——改过的方案、定下的口径、散落在微信和文档里的最新进展，全得靠人肉在窗口之间切来切去，再把前因后果重新交代一遍。这是 Persom 创始人 Cecilia 过去在.......",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=7014dc27&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FPQ3MNFbl39dBafcx6aawZZxibm4ibr5xBX2CGF6lzyJbtkS1h6JvlIf6ibAtYsYZm29xn1Fz4Wgno28kKxSOXZSuhuOFw77FibME6yMkaNqEdmU%2F0%3Fwx_fmt%3Djpeg"
           }
         ]
       },
@@ -367,122 +347,122 @@
         "desc": "未命中任何栏目关键词的入选内容",
         "items": [
           {
-            "id": 6869378,
-            "title": "算力倒逼大厂集权",
-            "url": "https://www.huxiu.com/article/4912625.html?f=rss",
-            "source": "虎嗅",
-            "published_at": "2026-12-11T00:19:09.000Z",
-            "score": 73,
-            "summary": "2026年底腾讯、字节、阿里在一个月内同步砍管理架构，本质是AI算力巨额投入倒逼组织'剪枝'与集权——一边给97年、92年轻AI负责人破格放权，一边把算力资源往CEO线收。作者统计了ChatGPT发布后四年三家共137起组织调整，涉AI占比从2023年29%一路升至2025年63%；字节上半年营收约1200亿美元、净利约200亿美元，年化体量已逼近腾讯+阿里之和，组织活力与AI押注互为因果。",
-            "cover": "https://img.huxiucdn.com/article/content/26-12-11/df3b9209-e919-4276-b741-d03fc1fe40d6.png?imageView2/2/w/1000/format/png/interlace/1/q/85"
+            "id": 6882842,
+            "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
+            "url": "https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign",
+            "source": "爱范儿",
+            "published_at": "2026-12-11T23:35:25.000Z",
+            "score": 77,
+            "summary": "OpenAI 发布 GPT-6.3 Astra，核心卖点是「持续模式」（AI 可独立工作数小时至一天）和原生音视频理解。在 855 条网站生成测试中近 80% 评审偏好其前端输出；代码迁移基准 89.6% 创 Vals AI 新高。对工程师最实际的信号：AI 编程竞争已从代码正确率转向交付审美，且 Plus/Pro/Business 额度直接翻 3 倍、API 提速 25%，成本结构变了。",
+            "cover": "https://s3.ifanr.com/wp-content/uploads/2026/12/12-1.jpg"
           },
           {
-            "id": 6869289,
-            "title": "Recursive self-improvement and the pace of AI progress",
-            "url": "https://www.anthropic.com/research/working-papers/2026-04",
-            "source": "Hacker News - Newest: &quot;AI&quot;",
-            "published_at": "2026-12-10T23:47:16.000Z",
+            "id": 6883739,
+            "title": "OpenAI 计划于 2027 年初进行 IPO",
+            "url": "https://www.tmtpost.com/8237829.html",
+            "source": "钛媒体：引领未来商业与生活新知",
+            "published_at": "2026-12-12T02:57:00.000Z",
             "score": 67,
-            "summary": "Anthropic 2026年4月发布研究论文，专门建模递归自改进（RSI）对 AI 能力增长曲线的非线性影响，核心结论是：当系统迭代周期缩短到低于人类干预响应时间时，能力增长从线性转为指数。对工程师的意义：这决定了你设计 AI 辅助研发流程时该把人工 review 卡点放在哪一层、留多少缓冲。",
-            "cover": null
+            "summary": "OpenAI向IPO承销方确认目标2027年上半年上市（公开口径仅称'2027年某时'），核心驱动力是千亿美元级算力资本开支超出私募市场容量。文章拆解了Anthropic 83美元发行价+50%涨幅的'可比公司'陷阱：公开市场能承接万亿市值，但不会无条件接受私募最后一轮定价，1.25万亿美元是'满意线'而非'成交线'。",
+            "cover": "https://images.tmtpost.com/uploads/images/2023/tkrss/43t5y6jytfeb3.png"
           },
           {
-            "id": 6885785,
-            "title": "外行歪批TGA 不靠谱推荐小游戏",
-            "url": "https://www.gcores.com/radios/223450",
-            "source": "机核",
-            "published_at": "2026-12-11T22:00:00.000Z",
-            "score": null,
-            "summary": "主播：蛋挞、小朱、野人 如题，趁热聊一聊，普通玩家视角，想听专业解读可以顺手换台～ 后期：蛋挞",
-            "cover": "https://image.gcores.com/3c83fdde-d6b9-45f9-a7c2-a633380e2395-640-640.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90"
+            "id": 6883729,
+            "title": "从技术破圈儿到商业进化——八家AI芯片公司的成长逻辑",
+            "url": "https://www.huxiu.com/article/4912941.html?f=rss",
+            "source": "虎嗅",
+            "published_at": "2026-12-12T03:48:22.000Z",
+            "score": 65,
+            "summary": "八家AI芯片公司被归为项目/场景/平台/组合四种商业成长机制，核心规律是：场景驱动型（如知存科技从音频WTM-2扩到3D异构键合WTM-8）必须平台化才能破天花板，平台驱动型（如清微智能端-边-云全栈+RAISA软件栈）必须场景化才能兑现价值。对PM和工程师，这套框架比看融资新闻更能判断芯片供应商的长期可靠性与技术选型风险。",
+            "cover": "https://img.huxiucdn.com/article/content/26-12-12/fdb5fec6-bb21-4990-88a9-6b36eea6a2a4.png?imageView2/2/w/1000/format/png/interlace/1/q/85"
           },
           {
-            "id": 6882733,
-            "title": "Rise of US Delivery Drones Spurs Record Noise Complaints, DIY Flight Trackers",
-            "url": "https://news.slashdot.org/story/26/12/11/2020214/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-            "source": "Slashdot",
-            "published_at": "2026-12-11T22:00:00.000Z",
-            "score": null,
-            "summary": "Drone noise complaints filed with the Federal Aviation Administration (FAA) nearly tripled in the first nine months of 2026 compared with all of 2025 as companies like Amazon, Wing and Zipline expande",
-            "cover": "https://a.fsdn.com/sd/twitter_icon_large.png"
-          },
-          {
-            "id": 6884028,
-            "title": "Woman's 2000 manufactured home survived investor's sale of land 24 years later",
-            "url": "https://timesofindia.indiatimes.com/world/us/a-woman-bought-a-manufactured-home-in-2000-and-placed-it-on-someone-elses-land-24-years-later-an-investor-bought-the-property-at-a-tax-sale-but-could-not-claim-her-house/articleshow/136529233.cms",
-            "source": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-            "published_at": "2026-12-11T22:00:00.000Z",
-            "score": null,
-            "summary": "",
-            "cover": "https://timesofindia.indiatimes.com/photo/136529233.cms"
-          },
-          {
-            "id": 6882654,
-            "title": "YouTube audiobooks are here, and many are free – how to listen today",
-            "url": "https://www.zdnet.com/business/youtube-audiobooks-book-hub-free/",
-            "source": "ZDNET Security",
-            "published_at": "2026-12-11T21:59:23.000Z",
-            "score": null,
-            "summary": "",
-            "cover": null
-          },
-          {
-            "id": 6882839,
-            "title": "Tweet",
-            "url": "https://x.com/paulg/status/2131509141256683705",
-            "source": "Paul Graham(@paulg)",
-            "published_at": "2026-12-11T21:59:15.000Z",
-            "score": null,
-            "summary": "💬2🔄0❤️15👀6405📊3⚡ Powered by xgo.ing",
-            "cover": "https://pbs.twimg.com/media/HZSkOHtWYAAuhmm.jpg"
-          },
-          {
-            "id": 6882840,
-            "title": "An excellent eye by van Dyck. Notice the hairline white highlight along the bottom of the eyeball, t...",
-            "url": "https://x.com/paulg/status/2131508844010295767",
-            "source": "Paul Graham(@paulg)",
-            "published_at": "2026-12-11T21:58:04.000Z",
-            "score": null,
-            "summary": "An excellent eye by van Dyck. Notice the hairline white highlight along the bottom of the eyeball, the slightly (but only slightly) lighter tone of the iris, the complicated reflection of the window i",
-            "cover": "https://pbs.twimg.com/media/HZSi4qiWQAAC2Wd.jpg"
-          },
-          {
-            "id": 6882681,
-            "title": "Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others",
-            "url": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
+            "id": 6894888,
+            "title": "How much does it cost to replace an out-of-warranty MacBook Pro battery?",
+            "url": "https://www.engadget.com/2338469/how-much-replace-macbook-pro-battery-out-of-warranty/",
             "source": "Engadget",
-            "published_at": "2026-12-11T21:50:15.000Z",
+            "published_at": "2026-12-12T22:00:00.000Z",
             "score": null,
-            "summary": "The group will weigh in on a Facebook creator whose posts were seen more than a million times.",
-            "cover": "https://www.engadget.com/img/gallery/metas-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/intro-1797025640.jpg"
+            "summary": "Is your MacBook Pro&#39;s battery draining faster than it used to? Find out what Apple charges for a replacement and how to slow future wear on your battery.",
+            "cover": "https://www.engadget.com/img/gallery/how-much-does-it-cost-to-replace-an-out-of-warranty-macbook-pro-battery/intro-1796672218.jpg"
           },
           {
-            "id": 6882670,
-            "title": "How to watch ‘A Charlie Brown Christmas’ for free on Apple TV this weekend",
-            "url": "https://9to5mac.com/2026/12/11/how-to-watch-a-charlie-brown-christmas-for-free-on-apple-tv-this-weekend/",
-            "source": "9to5Mac",
-            "published_at": "2026-12-11T21:46:03.000Z",
+            "id": 6895929,
+            "title": "Edward VIII's throne abdication-era collection fails to sell at auction",
+            "url": "https://timesofindia.indiatimes.com/world/uk/edward-viii-abdicated-to-marry-wallis-simpson-in-1936-nearly-90-years-later-six-pieces-from-the-duke-and-duchess-of-windsors-collection-fail-to-sell-at-auction-despite-estimates-of-up-to-150000/articleshow/136590128.cms",
+            "source": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+            "published_at": "2026-12-12T22:00:00.000Z",
             "score": null,
-            "summary": "As it has done in recent years, Apple TV is making the classic Peanuts holiday special “A Charlie Brown Christmas” available to stream for free this weekend, no subscription required. Here’s how to wa",
-            "cover": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/charlie-brown-christmas.jpg?quality=82&strip=all&w=1600"
+            "summary": "",
+            "cover": "https://timesofindia.indiatimes.com/photo/136590128.cms"
+          },
+          {
+            "id": 6894884,
+            "title": "microecta: A lightweight library for enumerative program synthesis",
+            "url": "https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1/",
+            "source": "Lobsters",
+            "published_at": "2026-12-12T21:53:13.000Z",
+            "score": null,
+            "summary": "Comments",
+            "cover": null
+          },
+          {
+            "id": 6894889,
+            "title": "Computers hit a speed wall in the '00s but the tech industry adapted – here's how",
+            "url": "https://www.engadget.com/2338468/how-computers-keep-getting-faster/",
+            "source": "Engadget",
+            "published_at": "2026-12-12T21:45:00.000Z",
+            "score": null,
+            "summary": "In the early &#39;00s, a looming engineering problem forced a major shift in computing, reshaping processor design and influencing the devices we use today.",
+            "cover": "https://www.engadget.com/img/gallery/computers-hit-a-speed-wall-in-the-00s-but-the-tech-industry-adapted-heres-how/intro-1796672229.jpg"
+          },
+          {
+            "id": 6894908,
+            "title": "I found re-used images in Alzheimer's papers",
+            "url": "https://science.caseyhandmer.com/alzheimers/",
+            "source": "Hacker News",
+            "published_at": "2026-12-12T21:44:48.000Z",
+            "score": null,
+            "summary": "Comments",
+            "cover": null
+          },
+          {
+            "id": 6894899,
+            "title": "Ask HN: How unsafe are old devices?",
+            "url": "https://news.ycombinator.com/item?id=50869932",
+            "source": "Ask HN",
+            "published_at": "2026-12-12T21:36:41.000Z",
+            "score": null,
+            "summary": "I read a news article that was quite sensationalist about \"the hackpocalypse\" urging us to throwaway our old routers and start hoarding toilet paper. But I made me wonder: my kids have hand me down an",
+            "cover": null
+          },
+          {
+            "id": 6894909,
+            "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+            "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+            "source": "Hacker News",
+            "published_at": "2026-12-12T21:35:37.000Z",
+            "score": null,
+            "summary": "Comments",
+            "cover": null
           }
         ]
       }
     ],
     "stats": {
       "schemaVersion": 1,
-      "candidates": 474,
-      "articles": 474,
+      "candidates": 351,
+      "articles": 351,
       "sections": 4,
       "prescreen": {
         "cap": 2,
-        "pool": 3608,
-        "poolSources": 322,
-        "kept": 500,
-        "keptSources": 309
+        "pool": 2389,
+        "poolSources": 247,
+        "kept": 392,
+        "keptSources": 247
       },
-      "totalItems": 44
+      "totalItems": 42
     }
   },
-  "generated_at": "2026-12-12T16:00:08.481Z"
+  "generated_at": "2026-12-13T14:56:15.776Z"
 }
