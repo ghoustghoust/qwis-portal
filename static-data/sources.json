@@ -645,20 +645,6 @@
       "fail_count": 0
     },
     {
-      "id": 710,
-      "type": "x",
-      "name": "AK(@_akhaliq)",
-      "url": "https://api.xgo.ing/rss/user/341f7b9f8d9b477e8bb200caa7f32c6e",
-      "avatar": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_normal.jpg",
-      "group_id": 30,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 711,
       "type": "rss",
       "name": "ALBERTAZ",
@@ -3025,6 +3011,20 @@
       "fail_count": 0
     },
     {
+      "id": 829,
+      "type": "x",
+      "name": "Google Gemini App(@GeminiApp)",
+      "url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
+      "avatar": "https://pbs.twimg.com/profile_images/1940093473564073984/jiafRcO0_normal.png",
+      "group_id": 30,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "error",
+      "fail_count": 2
+    },
+    {
       "id": 563,
       "type": "youtube",
       "name": "Greg Isenberg",
@@ -4145,20 +4145,6 @@
       "fail_count": 0
     },
     {
-      "id": 893,
-      "type": "rss",
-      "name": "Longlong's Blog",
-      "url": "https://blog.xlonglong.cn/feed/",
-      "avatar": "https://blog.xlonglong.cn/wp-content/uploads/2022/05/cropped-小logo-1-32x32.png",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 894,
       "type": "rss",
       "name": "Louis C Deng's Blog",
@@ -4305,6 +4291,20 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMLtBahI5DMrt0NPvDSoIRQ",
       "avatar": null,
       "group_id": 26,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 900,
+      "type": "rss",
+      "name": "Macin",
+      "url": "https://www.macin.org/atom.xml",
+      "avatar": null,
+      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -7099,20 +7099,6 @@
       "fail_count": 0
     },
     {
-      "id": 1057,
-      "type": "x",
-      "name": "The Rundown AI(@TheRundownAI)",
-      "url": "https://api.xgo.ing/rss/user/83b1ea38940b4a1d81ea57d1ffb12ad7",
-      "avatar": "https://pbs.twimg.com/profile_images/1672707817197965312/zsxkJv_T_normal.jpg",
-      "group_id": 18,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 1058,
       "type": "rss",
       "name": "The Startup Junkies Podcast",
@@ -7287,6 +7273,20 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2UXDak6o7rBm23k3Vv5dww",
       "avatar": null,
       "group_id": 26,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1065,
+      "type": "rss",
+      "name": "Top stories - Google News",
+      "url": "https://news.google.com/rss",
+      "avatar": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w256",
+      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -7776,20 +7776,6 @@
       "name": "YOLO Blog",
       "url": "https://www.yolo.blue/blog/rss.xml",
       "avatar": null,
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1092,
-      "type": "rss",
-      "name": "YangXuan's Blog",
-      "url": "https://yangxuan.ai/feed/",
-      "avatar": "https://yangxuan.ai/favicon.ico",
       "group_id": null,
       "spotlight": 0,
       "muted": 0,
@@ -9815,6 +9801,20 @@
       "fail_count": 0
     },
     {
+      "id": 1175,
+      "type": "rss",
+      "name": "刘郎阁",
+      "url": "https://vjo.cc/feed/",
+      "avatar": null,
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 223,
       "type": "rss",
       "name": "创业邦",
@@ -10577,20 +10577,6 @@
       "url": "https://wechat2rss.bestblogs.dev/feed/a68a06d7c803848f0b6fb9604fd68b3ba65e148f.xml",
       "avatar": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM4NLib6hdpxyibKFGBN4uAxQIAI1VKwk6WRibmmNQwWQVsmQ/0",
       "group_id": 15,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1196,
-      "type": "rss",
-      "name": "喵二の小博客",
-      "url": "https://www.miaoer.net/feed",
-      "avatar": "https://cdn.miaoer.net/logo/avatar.webp",
-      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -12615,20 +12601,6 @@
       "fail_count": 0
     },
     {
-      "id": 1247,
-      "type": "rss",
-      "name": "朝舞网",
-      "url": "https://ii74.com/feed.php",
-      "avatar": null,
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 1248,
       "type": "rss",
       "name": "木鸟杂记",
@@ -13026,20 +12998,6 @@
       "name": "橙树志 ｜ citydatum",
       "url": "https://citydatum.cn/feed",
       "avatar": "https://citydatum.cn/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1256,
-      "type": "rss",
-      "name": "欧雷流",
-      "url": "https://ourai.ws/atom.xml",
-      "avatar": null,
       "group_id": null,
       "spotlight": 0,
       "muted": 0,
@@ -15919,20 +15877,6 @@
       "fail_count": 0
     },
     {
-      "id": 1322,
-      "type": "rss",
-      "name": "迷途小书童的Note",
-      "url": "https://xugaoxiang.com/feed",
-      "avatar": "https://xugaoxiang.com/wp-content/uploads/2020/05/cropped-logo-32x32.png",
-      "group_id": 21,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 172,
       "type": "rss",
       "name": "通义实验室",
@@ -16465,6 +16409,20 @@
       "fail_count": 0
     },
     {
+      "id": 1334,
+      "type": "rss",
+      "name": "青石坞",
+      "url": "https://www.qs5.org/feed/",
+      "avatar": "https://www.qs5.org/favicon.ico",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 261,
       "type": "rss",
       "name": "青稞AI",
@@ -16745,5 +16703,5 @@
       "fail_count": 0
     }
   ],
-  "generated_at": "2026-12-13T14:56:16.210Z"
+  "generated_at": "2026-12-14T16:16:45.930Z"
 }
