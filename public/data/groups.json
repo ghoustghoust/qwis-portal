@@ -12,7 +12,7 @@
       "kind": "article",
       "name": "综合热搜",
       "sort": 2,
-      "source_count": 9
+      "source_count": 10
     },
     {
       "id": 3,
@@ -117,7 +117,7 @@
       "kind": "article",
       "name": "人工智能",
       "sort": 18,
-      "source_count": 84
+      "source_count": 81
     },
     {
       "id": 19,
@@ -180,7 +180,7 @@
       "kind": "article",
       "name": "X 推文",
       "sort": 26,
-      "source_count": 63
+      "source_count": 59
     },
     {
       "id": 27,
@@ -232,5 +232,5 @@
       "source_count": 5
     }
   ],
-  "generated_at": "2026-12-14T16:16:46.094Z"
+  "generated_at": "2026-12-15T20:50:22.689Z"
 }

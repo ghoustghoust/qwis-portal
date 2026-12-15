@@ -365,20 +365,6 @@
       "fail_count": 0
     },
     {
-      "id": 707,
-      "type": "x",
-      "name": "AI at Meta(@AIatMeta)",
-      "url": "https://api.xgo.ing/rss/user/ef7c70f9568d45f4915169fef4ce90b4",
-      "avatar": "https://pbs.twimg.com/profile_images/1454145678075117568/2qXqM_Cu_normal.png",
-      "group_id": 18,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 390,
       "type": "rss",
       "name": "AIBase基地",
@@ -431,22 +417,8 @@
       "muted": 0,
       "reader_visible": 0,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 26,
-      "type": "rss",
-      "name": "AIHOT 精选全文",
-      "url": "https://aihot.virxact.com/feed/full.xml?aihot_actor=a3a001f8-e397-4995-acb0-569186f210b5",
-      "avatar": null,
-      "group_id": 18,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 0,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 1
     },
     {
       "id": 189,
@@ -1253,20 +1225,6 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtatfZMf-8EkIwASXM4ts0A",
       "avatar": null,
       "group_id": 26,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 744,
-      "type": "x",
-      "name": "Augment Code(@augmentcode)",
-      "url": "https://api.xgo.ing/rss/user/e153fdd077df458b8298d975c060dcc3",
-      "avatar": "https://pbs.twimg.com/profile_images/2031828267414806528/sPBveLVE_normal.png",
-      "group_id": 30,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -2759,20 +2717,6 @@
       "fail_count": 0
     },
     {
-      "id": 817,
-      "type": "x",
-      "name": "Geek(@geekbb)",
-      "url": "https://api.xgo.ing/rss/user/9cb3b60e689e4445a7fbdfd0be144126",
-      "avatar": "https://pbs.twimg.com/profile_images/1644898947272671233/7959WGOK_normal.jpg",
-      "group_id": 30,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 819,
       "type": "rss",
       "name": "GentleLucky",
@@ -3011,20 +2955,6 @@
       "fail_count": 0
     },
     {
-      "id": 829,
-      "type": "x",
-      "name": "Google Gemini App(@GeminiApp)",
-      "url": "https://api.xgo.ing/rss/user/6fb337feeec44ca38b79491b971d868d",
-      "avatar": "https://pbs.twimg.com/profile_images/1940093473564073984/jiafRcO0_normal.png",
-      "group_id": 30,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "error",
-      "fail_count": 2
-    },
-    {
       "id": 563,
       "type": "youtube",
       "name": "Greg Isenberg",
@@ -3185,6 +3115,20 @@
       "url": "https://feeds.simplecast.com/gvtxUiIf",
       "avatar": "https://image.simplecastcdn.com/images/24832310-78fe-4898-91be-6db33696c4ba/5f3d9920-d9ed-4f6a-ba5d-77feba765649/3000x3000/1519419781artwork.jpg?aid=rss_feed",
       "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 839,
+      "type": "x",
+      "name": "Harrison Chase(@hwchase17)",
+      "url": "https://api.xgo.ing/rss/user/f299207df53745bca04a03db8d11c5aa",
+      "avatar": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_normal.jpg",
+      "group_id": 30,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -3557,20 +3501,6 @@
       "fail_count": 0
     },
     {
-      "id": 858,
-      "type": "rss",
-      "name": "Jame",
-      "url": "https://jame.work/feed.xml",
-      "avatar": "https://jame.work/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 859,
       "type": "x",
       "name": "Jan Leike(@janleike)",
@@ -3704,20 +3634,6 @@
       "avatar": "https://pbs.twimg.com/profile_images/2059297321695793152/EA6xt7NP_normal.jpg",
       "group_id": 30,
       "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 868,
-      "type": "x",
-      "name": "Justine Moore(@venturetwins)",
-      "url": "https://api.xgo.ing/rss/user/c61046471f174d86bc0eb76cb44a21c3",
-      "avatar": "https://pbs.twimg.com/profile_images/2080756230893838336/q4VqZuw2_normal.jpg",
-      "group_id": 30,
-      "spotlight": 1,
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
@@ -4291,20 +4207,6 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMLtBahI5DMrt0NPvDSoIRQ",
       "avatar": null,
       "group_id": 26,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 900,
-      "type": "rss",
-      "name": "Macin",
-      "url": "https://www.macin.org/atom.xml",
-      "avatar": null,
-      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -5139,20 +5041,6 @@
       "fail_count": 0
     },
     {
-      "id": 941,
-      "type": "x",
-      "name": "OpenAI(@OpenAI)",
-      "url": "https://api.xgo.ing/rss/user/0c0856a69f9f49cf961018c32a0b0049",
-      "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_normal.jpg",
-      "group_id": 18,
-      "spotlight": 1,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 942,
       "type": "rss",
       "name": "Oragekk&amp;apos;s Blog",
@@ -5545,12 +5433,12 @@
       "fail_count": 0
     },
     {
-      "id": 961,
+      "id": 960,
       "type": "rss",
-      "name": "Qaiu blog",
-      "url": "https://blog.qaiu.top/rss.xml",
-      "avatar": "https://blog.qaiu.top/favicon.ico",
-      "group_id": 18,
+      "name": "QP's Blog",
+      "url": "https://www.szqp.site/feed",
+      "avatar": "https://www.szqp.site/favicon.ico",
+      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -7281,20 +7169,6 @@
       "fail_count": 0
     },
     {
-      "id": 1065,
-      "type": "rss",
-      "name": "Top stories - Google News",
-      "url": "https://news.google.com/rss",
-      "avatar": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w256",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 630,
       "type": "youtube",
       "name": "Traversy Media",
@@ -8247,6 +8121,20 @@
       "fail_count": 0
     },
     {
+      "id": 1125,
+      "type": "rss",
+      "name": "inessential.com",
+      "url": "https://inessential.com/xml/rss.xml",
+      "avatar": "https://inessential.com/favicon.ico",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 438,
       "type": "rss",
       "name": "investguru",
@@ -8280,20 +8168,6 @@
       "name": "jz's ramblings",
       "url": "https://ramble.imzh.me/index.xml",
       "avatar": "https://ramble.imzh.me/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1128,
-      "type": "rss",
-      "name": "keggin's blog",
-      "url": "https://keggin.tech/rss.xml",
-      "avatar": "https://keggin.tech/upload/%E7%BD%91%E7%AB%99logo.jpg",
       "group_id": null,
       "spotlight": 0,
       "muted": 0,
@@ -8337,6 +8211,20 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZMli3czZnd1uoc1ShTouQw",
       "avatar": null,
       "group_id": 26,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1131,
+      "type": "x",
+      "name": "lmarena.ai(@lmarena_ai)",
+      "url": "https://api.xgo.ing/rss/user/f01b088d5a39473e854b07143df77ec5",
+      "avatar": "https://pbs.twimg.com/profile_images/2017015061454438400/iNKfXZ_I_normal.jpg",
+      "group_id": 18,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -8435,20 +8323,6 @@
       "url": "https://oldj.net/feed",
       "avatar": "https://oldj.net/favicon.ico",
       "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1137,
-      "type": "x",
-      "name": "ollama(@ollama)",
-      "url": "https://api.xgo.ing/rss/user/6326c63a2dfa445bbde88bea0c3112c2",
-      "avatar": "https://pbs.twimg.com/profile_images/2045273960666071040/rCjCIwiC_normal.jpg",
-      "group_id": 30,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -9204,20 +9078,6 @@
       "name": "二丫讲梵",
       "url": "https://wiki.eryajf.net/rss.xml",
       "avatar": "https://wiki.eryajf.net/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1164,
-      "type": "rss",
-      "name": "云心怀鹤",
-      "url": "https://bluehe.cn/feed/",
-      "avatar": "https://bluehe.cn/favicon.ico",
       "group_id": null,
       "spotlight": 0,
       "muted": 0,
@@ -13007,6 +12867,20 @@
       "fail_count": 0
     },
     {
+      "id": 1256,
+      "type": "rss",
+      "name": "欧雷流",
+      "url": "https://ourai.ws/atom.xml",
+      "avatar": null,
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1257,
       "type": "rss",
       "name": "歌词经理",
@@ -13089,6 +12963,20 @@
       "enabled": 1,
       "status": "ok",
       "fail_count": 0
+    },
+    {
+      "id": 64,
+      "type": "hotlist",
+      "name": "每天60秒读懂世界",
+      "url": "hotlist60s://60s",
+      "avatar": null,
+      "group_id": 2,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "error",
+      "fail_count": 2
     },
     {
       "id": 382,
@@ -14582,20 +14470,6 @@
       "avatar": "https://image.xyzcdn.net/FmrdkMv8zSwCoSJ6UXI_nJKDDrQB.png@small",
       "group_id": 17,
       "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1293,
-      "type": "rss",
-      "name": "纵横四海",
-      "url": "https://www.ximalaya.com/album/67531569.xml",
-      "avatar": "https://fdfs.xmcdn.com/storages/6577-audiofreehighqps/51/A1/GAqhcW4Nvm6IAAVJ9wSObs6r.jpeg",
-      "group_id": null,
-      "spotlight": 1,
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
@@ -16703,5 +16577,5 @@
       "fail_count": 0
     }
   ],
-  "generated_at": "2026-12-14T16:16:45.930Z"
+  "generated_at": "2026-12-15T20:50:22.544Z"
 }
