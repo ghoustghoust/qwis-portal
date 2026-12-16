@@ -323,6 +323,20 @@
       "fail_count": 0
     },
     {
+      "id": 705,
+      "type": "x",
+      "name": "AI SDK(@aisdk)",
+      "url": "https://api.xgo.ing/rss/user/22af005b21ec45b1a4503acca777b7f0",
+      "avatar": "https://pbs.twimg.com/profile_images/1856739755280527360/qPyTbiar_normal.jpg",
+      "group_id": 18,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 512,
       "type": "youtube",
       "name": "AI Search",
@@ -351,13 +365,13 @@
       "fail_count": 0
     },
     {
-      "id": 706,
-      "type": "x",
-      "name": "AI Will(@FinanceYF5)",
-      "url": "https://api.xgo.ing/rss/user/aa74321087f9405a872fd9a76b743bf8",
-      "avatar": "https://pbs.twimg.com/profile_images/1896818103016935424/ucw3T2uW_normal.jpg",
-      "group_id": 18,
-      "spotlight": 0,
+      "id": 708,
+      "type": "rss",
+      "name": "AI 开发者日报",
+      "url": "https://ainews.liduos.com/rss.xml",
+      "avatar": "https://ainews.liduos.com/logo.png",
+      "group_id": 19,
+      "spotlight": 1,
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
@@ -393,20 +407,6 @@
       "fail_count": 0
     },
     {
-      "id": 27,
-      "type": "rss",
-      "name": "AIHOT 日报",
-      "url": "https://aihot.virxact.com/feed/daily.xml?aihot_actor=a3a001f8-e397-4995-acb0-569186f210b5",
-      "avatar": null,
-      "group_id": 18,
-      "spotlight": 1,
-      "muted": 0,
-      "reader_visible": 0,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 25,
       "type": "rss",
       "name": "AIHOT 热榜",
@@ -417,8 +417,8 @@
       "muted": 0,
       "reader_visible": 0,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 189,
@@ -3053,20 +3053,6 @@
       "fail_count": 0
     },
     {
-      "id": 70,
-      "type": "rss",
-      "name": "Hacker News 首页",
-      "url": "https://hnrss.org/frontpage",
-      "avatar": "https://news.ycombinator.com/favicon.ico",
-      "group_id": 7,
-      "spotlight": 1,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 835,
       "type": "rss",
       "name": "Hacking Humans",
@@ -4369,20 +4355,6 @@
       "fail_count": 0
     },
     {
-      "id": 907,
-      "type": "rss",
-      "name": "Microsoft Azure Blog",
-      "url": "https://azure.microsoft.com/en-us/blog/feed/",
-      "avatar": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2024/06/microsoft_logo-150x150.webp",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 908,
       "type": "rss",
       "name": "Microsoft Research Blog",
@@ -5650,6 +5622,20 @@
       "avatar": "https://pbs.twimg.com/profile_images/2046921816782852096/I3nZq3cB_normal.jpg",
       "group_id": 18,
       "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 976,
+      "type": "rss",
+      "name": "Reddit · Linux, Self-Hosted, DevOps &amp; AI",
+      "url": "https://www.reddit.com/r/linux+selfhosted+devops+LocalLLaMA+MachineLearning/new/.rss",
+      "avatar": "https://www.reddit.com/favicon.ico",
+      "group_id": 19,
+      "spotlight": 1,
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
@@ -12251,6 +12237,20 @@
       "fail_count": 0
     },
     {
+      "id": 1245,
+      "type": "rss",
+      "name": "晓空blog",
+      "url": "https://blog.moeworld.tech/feed/",
+      "avatar": "https://blog.moeworld.tech/wp-content/uploads/2024/08/cropped-favicon-32x32.png",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 392,
       "type": "rss",
       "name": "晚点AI",
@@ -12963,20 +12963,6 @@
       "enabled": 1,
       "status": "ok",
       "fail_count": 0
-    },
-    {
-      "id": 64,
-      "type": "hotlist",
-      "name": "每天60秒读懂世界",
-      "url": "hotlist60s://60s",
-      "avatar": null,
-      "group_id": 2,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "error",
-      "fail_count": 2
     },
     {
       "id": 382,
@@ -16577,5 +16563,5 @@
       "fail_count": 0
     }
   ],
-  "generated_at": "2026-12-15T20:50:22.544Z"
+  "generated_at": "2026-12-16T12:49:43.526Z"
 }
