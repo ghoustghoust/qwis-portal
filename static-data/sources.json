@@ -365,20 +365,6 @@
       "fail_count": 0
     },
     {
-      "id": 708,
-      "type": "rss",
-      "name": "AI 开发者日报",
-      "url": "https://ainews.liduos.com/rss.xml",
-      "avatar": "https://ainews.liduos.com/logo.png",
-      "group_id": 19,
-      "spotlight": 1,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 390,
       "type": "rss",
       "name": "AIBase基地",
@@ -855,20 +841,6 @@
       "fail_count": 0
     },
     {
-      "id": 724,
-      "type": "rss",
-      "name": "Alliot's blog",
-      "url": "https://www.iots.vip/atom.xml",
-      "avatar": "https://www.iots.vip/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 725,
       "type": "rss",
       "name": "Amazon Science",
@@ -1197,20 +1169,6 @@
       "url": "https://rss1.smashingmagazine.com/feed/",
       "avatar": "https://www.smashingmagazine.com/images/favicon/app-icon-512x512.png",
       "group_id": 19,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 743,
-      "type": "rss",
-      "name": "Ask HN",
-      "url": "https://hnrss.org/ask",
-      "avatar": "https://hnrss.org/favicon.ico",
-      "group_id": 34,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -5419,6 +5377,20 @@
       "fail_count": 0
     },
     {
+      "id": 961,
+      "type": "rss",
+      "name": "Qaiu blog",
+      "url": "https://blog.qaiu.top/rss.xml",
+      "avatar": "https://blog.qaiu.top/favicon.ico",
+      "group_id": 18,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 962,
       "type": "rss",
       "name": "Qdrant",
@@ -5622,20 +5594,6 @@
       "avatar": "https://pbs.twimg.com/profile_images/2046921816782852096/I3nZq3cB_normal.jpg",
       "group_id": 18,
       "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 976,
-      "type": "rss",
-      "name": "Reddit · Linux, Self-Hosted, DevOps &amp; AI",
-      "url": "https://www.reddit.com/r/linux+selfhosted+devops+LocalLLaMA+MachineLearning/new/.rss",
-      "avatar": "https://www.reddit.com/favicon.ico",
-      "group_id": 19,
-      "spotlight": 1,
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
@@ -6517,20 +6475,6 @@
       "url": "https://api.xgo.ing/rss/user/fafa6df3c67644b1a367a177240e0173",
       "avatar": "https://pbs.twimg.com/profile_images/1635742486642524186/QcGtI8dl_normal.jpg",
       "group_id": 30,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1033,
-      "type": "x",
-      "name": "Sundar Pichai(@sundarpichai)",
-      "url": "https://api.xgo.ing/rss/user/8324d65a63dc42c584a8c08cc8323c9f",
-      "avatar": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_normal.jpg",
-      "group_id": 18,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -7869,6 +7813,20 @@
       "fail_count": 0
     },
     {
+      "id": 1107,
+      "type": "rss",
+      "name": "cs.CL updates on arXiv.org",
+      "url": "https://export.arxiv.org/rss/cs.CL",
+      "avatar": "https://export.arxiv.org/favicon.ico",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 155,
       "type": "rss",
       "name": "dbaplus社群",
@@ -9064,6 +9022,20 @@
       "name": "二丫讲梵",
       "url": "https://wiki.eryajf.net/rss.xml",
       "avatar": "https://wiki.eryajf.net/favicon.ico",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1164,
+      "type": "rss",
+      "name": "云心怀鹤",
+      "url": "https://bluehe.cn/feed/",
+      "avatar": "https://bluehe.cn/favicon.ico",
       "group_id": null,
       "spotlight": 0,
       "muted": 0,
@@ -10431,6 +10403,20 @@
       "fail_count": 0
     },
     {
+      "id": 1196,
+      "type": "rss",
+      "name": "喵二の小博客",
+      "url": "https://www.miaoer.net/feed",
+      "avatar": "https://cdn.miaoer.net/logo/avatar.webp",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1198,
       "type": "rss",
       "name": "四喜丸子",
@@ -11404,6 +11390,20 @@
       "avatar": "https://image.xyzcdn.net/Fnuyt9PQDQx0I0wlErG3ZHcW9Gpu.png@small",
       "group_id": 22,
       "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1223,
+      "type": "rss",
+      "name": "张小珺商业访谈录",
+      "url": "https://feed.xyzfm.space/dk4yh3pkpjp3",
+      "avatar": "https://image.xyzcdn.net/Fnuyt9PQDQx0I0wlErG3ZHcW9Gpu.png",
+      "group_id": 22,
+      "spotlight": 1,
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
@@ -14463,6 +14463,20 @@
       "fail_count": 0
     },
     {
+      "id": 1293,
+      "type": "rss",
+      "name": "纵横四海",
+      "url": "https://www.ximalaya.com/album/67531569.xml",
+      "avatar": "https://fdfs.xmcdn.com/storages/6577-audiofreehighqps/51/A1/GAqhcW4Nvm6IAAVJ9wSObs6r.jpeg",
+      "group_id": null,
+      "spotlight": 1,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1294,
       "type": "rss",
       "name": "纸短情长",
@@ -15905,20 +15919,6 @@
       "fail_count": 0
     },
     {
-      "id": 1325,
-      "type": "rss",
-      "name": "钛媒体：引领未来商业与生活新知",
-      "url": "https://www.tmtpost.com/feed",
-      "avatar": "https://www.tmtpost.com/favicon.ico",
-      "group_id": 22,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 473,
       "type": "rss",
       "name": "银行螺丝钉",
@@ -16563,5 +16563,5 @@
       "fail_count": 0
     }
   ],
-  "generated_at": "2026-12-16T12:49:43.526Z"
+  "generated_at": "2026-12-17T07:42:14.301Z"
 }
