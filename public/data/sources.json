@@ -362,7 +362,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 7
+      "fail_count": 2
     },
     {
       "id": 707,
@@ -414,6 +414,34 @@
       "avatar": null,
       "group_id": 18,
       "spotlight": 1,
+      "muted": 0,
+      "reader_visible": 0,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 25,
+      "type": "rss",
+      "name": "AIHOT 热榜",
+      "url": "https://aihot.virxact.com/feed/all.xml?aihot_actor=a3a001f8-e397-4995-acb0-569186f210b5",
+      "avatar": "https://aihot.virxact.com/favicon.ico",
+      "group_id": 18,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 0,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 26,
+      "type": "rss",
+      "name": "AIHOT 精选全文",
+      "url": "https://aihot.virxact.com/feed/full.xml?aihot_actor=a3a001f8-e397-4995-acb0-569186f210b5",
+      "avatar": null,
+      "group_id": 18,
+      "spotlight": 0,
       "muted": 0,
       "reader_visible": 0,
       "enabled": 1,
@@ -614,7 +642,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 6
+      "fail_count": 1
     },
     {
       "id": 711,
@@ -995,6 +1023,20 @@
       "fail_count": 0
     },
     {
+      "id": 612,
+      "type": "youtube",
+      "name": "Anthony Vicino",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpTupIxGdmt3sTpOHjegwxQ",
+      "avatar": null,
+      "group_id": 16,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "error",
+      "fail_count": 2
+    },
+    {
       "id": 21,
       "type": "rss",
       "name": "Anthropic",
@@ -1216,7 +1258,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 2
+      "fail_count": 1
     },
     {
       "id": 744,
@@ -1355,8 +1397,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 6
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 618,
@@ -1370,7 +1412,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 1
+      "fail_count": 2
     },
     {
       "id": 752,
@@ -1440,7 +1482,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 2
+      "fail_count": 1
     },
     {
       "id": 555,
@@ -1649,8 +1691,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 764,
@@ -1705,8 +1747,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 2
     },
     {
       "id": 766,
@@ -1761,8 +1803,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 2
     },
     {
       "id": 768,
@@ -1790,7 +1832,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 7
+      "fail_count": 2
     },
     {
       "id": 769,
@@ -1846,7 +1888,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 4
+      "fail_count": 7
     },
     {
       "id": 771,
@@ -1999,8 +2041,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 2
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 165,
@@ -2112,7 +2154,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 6
+      "fail_count": 2
     },
     {
       "id": 600,
@@ -2237,8 +2279,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 561,
@@ -2252,7 +2294,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 7
+      "fail_count": 2
     },
     {
       "id": 475,
@@ -2419,8 +2461,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 6
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 73,
@@ -2518,7 +2560,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 2
+      "fail_count": 1
     },
     {
       "id": 805,
@@ -2630,7 +2672,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 2
+      "fail_count": 1
     },
     {
       "id": 142,
@@ -2769,8 +2811,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 49,
@@ -2923,8 +2965,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 827,
@@ -3204,7 +3246,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 2
+      "fail_count": 1
     },
     {
       "id": 19,
@@ -3231,8 +3273,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 2
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 623,
@@ -3441,8 +3483,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 6
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 854,
@@ -3749,8 +3791,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 875,
@@ -3791,8 +3833,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 2
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 527,
@@ -4337,8 +4379,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 480,
@@ -4463,8 +4505,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 2
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 187,
@@ -4631,8 +4673,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 2
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 920,
@@ -4647,6 +4689,20 @@
       "enabled": 1,
       "status": "ok",
       "fail_count": 0
+    },
+    {
+      "id": 606,
+      "type": "youtube",
+      "name": "NNgroup",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2oCugzU6W8-h95W7eBTUEg",
+      "avatar": null,
+      "group_id": 28,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "error",
+      "fail_count": 2
     },
     {
       "id": 343,
@@ -4757,8 +4813,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 928,
@@ -4842,7 +4898,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 2
+      "fail_count": 1
     },
     {
       "id": 534,
@@ -5303,8 +5359,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 954,
@@ -5919,8 +5975,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 993,
@@ -6077,6 +6133,20 @@
       "fail_count": 0
     },
     {
+      "id": 571,
+      "type": "youtube",
+      "name": "Sabin Civil Engineering",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqZQJ4600a9wIfMPbYc60OQ",
+      "avatar": null,
+      "group_id": 27,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1001,
       "type": "x",
       "name": "Sahil Lavingia(@shl)",
@@ -6199,8 +6269,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 2
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1011,
@@ -6269,8 +6339,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 7
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1014,
@@ -6535,8 +6605,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 2
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1029,
@@ -6732,7 +6802,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 7
+      "fail_count": 2
     },
     {
       "id": 1043,
@@ -6801,8 +6871,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 2
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1046,
@@ -6970,7 +7040,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 6
+      "fail_count": 2
     },
     {
       "id": 1055,
@@ -7081,8 +7151,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 578,
@@ -7095,8 +7165,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 7
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1061,
@@ -7123,8 +7193,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 580,
@@ -7138,7 +7208,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 4
+      "fail_count": 1
     },
     {
       "id": 1062,
@@ -7306,7 +7376,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 6
+      "fail_count": 1
     },
     {
       "id": 1071,
@@ -7473,8 +7543,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 5
     },
     {
       "id": 151,
@@ -7683,8 +7753,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1090,
@@ -7707,20 +7777,6 @@
       "url": "https://www.yolo.blue/blog/rss.xml",
       "avatar": null,
       "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1093,
-      "type": "x",
-      "name": "Yangyi(@Yangyixxxx)",
-      "url": "https://api.xgo.ing/rss/user/66c40de71a9842fda4853b7d9d1d20da",
-      "avatar": "https://pbs.twimg.com/profile_images/2006199964930879488/FCF1YJ0u_normal.jpg",
-      "group_id": 30,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -7753,8 +7809,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 6
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1095,
@@ -7855,20 +7911,6 @@
       "fail_count": 0
     },
     {
-      "id": 1102,
-      "type": "rss",
-      "name": "by Upsangel",
-      "url": "https://upsangel.com/feed/",
-      "avatar": "https://upsangel.com/wp-content/uploads/2020/03/android-chrome-192x192-1-100x100.png",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "error",
-      "fail_count": 1
-    },
-    {
       "id": 424,
       "type": "rss",
       "name": "caoz的梦呓",
@@ -7922,7 +7964,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 7
+      "fail_count": 2
     },
     {
       "id": 1106,
@@ -8061,8 +8103,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 4
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1118,
@@ -8356,7 +8398,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 2
+      "fail_count": 1
     },
     {
       "id": 1135,
@@ -8481,8 +8523,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1143,
@@ -8692,7 +8734,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 7
+      "fail_count": 2
     },
     {
       "id": 692,
@@ -9167,8 +9209,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 433,
@@ -10557,6 +10599,20 @@
       "fail_count": 0
     },
     {
+      "id": 1197,
+      "type": "rss",
+      "name": "喵喵小站・博客志",
+      "url": "https://www.mmbkz.cn/feed",
+      "avatar": null,
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1198,
       "type": "rss",
       "name": "四喜丸子",
@@ -10590,20 +10646,6 @@
       "name": "土木坛子",
       "url": "https://tumutanzi.com/feed",
       "avatar": "https://tumutanzi.com/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1200,
-      "type": "rss",
-      "name": "土法炼钢兴趣小组的算法知识备份",
-      "url": "https://quant67.com/rss.xml",
-      "avatar": "https://quant67.com/favicon.ico",
       "group_id": null,
       "spotlight": 0,
       "muted": 0,
@@ -13427,20 +13469,6 @@
       "fail_count": 0
     },
     {
-      "id": 1267,
-      "type": "rss",
-      "name": "清竹志-(原清竹茶馆)",
-      "url": "https://blog.vadxq.com/atom.xml",
-      "avatar": null,
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 457,
       "type": "rss",
       "name": "游戏研究社",
@@ -15261,20 +15289,6 @@
       "fail_count": 0
     },
     {
-      "id": 1309,
-      "type": "rss",
-      "name": "蒙需",
-      "url": "https://jiangcl.com/feed",
-      "avatar": null,
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "error",
-      "fail_count": 1
-    },
-    {
       "id": 1310,
       "type": "rss",
       "name": "蓝点网",
@@ -16493,6 +16507,20 @@
       "fail_count": 0
     },
     {
+      "id": 1336,
+      "type": "rss",
+      "name": "顶尖研发",
+      "url": "https://bestcoder.cn/feed",
+      "avatar": "https://bestcoder.cn/wp-content/uploads/2024/05/cropped-cgi-bin_mmwebwx-bin_webwxgetmsgimg__MsgID2002316305218849600skey@crypt_d031e9e3_41028a62119ba053e9dcba2f62216f0fmmweb_appidwx_webfilehelper-32x32.jpg",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 319,
       "type": "rss",
       "name": "风叔云",
@@ -16689,5 +16717,5 @@
       "fail_count": 0
     }
   ],
-  "generated_at": "2026-12-19T06:51:45.546Z"
+  "generated_at": "2026-12-20T06:58:32.876Z"
 }
