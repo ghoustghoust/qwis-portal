@@ -103,7 +103,7 @@
       "kind": "video",
       "name": "YouTube",
       "sort": 16,
-      "source_count": 63
+      "source_count": 60
     },
     {
       "id": 17,
@@ -117,7 +117,7 @@
       "kind": "article",
       "name": "人工智能",
       "sort": 18,
-      "source_count": 83
+      "source_count": 84
     },
     {
       "id": 19,
@@ -173,14 +173,14 @@
       "kind": "video",
       "name": "人工智能",
       "sort": 26,
-      "source_count": 40
+      "source_count": 39
     },
     {
       "id": 30,
       "kind": "article",
       "name": "X 推文",
       "sort": 26,
-      "source_count": 63
+      "source_count": 64
     },
     {
       "id": 27,
@@ -232,5 +232,5 @@
       "source_count": 5
     }
   ],
-  "generated_at": "2026-12-22T07:53:06.781Z"
+  "generated_at": "2026-12-23T07:45:20.893Z"
 }

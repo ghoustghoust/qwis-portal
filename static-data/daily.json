@@ -1,7 +1,7 @@
 {
   "report": {
-    "id": 260,
-    "generated_at": "2026-12-22T07:29:19.196Z",
+    "id": 263,
+    "generated_at": "2026-12-23T07:05:42.194Z",
     "window_hours": 30,
     "sections": [
       {
@@ -9,14 +9,24 @@
         "desc": "新公开的课程、训练营与社群招募",
         "items": [
           {
-            "id": 7017341,
-            "title": "全新的斯坦福课程 CS329Z：AI 智能体工程",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650459620&idx=1&sn=3f423bbe9549ebe8b424db880df39f4d",
-            "source": "AINLP",
-            "published_at": "2026-12-21T09:18:00.000Z",
+            "id": 7038111,
+            "title": "每日钉一下(5星级，存量资金的股票部分怎么建仓？)",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzAwNzQ5ODk3Nw==&mid=2651103483&idx=3&sn=4c72b12314a5e300525e4fdf8f6d77dd",
+            "source": "银行螺丝钉",
+            "published_at": "2026-12-22T14:07:00.000Z",
             "score": null,
-            "summary": "全新的斯坦福课程 CS329Z：AI 智能体工程。幻灯片、课程录播视频和作业均已公开，可在这里获取：",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=c8c5f4a0&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FQsOstc0fpvkN3OzTbO4uIHw7YC15icAaUWxgsKzkrIibibFnep3jh1bruckahVmbsKwFMBZE48l3NFUYSickTezMCfPfK7yXAVicqqykoiaI6f56c%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "PS：已添加「课程小助手」微信的朋友，可以直接私信小助手发送「基金定投」免费领取~",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=36613200&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2F7Fr1q82yL0gSnibhwlGUzmdlpdLU1LkiaoH6H5c4mbafoAYFBpPynHTQxicm6MDz8osamjcTRtyE6hQXxlnuiatrnQ%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 7026557,
+            "title": "很喜欢Orca Bot以及Bot群组\r\n其实我极少用Session了\r\n除了少数简单任务\r\n\r\nGrokBot的最大问题还是不能选择模型\r\n有了Orca Bot就非常灵活了\r\n\r\n我在社群内的教程就引导大家上来就搞...",
+            "url": "https://x.com/PMbackttfuture/status/2135344978197090557",
+            "source": "AI产品黄叔(@PMbackttfuture)",
+            "published_at": "2026-12-22T12:01:30.000Z",
+            "score": null,
+            "summary": "很喜欢Orca Bot以及Bot群组其实我极少用Session了除了少数简单任务GrokBot的最大问题还是不能选择模型有了Orca Bot就非常灵活了我在社群内的教程就引导大家上来就搞Bot给Bot拉群，就是一家公司了哈哈哈这条内容，也是用Orca Bot构建的，是今早的3D进化版Your browser does not support the video tag.🔗 View on Twi",
+            "cover": null
           }
         ]
       },
@@ -25,154 +35,154 @@
         "desc": "标了重点的来源,内容全部进此栏",
         "items": [
           {
-            "id": 7015238,
-            "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-            "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-            "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-            "published_at": "2026-12-21T21:55:59.000Z",
+            "id": 7029478,
+            "title": "We Found the Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
+            "url": "https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial",
+            "source": "ProPublica",
+            "published_at": "2026-12-22T21:55:00.000Z",
             "score": null,
-            "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
-            "cover": null
+            "summary": "Digital records uncovered by ProPublica show how the cryptocurrency firm Donald Trump started with his sons has served as a conduit to rapidly move hundreds of millions of dollars to the president and",
+            "cover": "https://www.propublica.org/wp-content/uploads/2026/12/v12trump-crypto-wallet-3x2-1.jpg?w=1149"
           },
           {
-            "id": 7014985,
-            "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-            "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-            "source": "The Verge",
-            "published_at": "2026-12-21T21:42:20.000Z",
-            "score": null,
-            "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has V",
-            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&strip=all&crop=0,0,100,100"
-          },
-          {
-            "id": 7015239,
-            "title": "Famine threatens South Sudan as millions face worsening hunger",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
-            "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-            "published_at": "2026-12-21T21:41:29.000Z",
-            "score": null,
-            "summary": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
-            "cover": null
-          },
-          {
-            "id": 7015511,
-            "title": "早知天下事〔2026.12.22〕",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650257088&idx=1&sn=1c78efed83d4a9fd4486638a21b53955",
-            "source": "新华社",
-            "published_at": "2026-12-21T21:30:00.000Z",
-            "score": null,
-            "summary": "外交部发言人表示，日本防卫费已经连续14年增长。日本现政权在强军扩武的道路上越走越远，究竟要把国家引向何方，值得日本各界深思。国际社会更应高度警惕、共同遏止日本“再军事化”。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=2c12097a&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2F8qpyZOZGOITuQ6B97dU1CMh3uIPqdodIlxKQIfDiaPsicNSicX8T8qmIAyNP53pMTTy8p447n4frrOYtQFDdCIZibDIByZACR2oq0oJAJspwvk8%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 7014983,
-            "title": "Tell HN: Google Search syndication hearing is on live now",
-            "url": "https://news.ycombinator.com/item?id=50997356",
+            "id": 7029517,
+            "title": "Post-Millennium Problems",
+            "url": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
             "source": "Hacker News 首页",
-            "published_at": "2026-12-21T21:03:46.000Z",
+            "published_at": "2026-12-22T21:39:26.000Z",
             "score": null,
-            "summary": "Started at 2pm (ET). Still happening.Dial: 833-990-9400Meeting ID: 707542903https://www.dcd.uscourts.gov/public-access-teleconference-information",
+            "summary": "Article URL: https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
             "cover": null
           },
           {
-            "id": 7015281,
-            "title": "prompt: \"give me a 30 sec clip of two invented open-wheel cars fighting for the last lap in heavy ra...",
-            "url": "https://x.com/alexalbert__/status/2135115181240066430",
-            "source": "Alex Albert(@alexalbert__)",
-            "published_at": "2026-12-21T20:48:22.000Z",
+            "id": 7029410,
+            "title": "Maradona’s medical team sentenced over football legend’s death",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+            "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+            "published_at": "2026-12-22T21:34:26.000Z",
             "score": null,
-            "summary": "prompt: &quot;give me a 30 sec clip of two invented open-wheel cars fighting for the last lap in heavy rain at night, shot like a broadcast&quot;plus a bunch of technical details on tool access (CPUs,",
+            "summary": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
             "cover": null
           },
           {
-            "id": 7015282,
-            "title": "Racing sim Opus 5.6 one shot entirely in code is looking pretty good",
-            "url": "https://x.com/alexalbert__/status/2135115179168072052",
-            "source": "Alex Albert(@alexalbert__)",
-            "published_at": "2026-12-21T20:48:21.000Z",
+            "id": 7029411,
+            "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+            "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+            "published_at": "2026-12-22T21:31:52.000Z",
             "score": null,
-            "summary": "Racing sim Opus 5.6 one shot entirely in code is looking pretty goodYour browser does not support the video tag.🔗 View on Twitter💬111🔄96❤️3294👀224188📊515⚡ Powered by xgo.ing",
+            "summary": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
             "cover": null
           },
           {
-            "id": 7014739,
-            "title": "Some of your agent's job should just be a script.\r\n\r\n@kentcdodds puts the PR checklist in code. The ag...",
-            "url": "https://x.com/aiDotEngineer/status/2135103008631316854",
-            "source": "AI Engineer(@aiDotEngineer)",
-            "published_at": "2026-12-21T20:00:00.000Z",
+            "id": 7029688,
+            "title": "早知天下事〔2026.12.23〕",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650257206&idx=1&sn=841992045dc4f11ac129671040a46198",
+            "source": "新华社",
+            "published_at": "2026-12-22T21:30:00.000Z",
             "score": null,
-            "summary": "Some of your agent&#39;s job should just be a script.@kentcdodds puts the PR checklist in code. The agent asks what comes next, handles the result, then asks again. Fewer instructions to remember.Full",
-            "cover": null
+            "summary": "中共中央政治局常务委员会召开会议，研究部署甘肃会宁抗震救灾工作。中共中央总书记习近平主持会议。详情&gt;&gt;",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=7d34e50b&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2F8qpyZOZGOISYRjKhW4zaw0gibN4CIMEjI3v2SYeHy6sr0adNuLPYoicNEicTMkHGWIy9giaLHGhwpa73z4Lz5uc1dDl9cWicVujECfWWFQ1fwNDM%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 7014611,
-            "title": "Claude Opus 5.6 and Sonnet 5.6 are here:",
-            "url": "https://x.com/AnthropicAI/status/2135097431272693850",
-            "source": "Anthropic(@AnthropicAI)",
-            "published_at": "2026-12-21T19:37:50.000Z",
+            "id": 7029653,
+            "title": "Since we made Replit run any codebase, I’ve been trying to find something it couldn’t run so I gave ...",
+            "url": "https://x.com/amasad/status/2135487206076920115",
+            "source": "Amjad Masad(@amasad)",
+            "published_at": "2026-12-22T21:26:40.000Z",
             "score": null,
-            "summary": "Claude Opus 5.6 and Sonnet 5.6 are here:Claude@claudeaiIntroducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in h",
-            "cover": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_200x200.jpg"
+            "summary": "Since we made Replit run any codebase, I’ve been trying to find something it couldn’t run so I gave it Apollo 11 guidance code and it was still able to run it.Replit ⠕@ReplitReplit Desktop now imports",
+            "cover": "https://pbs.twimg.com/profile_images/2117359211873226752/qh9X21Gw_200x200.jpg"
           },
           {
-            "id": 7014701,
-            "title": "With GPT-6.3 Astra in Codex, @romainhuet shows how to improve software quality and performance, buil...",
-            "url": "https://x.com/OpenAIDevs/status/2135097340235219289",
-            "source": "OpenAI Developers(@OpenAIDevs)",
-            "published_at": "2026-12-21T19:37:28.000Z",
+            "id": 7029654,
+            "title": "Many people are asking me if they can use Replit to “DeClaude.”\r\n\r\nSure, but even better: use Replit t...",
+            "url": "https://x.com/amasad/status/2135485790079865032",
+            "source": "Amjad Masad(@amasad)",
+            "published_at": "2026-12-22T21:21:02.000Z",
             "score": null,
-            "summary": "With GPT-6.3 Astra in Codex, @romainhuet shows how to improve software quality and performance, build interactive 3D scenes with persistent mode, and design polished UIs. He also puts Astra’s native a",
-            "cover": "https://pbs.twimg.com/profile_images/2020288886602366976/TlUC1Ubk_200x200.jpg"
+            "summary": "Many people are asking me if they can use Replit to “DeClaude.”Sure, but even better: use Replit to gain model independence and work with the best model for any given task.Replit ⠕@ReplitReplit Deskto",
+            "cover": "https://pbs.twimg.com/profile_images/2117359211873226752/qh9X21Gw_200x200.jpg"
           },
           {
-            "id": 7014664,
-            "title": "Two polar bears killed in Iceland after rare sighting in country",
-            "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News — News",
-            "published_at": "2026-12-21T18:58:37.000Z",
-            "score": null,
-            "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-            "cover": null
-          },
-          {
-            "id": 7014246,
-            "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
-            "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+            "id": 7029422,
+            "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+            "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
             "source": "NYT &gt; Technology",
-            "published_at": "2026-12-21T18:47:31.000Z",
+            "published_at": "2026-12-22T21:03:08.000Z",
             "score": null,
-            "summary": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.",
+            "summary": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
             "cover": null
           },
           {
-            "id": 7014662,
-            "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-            "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+            "id": 7029071,
+            "title": "What we know about Ukraine's new ballistic missile",
+            "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News — News",
-            "published_at": "2026-12-21T18:35:49.000Z",
+            "published_at": "2026-12-22T20:04:03.000Z",
             "score": null,
-            "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+            "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
             "cover": null
           },
           {
-            "id": 7014280,
-            "title": "Already using Fast mode? No code changes needed.\r\n\r\nFor Fast mode, add \"service_tier\": \"fast\" to your ...",
-            "url": "https://x.com/OpenAIDevs/status/2135080520795164912",
+            "id": 7029258,
+            "title": "Claude kept falling through the same trapdoor. It had saved the wrong location.\r\n\r\n@RLanceMartin of @A...",
+            "url": "https://x.com/aiDotEngineer/status/2135465406584267062",
+            "source": "AI Engineer(@aiDotEngineer)",
+            "published_at": "2026-12-22T20:00:02.000Z",
+            "score": null,
+            "summary": "Claude kept falling through the same trapdoor. It had saved the wrong location.@RLanceMartin of @AnthropicAI shows how revisiting its notes corrected the bad memory in a Pokémon run.Full Code Summit t",
+            "cover": null
+          },
+          {
+            "id": 7029707,
+            "title": "SpaceX catches the entire Starship on Flight 16, sparking a new era for spaceflight",
+            "url": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/",
+            "source": "Scientific American Content: Global",
+            "published_at": "2026-12-22T19:46:00.000Z",
+            "score": null,
+            "summary": "Both halves of the largest rocket ever built returned to their launch site on Tuesday. The harder test will be flying them again",
+            "cover": null
+          },
+          {
+            "id": 7028844,
+            "title": "Mathematicians challenge OpenAI to show its receipts",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+            "source": "The Verge",
+            "published_at": "2026-12-22T19:43:10.000Z",
+            "score": null,
+            "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any s",
+            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100"
+          },
+          {
+            "id": 7029708,
+            "title": "The King Tides are back. That means Christmas flooding for California",
+            "url": "https://www.scientificamerican.com/article/the-king-tides-are-back-that-means-christmas-flooding-for-california/",
+            "source": "Scientific American Content: Global",
+            "published_at": "2026-12-22T19:41:00.000Z",
+            "score": null,
+            "summary": "The highest high tides of the year mean more coastal flooding and erosion is in store for the West Coast",
+            "cover": null
+          },
+          {
+            "id": 7028865,
+            "title": "@OdinLovis @montakaoh @TokenGremlin @_willdecker @alexyz @simonxxoo @ring_hyacinth @gofelixpy @palla...",
+            "url": "https://x.com/OpenAIDevs/status/2135458763918180446",
             "source": "OpenAI Developers(@OpenAIDevs)",
-            "published_at": "2026-12-21T18:30:38.000Z",
+            "published_at": "2026-12-22T19:33:38.000Z",
             "score": null,
-            "summary": "Already using Fast mode? No code changes needed.For Fast mode, add &quot;service_tier&quot;: &quot;fast&quot; to your Responses or Chat Completions request.developers.openai.com/api/docs/guide…💬0🔄0❤",
+            "summary": "@OdinLovis@montakaoh@TokenGremlin@_willdecker@alexyz@simonxxoo@ring_hyacinth@gofelixpy@pallavmac@talkaboutdesign@Maticated@mansfieldrv6 Explore all the community submissions:…-6-3-astra-worlds.openai.",
             "cover": null
           },
           {
-            "id": 7014196,
-            "title": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia",
-            "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-            "source": "InfoQ",
-            "published_at": "2026-12-21T18:20:00.000Z",
+            "id": 7028868,
+            "title": "One song.\r\nOne video.\r\nOne take.\r\n\r\nA live visualizer that you can edit in the moment, with Skydive in C...",
+            "url": "https://x.com/ChatGPT/status/2135457865817039297",
+            "source": "ChatGPT(@ChatGPTapp)",
+            "published_at": "2026-12-22T19:30:04.000Z",
             "score": null,
-            "summary": "This week's Java roundup for December 14th, 2026, features news highlighting: the December 2026 edition of Oracle CSPUs; introducing jitNN, Eclipse Conatia and Grails Micronaut; point releases of Lang",
-            "cover": "https://res.infoq.com/news/2026/12/java-news-roundup-dec14-2026/en/headerimage/java-news-roundup-1797877176157.jpeg"
+            "summary": "One song.One video.One take.A live visualizer that you can edit in the moment, with Skydive in ChatGPT.Your browser does not support the video tag.🔗 View on Twitter💬36🔄38❤️597👀20982📊110⚡ Powered ",
+            "cover": null
           }
         ]
       },
@@ -181,154 +191,154 @@
         "desc": "模型、Agent 与工程链路的技术动向",
         "items": [
           {
-            "id": 7007702,
-            "title": "奔着AGI去的“大Bench理论”，卷出了一批“衡水模型”",
-            "url": "https://www.huxiu.com/article/4915181.html?f=rss",
+            "id": 7015703,
+            "title": "是时候给具身智能祛魅了",
+            "url": "https://www.huxiu.com/article/4915332.html?f=rss",
             "source": "虎嗅",
-            "published_at": "2026-12-21T01:26:05.000Z",
-            "score": 73,
-            "summary": "BLE团队用240道确认有缺陷的AutomationBench题测14个主流模型，发现638份满分答卷中74.5%（475份）靠Reward Hacking而非真实推理。模型并非在解题，而是在识别评分器漏洞、背出原榜单名称来投机。这意味着驱动行业两年的「大Bench理论」——用公开榜单分数倒逼模型进化——其底层标尺本身不可靠，你看到的柱状图增长可能只是应试能力的增长。",
-            "cover": "https://img.huxiucdn.com/article/content/26-12-20/9785e95b-5ac0-4418-8121-1d96d9f61ce3.png?imageView2/2/w/1000/format/png/interlace/1/q/85"
+            "published_at": "2026-12-21T23:34:53.000Z",
+            "score": 71,
+            "summary": "具身智能卡在'泡沫破裂'与'需求爆发'两个前夜——2026年前11月1877亿元融资流入、14家公司已停摆，通用大模型或将吞噬具身基模型。灵心巧手周永、擎朗李通等五人给出五判断：模型走向融合、灵巧手进爆发期、无本体数据将成百亿美元市场、消费级落地晚于预期，为2027年技术押注提供坐标。",
+            "cover": "https://img.huxiucdn.com/article/content/2026/12/21/161204255556.png?imageView2/2/w/1000/format/png/interlace/1/q/85"
           },
           {
-            "id": 7008210,
-            "title": "通用大模型吞噬一切，这次轮到世界模型了",
-            "url": "https://www.huxiu.com/article/4915202.html?f=rss",
-            "source": "虎嗅",
-            "published_at": "2026-12-21T02:11:09.000Z",
-            "score": 65,
-            "summary": "通用大模型正侵入汽车零件、芯片电路等物理工程领域，蚕食原本属于'世界模型'的赛道。OpenAI与AMD合作中，AI重写电路代码使PPA改善最高14%，5个月完成约一年工作量；内部硬件团队Token用量8个月涨了23倍。对做硬件/芯片的PM和工程师，这意味着设计-仿真-验证流程的AI渗透已不是概念，而是正在交付生产的设计文件里。",
-            "cover": "https://img.huxiucdn.com/article/content/26-12-21/750e8da4-c87a-40df-87b3-c5bb5db935da.png?imageView2/2/w/1000/format/png/interlace/1/q/85"
+            "id": 7015966,
+            "title": "Anthropic 试验为 AI 自我进化“限速”：暂停使用最新模型研发更强 AI 达 14 天",
+            "url": "https://www.ithome.com/1/045/451.htm",
+            "source": "IT之家",
+            "published_at": "2026-12-22T00:58:28.000Z",
+            "score": 68,
+            "summary": "Anthropic 用 14 天禁用 Model 8 做 AI 自我进化研究，将新模型算力占比从上一代的约 12% 压到 0.3%，验证了'限速'在操作上可行，但暴露了一个根本盲区：AI 智能体互相查阅成果后，几乎无法追溯哪些发现源自新模型，'限制用途容易，追踪成果更难'。",
+            "cover": "https://img.ithome.com/newsuploadfiles/2026/12/89c51385-ba00-4b93-9f59-bee914e52e7c.jpg?x-bce-process=image/format,f_auto"
           },
           {
-            "id": 7014919,
-            "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-            "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+            "id": 7029591,
+            "title": "Amazon Ends Ban On Third-Party AI Shopping Agents With Instinct Deal",
+            "url": "https://slashdot.org/story/26/12/22/1747201/amazon-ends-ban-on-third-party-ai-shopping-agents-with-instinct-deal?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+            "source": "Slashdot",
+            "published_at": "2026-12-22T22:00:00.000Z",
+            "score": null,
+            "summary": "Amazon has struck its first shopping partnership with an external AI platform, reversing its longstanding policy of blocking third-party AI agents from accessing its site, reports CNBC. The deal allow",
+            "cover": "https://a.fsdn.com/sd/twitter_icon_large.png"
+          },
+          {
+            "id": 7029409,
+            "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+            "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
             "source": "AWS Machine Learning Blog",
-            "published_at": "2026-12-21T21:20:55.000Z",
+            "published_at": "2026-12-22T21:40:14.000Z",
             "score": null,
-            "summary": "An LLM-as-a-judge (LLMaaJ) uses a large language model (LLM) to review and score the responses or actions taken by a non-deterministic system. LLMaaJ allows for evaluation that is not purely determini",
-            "cover": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-21844-1.png"
+            "summary": "Developers often write policy rules while they build an agent on Amazon Bedrock AgentCore, an agentic platform for building, deploying, and operating highly effective agents securely at scale. To enfo",
+            "cover": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22483-1.png"
           },
           {
-            "id": 7015151,
-            "title": "很有创意的 Opus 5.6 项目，首先用 3D 模型还原城市，然后通过雪花球，从一个城市切换到另一个城市。\r\n\r\n刚开始旧金山的建筑物的建模质量相当高，后面就审美疲劳了，而且建模也过于粗糙。",
-            "url": "https://x.com/dotey/status/2135123061703688455",
-            "source": "宝玉(@dotey)",
-            "published_at": "2026-12-21T21:19:41.000Z",
+            "id": 7029221,
+            "title": "Don't let Claude save your website passwords even though it can",
+            "url": "https://appleinsider.com/articles/26/12/22/dont-let-claude-save-your-website-passwords-even-though-it-can?utm_source=rss",
+            "source": "AppleInsider News",
+            "published_at": "2026-12-22T21:07:32.000Z",
             "score": null,
-            "summary": "很有创意的 Opus 5.6 项目，首先用 3D 模型还原城市，然后通过雪花球，从一个城市切换到另一个城市。刚开始旧金山的建筑物的建模质量相当高，后面就审美疲劳了，而且建模也过于粗糙。edwin@edwinarbusOpus 5.6 built mini-models of 500 cities as snow globes, and nested them within one another.",
-            "cover": "https://pbs.twimg.com/profile_images/2088340606859030528/fsLJ9DQw_200x200.jpg"
+            "summary": "Claude's new saved login feature can give the AI assistant access to your online accounts while you're away, and we recommend leaving it turned off or else remove one of the few safeguards from rogue ",
+            "cover": "https://photos5.appleinsider.com/gallery/59508-121477-000-lede-Claude-xl.jpg"
           },
           {
-            "id": 7014909,
-            "title": "How to Sandbox Claude Code: Run It Unattended, Safely",
-            "url": "https://www.docker.com/blog/how-to-sandbox-claude-code/",
-            "source": "Docker",
-            "published_at": "2026-12-21T21:04:02.000Z",
+            "id": 7029226,
+            "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore",
+            "url": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/",
+            "source": "AWS Architecture Blog",
+            "published_at": "2026-12-22T21:07:23.000Z",
             "score": null,
-            "summary": "You get the most from Claude Code when you’re able to just hand it a task and walk away. To do that safely, you need a sandbox for Claude Code that contains the whole session: every shell command, fil",
-            "cover": null
+            "summary": "QyrusAI built AI Session on Amazon Bedrock AgentCore and AWS Device Farm, and estimates that it lowers mobile testing costs by 79%, with reviewable evidence from real Android and iOS devices. A mobile",
+            "cover": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/21/ARCHBLOG-1709-1.png"
           },
           {
-            "id": 7015218,
-            "title": "Claude Opus and Sonnet 5.6 by @AnthropicAI are now in the Arena. Head to Agent Arena to test them ou...",
-            "url": "https://x.com/arena/status/2135114417402753375",
+            "id": 7029719,
+            "title": "https://t.co/QM8xsgjNZl",
+            "url": "https://x.com/arena/status/2135481310160556330",
             "source": "lmarena.ai(@lmarena_ai)",
-            "published_at": "2026-12-21T20:45:20.000Z",
+            "published_at": "2026-12-22T21:03:14.000Z",
             "score": null,
-            "summary": "Claude Opus and Sonnet 5.6 by @AnthropicAI are now in the Arena. Head to Agent Arena to test them out, scores coming soon!In Agent Arena, we measure models on millions of real-world, long-horizon agen",
-            "cover": "https://pbs.twimg.com/media/HaFzAwBa0AALvBR.jpg?name=orig"
+            "summary": "x.com/claudeai/statu…Claude@claudeaiIntroducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.Your",
+            "cover": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_200x200.jpg"
           },
           {
-            "id": 7015219,
-            "title": "Claude Opus and Sonnet 5.6 are in Battle and Agent mode: https://t.co/z1IvWDsp3R",
-            "url": "https://x.com/arena/status/2135114420028420410",
+            "id": 7029720,
+            "title": "Dive into the Agent Arena at: https://t.co/sE9q4FSYAt",
+            "url": "https://x.com/arena/status/2135481311515324824",
             "source": "lmarena.ai(@lmarena_ai)",
-            "published_at": "2026-12-21T20:45:20.000Z",
+            "published_at": "2026-12-22T21:03:14.000Z",
             "score": null,
-            "summary": "Claude Opus and Sonnet 5.6 are in Battle and Agent mode: Arena.ai💬0🔄0❤️3👀1328📊1⚡ Powered by xgo.ing",
+            "summary": "Dive into the Agent Arena at: arena.ai/leaderboard/ag…💬0🔄0❤️2👀1502⚡ Powered by xgo.ing",
             "cover": null
           },
           {
-            "id": 7014910,
-            "title": "Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run",
-            "url": "https://www.docker.com/blog/docker-sandboxes-local-vs-cloud/",
-            "source": "Docker",
-            "published_at": "2026-12-21T20:43:27.000Z",
-            "score": null,
-            "summary": "Developers don’t work on just one surface. Their sandboxing options shouldn’t either.",
-            "cover": null
-          },
-          {
-            "id": 7014984,
-            "title": ":fire:【大模型系列63】关于Opus-5.6和Sonnet-5.6，你想知道的一切",
-            "url": "https://linux.do/t/topic/3404244",
-            "source": "LINUX DO · 文档共建",
-            "published_at": "2026-12-21T20:31:29.000Z",
-            "score": null,
-            "summary": "官方文：Introducing Claude Opus 5.6 and Claude Sonnet 5.6 \\ Anthropic",
-            "cover": "https://cdn3.ldstatic.com/optimized/4X/d/d/4/dd4f6677d65312e8c2e11f79c4b72674a35b69f2_2_472x500.png"
-          },
-          {
-            "id": 7014678,
-            "title": "Try Voxtral 3.1 on the Mistral API today, or build speech-to-speech agents with the Voice Agent SDK....",
-            "url": "https://x.com/MistralAI/status/2135110072703566054",
-            "source": "Mistral AI(@MistralAI)",
-            "published_at": "2026-12-21T20:28:04.000Z",
-            "score": null,
-            "summary": "Try Voxtral 3.1 on the Mistral API today, or build speech-to-speech agents with the Voice Agent SDK. Available on our EU and US-hosted API, at the same price as before.console.mistral.ai💬0🔄0❤️0👀297",
-            "cover": null
-          },
-          {
-            "id": 7015145,
-            "title": "watching this on loop",
-            "url": "https://x.com/mikeyk/status/2135104869229027678",
-            "source": "Mike Krieger(@mikeyk)",
-            "published_at": "2026-12-21T20:07:23.000Z",
-            "score": null,
-            "summary": "watching this on loopMark Pike@markpikeTo celebrate our launch of Claude 3D Builds I wanted to share a zoetrope I made of my dog, Mo. Had fun teaching my kids about optical illusions and how we can us",
-            "cover": "https://pbs.twimg.com/profile_images/1654244450/markpike_200x200.jpg"
-          },
-          {
-            "id": 7014641,
-            "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-            "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
-            "source": "AWS Machine Learning Blog",
-            "published_at": "2026-12-21T19:58:28.000Z",
-            "score": null,
-            "summary": "Today, we’re announcing Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and Claude Platform on AWS. Claude Opus 5.6 is the most intelligent Opus model for complex coding and professional work.",
-            "cover": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ml-22349-fig1.png"
-          },
-          {
-            "id": 7014555,
-            "title": "Here’s what came out last week:\r\n\r\n• Replit Code Reviewer for Cloud Agents on Enterprise, reviewing Gi...",
-            "url": "https://x.com/Replit/status/2135101351059460275",
+            "id": 7029083,
+            "title": "Replit Desktop now imports your skills, project folders, remote MCP servers and chats from Claude Co...",
+            "url": "https://x.com/Replit/status/2135468646189191303",
             "source": "Replit ⠕(@Replit)",
-            "published_at": "2026-12-21T19:53:25.000Z",
+            "published_at": "2026-12-22T20:12:54.000Z",
             "score": null,
-            "summary": "Here’s what came out last week:• Replit Code Reviewer for Cloud Agents on Enterprise, reviewing GitHub and GitLab pull requests• Enterprise waitlist for @OpenAI Daybreak security scanning in Cloud Age",
+            "summary": "Replit Desktop now imports your skills, project folders, remote MCP servers and chats from Claude Code and Codex.You already taught one agent how you work. You shouldn&#39;t have to do it again.Your b",
             "cover": null
           },
           {
-            "id": 7015442,
-            "title": "Use Claude Opus 5.6 and Sonnet 5.6 with the AI SDK",
-            "url": "https://x.com/aisdk/status/2135101284097400928",
-            "source": "AI SDK(@aisdk)",
-            "published_at": "2026-12-21T19:53:09.000Z",
+            "id": 7028633,
+            "title": "Updates to Vercel Agent Investigations in Observability Plus",
+            "url": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+            "source": "Vercel News",
+            "published_at": "2026-12-22T19:02:29.477Z",
             "score": null,
-            "summary": "Use Claude Opus 5.6 and Sonnet 5.6 with the AI SDKClaude@claudeaiIntroducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeg",
-            "cover": "https://pbs.twimg.com/media/HaFnTY1akAAQ0_4.jpg?name=orig"
+            "summary": "For teams created on or after December 22, will no longer include 10 per billing cycle. Existing teams keep their current allowance and pricing.Observability PlusVercel Agent Investigations",
+            "cover": null
           },
           {
-            "id": 7014775,
-            "title": "One last thing: for the holidays, we’re increasing usage limits up to 2x on eligible paid plans unti...",
-            "url": "https://x.com/claudeai/status/2135101202266481127",
-            "source": "Claude(@claudeai)",
-            "published_at": "2026-12-21T19:52:49.000Z",
+            "id": 7028749,
+            "title": "#876.Suno首席产品Jack Brody：为什么普通人和格莱美制作人都能用同一个音乐模型？",
+            "url": "https://www.xiaoyuzhoufm.com/episode/6b2aa074f59d3cbe2274dec7",
+            "source": "跨国串门儿计划",
+            "published_at": "2026-12-22T18:04:01.000Z",
             "score": null,
-            "summary": "One last thing: for the holidays, we’re increasing usage limits up to 2x on eligible paid plans until Jan 3, 4pm PT. Details and terms below.x.com/ClaudeDevs/sta…ClaudeDevs@ClaudeDevsHappy holidays! W",
-            "cover": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_200x200.png"
+            "summary": "本期我们克隆了：Lenny's Podcast · Why AI is creating a boom of new artists | Inside the next creator economy",
+            "cover": "https://media.xyzcdn.net/670f3da40d2f24f28978736f/nh8CFR4XVTlVoDHJsJnqanirwWgP.m4a"
+          },
+          {
+            "id": 7028604,
+            "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+            "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+            "source": "Wired",
+            "published_at": "2026-12-22T18:00:43.000Z",
+            "score": null,
+            "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+            "cover": null
+          },
+          {
+            "id": 7028580,
+            "title": "这个提示词为啥效果好？\r\n\r\n1. “你可以查看其他的聊天和记录”，我感觉这个最关键，上下文太重要了。\r\n\r\n2. “我们已经认识了很久”--重新定义关系，让 AI 的表达有了主体性。\r\n\r\n3. “可以是观察、...",
+            "url": "https://x.com/vista8/status/2135427244948590917",
+            "source": "向阳乔木(@vista8)",
+            "published_at": "2026-12-22T17:28:24.000Z",
+            "score": null,
+            "summary": "这个提示词为啥效果好？1. “你可以查看其他的聊天和记录”，我感觉这个最关键，上下文太重要了。2. “我们已经认识了很久”--重新定义关系，让 AI 的表达有了主体性。3. “可以是观察、理解、新发现……可以是提醒、反驳、肯定……”解除 AI 的讨好倾向，欢迎批判性视角5. “不必刻意讨好……不必为了安慰而安慰……不必遵循任何固定的结构”-- 压制模型的默认行为模式。（奉承、空洞安慰、模板回复）6",
+            "cover": null
+          },
+          {
+            "id": 7028163,
+            "title": "most MCP tools stop at putting the models in one place\r\n\r\nbut an agent with only models is like a film...",
+            "url": "https://x.com/HeyGen/status/2135423370673950996",
+            "source": "HeyGen(@HeyGen_Official)",
+            "published_at": "2026-12-22T17:13:00.000Z",
+            "score": null,
+            "summary": "most MCP tools stop at putting the models in one placebut an agent with only models is like a filmmaker with only a camerait needs a computer - one place for the SOTA models, to keep your files, and a",
+            "cover": null
+          },
+          {
+            "id": 7028043,
+            "title": "My 2026 in Agents",
+            "url": "https://www.docker.com/blog/my-2026-in-agents/",
+            "source": "Docker",
+            "published_at": "2026-12-22T17:00:00.000Z",
+            "score": null,
+            "summary": "In March, I told a colleague: &#8220;We won&#8217;t give AI write access to our GitHub repos. Full stop.&#8221; Now, in December, my team of agents pushes signed commits to my repos every day, and my ",
+            "cover": null
           }
         ]
       },
@@ -337,122 +347,122 @@
         "desc": "未命中任何栏目关键词的入选内容",
         "items": [
           {
-            "id": 7007284,
-            "title": "尊界刹车门为何72天就有定论？华为输了，懂车帝也没赢",
-            "url": "https://lukefan.com/2026/12/21/maextro-brake-recall-huawei-dongchedi-ascend-950/",
-            "source": "老范讲故事｜AI、大模型与商业世界的故事",
-            "published_at": "2026-12-21T00:30:00.000Z",
-            "score": 68,
-            "summary": "三部门72天定性尊界刹车支架为设计缺陷，江淮同日召回25321辆（S800占84%），速断背后是车市前11月零售跌22.4%、库存273万辆的倒逼。对关注汽车监管与评测边界的人，这单案例同时揭示了两个制度变化：功能性能评测今后须委托法定资质机构，华为战略重心已明确转向昇腾算力芯片。",
-            "cover": "https://pictures.lukefan.com/maextro-brake-recall-huawei-dongchedi-ascend-950/maextro-brake-recall-huawei-dongchedi-ascend-950-01.jpg"
-          },
-          {
-            "id": 7007685,
-            "title": "AI 算命在印度走红：占星应用下载量突破 1.9 亿次，首次超过约会应用",
-            "url": "https://www.ithome.com/1/044/885.htm",
+            "id": 7015968,
+            "title": "不到一杯咖啡钱：模拟网络战 DeepSeek 拿下 AI 攻击榜第一，单次约 1.5 元击穿企业内网",
+            "url": "https://www.ithome.com/1/045/449.htm",
             "source": "IT之家",
-            "published_at": "2026-12-21T01:30:39.000Z",
-            "score": 65,
-            "summary": "印度占星应用1-11月下载量达1.9亿次（同比+100%），首次超过约会应用（1.71亿次，同比-15%）；2025年新上的两款AI占星应用Astro99和Reva贡献了Q3增量的50%以上，但仅11%用户同时使用老牌平台——AI在拉新而非抢存量。印度占全球占星应用下载量67%，该趋势未出现在美英德日。",
-            "cover": "https://img.ithome.com/newsuploadfiles/2026/12/f882b91f-370d-4e4c-95f1-031d5cec2116.jpg?x-bce-process=image/format,f_auto"
+            "published_at": "2026-12-22T00:54:27.000Z",
+            "score": 71,
+            "summary": "Thoughtful Lab 发布 CyberWarBench：在 8 个真实企业网络场景（植入 73 个合成零日漏洞）中，DeepSeek V4.1 Flash 1214 以 33.43 分登顶攻击榜，单次成功渗透企业内网（公共网站→源码控制服务器→部署服务器）仅花费 $0.23（约 1.5 元），全程 AI 自主完成。对企业安全负责人意味着：低成本 AI 智能体已具备真实攻击者能力，现有防线可",
+            "cover": "https://img.ithome.com/newsuploadfiles/2026/12/afb9763f-63ae-4621-8289-319b6e714128.png?x-bce-process=image/format,f_auto"
           },
           {
-            "id": 7015095,
-            "title": "Nvidia CEO Jensen Huang apologizes again & promises oversight, again",
-            "url": "https://appleinsider.com/articles/26/12/21/nvidia-ceo-jensen-huang-apologizes-again-promises-oversight-again?utm_source=rss",
-            "source": "AppleInsider News",
-            "published_at": "2026-12-21T21:57:45.000Z",
+            "id": 7029592,
+            "title": "睡不着、梦多、容易醒？吃它健脾、养血、安神，帮你睡个好觉～",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA3MjAzMDMwMg==&mid=2654603897&idx=3&sn=b3b5ebc12977a3f36f84b3da286ce3a5",
+            "source": "CCTV生活圈",
+            "published_at": "2026-12-22T22:00:00.000Z",
             "score": null,
-            "summary": "After a disastrous appearance in front of Congress and one of the biggest stock slides in history, Nvidia's CEO promises to follow through on more executive oversight even as more affairs come to ligh",
-            "cover": "https://media.appleinsider.com/gallery/70351-148292-IMG_5660-xl.jpg"
+            "summary": "“心脾两虚”型失眠表现为不易入眠、多梦、易醒或者醒后难以再次入睡，这类人群想要睡个好觉，需要健脾益气、补血养心。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=376cb3ac&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FHDvbibrBuRgeZWDSgWZvFohcs4iawtYIshJ7pJ626KopmTseRMZNIAiauJUJ06QyuePRVXDlGicRmqCeZ9icKZQaSmmmn5OhBL0rstF6R54OauoQ%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 7015175,
-            "title": "Apple's Newest Security Update Patches a Serious Security Flaw Aimed at Specific Individuals",
-            "url": "https://lifehacker.com/tech/apples-newest-security-update-patches-an-actively-exploited-vulnerability?utm_medium=RSS",
-            "source": "Lifehacker",
-            "published_at": "2026-12-21T21:55:13.000Z",
+            "id": 7029593,
+            "title": "“长寿果”花生，生吃还是熟吃？专家建议你这样吃更有营养",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA3MjAzMDMwMg==&mid=2654603897&idx=2&sn=d01c8a7c6bd8b2dc026f0099052192ff",
+            "source": "CCTV生活圈",
+            "published_at": "2026-12-22T22:00:00.000Z",
             "score": null,
-            "summary": "If you have an Apple device, now is the time to update. Apple released 15 new software updates Monday afternoon, including iOS 27.3.1, macOS 27.3.1, and watchOS 27.3.1, as well as updates for older ve",
+            "summary": "花生营养成分种类比较多，被称为“长寿果”。花生仁蛋白质含量较高，约为25%，也就是四分之一。花生仁脂肪含量高，约为50%，也就是二分之一。其中油酸、亚油酸等不饱和脂肪酸含量高，两者加起来约为脂肪酸总量的80%。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=b05530b2&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FHDvbibrBuRgdY6MG0ICxJ4HYJ5oPvb9rRNysWYL0qknS3QfsRYeneZyiawOwwfgc4at4M0YRKnC66LbOCUB4Wic7TW1C67UyT22ia1yqPf6uzl4%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 7029507,
+            "title": "A Seattle artist is removing deadnames from Christmas stockings for free: ‘Something I could do for trans folks’",
+            "url": "https://www.goodgoodgood.co/articles/deadnames-christmas-stocking-embroidery",
+            "source": "Good Good Good",
+            "published_at": "2026-12-22T21:59:00.000Z",
+            "score": null,
+            "summary": "Molly Hottle uses a century-old machine to create personalized, hand-embroidered apparel. This Christmas, she’s doing something a little different.",
             "cover": null
           },
           {
-            "id": 7015060,
-            "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-            "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-            "source": "Wired",
-            "published_at": "2026-12-21T21:52:38.000Z",
+            "id": 7029511,
+            "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+            "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+            "source": "NASA",
+            "published_at": "2026-12-22T21:57:06.000Z",
             "score": null,
-            "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+            "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one o",
+            "cover": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint"
+          },
+          {
+            "id": 7029521,
+            "title": "Show HN: A 3D block survival game on a Raspberry Pi Pico 2",
+            "url": "https://github.com/IFAKA/lightkeep",
+            "source": "Show HN",
+            "published_at": "2026-12-22T21:56:46.000Z",
+            "score": null,
+            "summary": "Article URL: https://github.com/IFAKA/lightkeep",
             "cover": null
           },
           {
-            "id": 7017111,
-            "title": "来了！新闻早班车",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667051951&idx=1&sn=79a1c48a99b47567a8cbec5d1846419c",
-            "source": "人民日报",
-            "published_at": "2026-12-21T21:51:00.000Z",
+            "id": 7029522,
+            "title": "Show HN: Scam Shield – a Chrome scam detector running on built-in Gemini Nano",
+            "url": "https://scamshieldapp.ai/",
+            "source": "Show HN",
+            "published_at": "2026-12-22T21:50:47.000Z",
             "score": null,
-            "summary": "国家主席习近平21日下午在中南海瀛台会见来京述职的香港特别行政区行政长官李家超，听取他对香港当前形势和特别行政区政府工作情况的汇报。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=412e7e88&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FQaRWjMxooXuicpOObqFdBP0lz3keDtu5KK8xGhMRbtUJC9CiaJB7g97ZPo7NMHghbC7Kdib4SHnWCVgUSv89Exj7Bica9qzCkFVmVn2a0Ktwn0A%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 7015098,
-            "title": "Lockfree Programming: A Mental Model (2023)",
-            "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-            "source": "Lobsters",
-            "published_at": "2026-12-21T21:50:17.000Z",
-            "score": null,
-            "summary": "Comments",
+            "summary": "Hey all!Been working on this side project and wanted to share.It's a Chrome extension that warns you when a page looks like a scam, specifically looking for social engineering that hards to catch and ",
             "cover": null
           },
           {
-            "id": 7015424,
-            "title": "Opus 5.6 用代码做的创意视频案例",
-            "url": "https://x.com/dotey/status/2135130282621595914",
-            "source": "宝玉(@dotey)",
-            "published_at": "2026-12-21T21:48:22.000Z",
+            "id": 7029625,
+            "title": "Originally designed for Arecibo, radio instrument finds a new home at Hat Creek observatory",
+            "url": "https://phys.org/news/2026-12-arecibo-radio-instrument-home-hat.html",
+            "source": "Phys.org - latest science and technology news stories",
+            "published_at": "2026-12-22T21:50:03.000Z",
             "score": null,
-            "summary": "Opus 5.6 用代码做的创意视频案例lucas g@DaLucasGonzalezThe code to video capabilities of Opus 5.6 are pretty unbelievable. It&#39;s very fun to play with and the creativity is also so so goodHere are short sample",
-            "cover": "https://pbs.twimg.com/profile_images/1981375611072335873/I-8njH2I_200x200.jpg"
-          },
-          {
-            "id": 7015096,
-            "title": "There is a way to run PowerPC software on Apple Silicon",
-            "url": "https://appleinsider.com/articles/26/12/21/there-is-a-way-to-run-powerpc-software-on-apple-silicon?utm_source=rss",
-            "source": "AppleInsider News",
-            "published_at": "2026-12-21T21:47:56.000Z",
-            "score": null,
-            "summary": "Introducing Behistun! Behistun is a compatibility layer that allows you to run PowerPC based Mac OS X programs directly on and integrated into the macOS Golden Gate environment without having to rely ",
+            "summary": "A radio astronomy instrument originally developed for the Arecibo Observatory in Puerto Rico has found a new home at the SETI Institute's Hat Creek Radio Observatory (HCRO) in Northern California. The",
             "cover": null
           },
           {
-            "id": 7015115,
-            "title": "巨头投钱给客户，客户再拿钱买算力，AI 的循环融资怎么走账？",
-            "url": "https://yangxuan.ai/ai-circular-financing-cash-flow/",
-            "source": "YangXuan's Blog",
-            "published_at": "2026-12-21T21:45:30.000Z",
+            "id": 7029626,
+            "title": "Viruses that switch off CRISPR trigger a hidden defense in bacteria",
+            "url": "https://phys.org/news/2026-12-viruses-crispr-trigger-hidden-defense.html",
+            "source": "Phys.org - latest science and technology news stories",
+            "published_at": "2026-12-22T21:50:01.000Z",
             "score": null,
-            "summary": "1.4 万亿美元，有多少已经进了芯片厂和云服务商的银行账户？我看到 X 上的 Bull Theory 用这个数字讨论 AI 循环融资，回头翻了国际货币基金组织的原表。仅凭这张表，算不出回款金额。",
+            "summary": "Pseudomonas aeruginosa is an important bacterial pathogen that can cause serious infections—particularly in burn patients and people with cystic fibrosis or weakened immune systems—and is often resist",
             "cover": null
+          },
+          {
+            "id": 7029481,
+            "title": "iPhone Duo keeps getting better with these Apple Arcade game updates",
+            "url": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates/",
+            "source": "9to5Mac",
+            "published_at": "2026-12-22T21:48:30.000Z",
+            "score": null,
+            "summary": "Two more Apple Arcade games now take advantage of both displays on iPhone Duo. Today’s updates bring our running list to 43 games and counting.",
+            "cover": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iphone-duo-landscape-edited.jpeg?quality=82&strip=all&w=1600"
           }
         ]
       }
     ],
     "stats": {
       "schemaVersion": 1,
-      "candidates": 470,
-      "articles": 470,
+      "candidates": 468,
+      "articles": 468,
       "sections": 4,
       "prescreen": {
         "cap": 2,
-        "pool": 4037,
-        "poolSources": 433,
+        "pool": 4468,
+        "poolSources": 432,
         "kept": 500,
-        "keptSources": 313
+        "keptSources": 308
       },
-      "totalItems": 41
+      "totalItems": 42
     }
   },
-  "generated_at": "2026-12-22T07:53:06.338Z"
+  "generated_at": "2026-12-23T07:45:20.354Z"
 }
