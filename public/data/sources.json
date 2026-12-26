@@ -29,20 +29,6 @@
       "fail_count": 0
     },
     {
-      "id": 694,
-      "type": "rss",
-      "name": "251 的魔法实验室",
-      "url": "https://blog.251.sh/feed/",
-      "avatar": null,
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 695,
       "type": "rss",
       "name": "30 for 30 Podcasts",
@@ -407,20 +393,6 @@
       "fail_count": 0
     },
     {
-      "id": 709,
-      "type": "x",
-      "name": "AI产品黄叔(@PMbackttfuture)",
-      "url": "https://api.xgo.ing/rss/user/5b632b7fba274f62928cdcc9d3db4c5e",
-      "avatar": "https://pbs.twimg.com/profile_images/1743267669124816896/wv6pXt1q_normal.jpg",
-      "group_id": 18,
-      "spotlight": 1,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 152,
       "type": "rss",
       "name": "AI前线",
@@ -631,20 +603,6 @@
       "fail_count": 0
     },
     {
-      "id": 716,
-      "type": "x",
-      "name": "Aadit Sheth(@aaditsh)",
-      "url": "https://api.xgo.ing/rss/user/179bcc4b8e5d4274b6e9e935f9fd4434",
-      "avatar": "https://pbs.twimg.com/profile_images/1989274279947694081/ggQkOhbP_normal.jpg",
-      "group_id": 30,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 717,
       "type": "rss",
       "name": "Abyss的小屋",
@@ -670,7 +628,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 2
+      "fail_count": 6
     },
     {
       "id": 718,
@@ -837,8 +795,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 6
     },
     {
       "id": 728,
@@ -922,7 +880,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 2
+      "fail_count": 1
     },
     {
       "id": 732,
@@ -1104,7 +1062,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 7
+      "fail_count": 1
     },
     {
       "id": 744,
@@ -1453,8 +1411,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 6
     },
     {
       "id": 764,
@@ -1510,7 +1468,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 2
+      "fail_count": 1
     },
     {
       "id": 766,
@@ -1538,7 +1496,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 2
+      "fail_count": 1
     },
     {
       "id": 767,
@@ -1565,8 +1523,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 1
     },
     {
       "id": 768,
@@ -1607,8 +1565,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 1
     },
     {
       "id": 770,
@@ -2227,6 +2185,20 @@
       "fail_count": 0
     },
     {
+      "id": 806,
+      "type": "x",
+      "name": "Firecrawl(@firecrawl_dev)",
+      "url": "https://api.xgo.ing/rss/user/c04abb206bbf4f91b22795024d6c0614",
+      "avatar": "https://pbs.twimg.com/profile_images/2034360486867951616/pa7H6cYB_normal.png",
+      "group_id": 19,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 621,
       "type": "youtube",
       "name": "Fireship",
@@ -2237,8 +2209,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 6
     },
     {
       "id": 807,
@@ -2829,20 +2801,6 @@
       "fail_count": 0
     },
     {
-      "id": 841,
-      "type": "x",
-      "name": "HeyGen(@HeyGen_Official)",
-      "url": "https://api.xgo.ing/rss/user/a9aff6b016c143ed8728dd86eb70d7db",
-      "avatar": "https://pbs.twimg.com/profile_images/2080749613934682112/RGAD73oR_normal.jpg",
-      "group_id": 30,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 524,
       "type": "youtube",
       "name": "How I AI",
@@ -2853,8 +2811,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 1
     },
     {
       "id": 19,
@@ -2881,8 +2839,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 6
     },
     {
       "id": 843,
@@ -3343,8 +3301,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 1
     },
     {
       "id": 875,
@@ -3791,8 +3749,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 6
     },
     {
       "id": 532,
@@ -3806,7 +3764,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 2
+      "fail_count": 1
     },
     {
       "id": 480,
@@ -3949,6 +3907,20 @@
       "fail_count": 0
     },
     {
+      "id": 913,
+      "type": "x",
+      "name": "Mistral AI(@MistralAI)",
+      "url": "https://api.xgo.ing/rss/user/8d2d03aea8af49818096da4ea00409d1",
+      "avatar": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_normal.jpg",
+      "group_id": 18,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 914,
       "type": "rss",
       "name": "Mobility",
@@ -4029,8 +4001,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 1
     },
     {
       "id": 919,
@@ -4169,22 +4141,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 928,
-      "type": "rss",
-      "name": "Nature",
-      "url": "https://www.nature.com/nature.rss",
-      "avatar": null,
-      "group_id": null,
-      "spotlight": 1,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 1
     },
     {
       "id": 929,
@@ -4239,8 +4197,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 6
     },
     {
       "id": 534,
@@ -4253,8 +4211,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 6
     },
     {
       "id": 931,
@@ -4295,8 +4253,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 3
     },
     {
       "id": 933,
@@ -4337,8 +4295,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 1
     },
     {
       "id": 935,
@@ -4561,8 +4519,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 1
     },
     {
       "id": 946,
@@ -5275,8 +5233,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 6
     },
     {
       "id": 993,
@@ -5398,6 +5356,20 @@
       "avatar": "https://pbs.twimg.com/profile_images/1885323625542127616/-8EVOv3W_normal.jpg",
       "group_id": 30,
       "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1002,
+      "type": "x",
+      "name": "Satya Nadella(@satyanadella)",
+      "url": "https://api.xgo.ing/rss/user/baa68dbd9a9e461a96fd9b2e3f35dcbf",
+      "avatar": "https://pbs.twimg.com/profile_images/1221837516816306177/_Ld4un5A_normal.jpg",
+      "group_id": 30,
+      "spotlight": 1,
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
@@ -5569,8 +5541,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 7
     },
     {
       "id": 1014,
@@ -5640,7 +5612,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 2
+      "fail_count": 6
     },
     {
       "id": 1018,
@@ -5765,8 +5737,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 1
     },
     {
       "id": 1026,
@@ -5989,8 +5961,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 1
     },
     {
       "id": 1042,
@@ -6018,7 +5990,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 3
+      "fail_count": 6
     },
     {
       "id": 1043,
@@ -6143,8 +6115,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 1
     },
     {
       "id": 1050,
@@ -6241,8 +6213,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 6
     },
     {
       "id": 1057,
@@ -6353,8 +6325,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 5
     },
     {
       "id": 1062,
@@ -6409,8 +6381,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 6
     },
     {
       "id": 1066,
@@ -6479,8 +6451,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 1
     },
     {
       "id": 1070,
@@ -6648,7 +6620,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 2
+      "fail_count": 1
     },
     {
       "id": 151,
@@ -6689,8 +6661,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 2
     },
     {
       "id": 646,
@@ -6830,7 +6802,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 2
+      "fail_count": 1
     },
     {
       "id": 1090,
@@ -6885,8 +6857,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 1
     },
     {
       "id": 1095,
@@ -7193,8 +7165,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 2
     },
     {
       "id": 1118,
@@ -7393,6 +7365,20 @@
       "fail_count": 0
     },
     {
+      "id": 1130,
+      "type": "rss",
+      "name": "laike9m's blog",
+      "url": "https://laike9m.com/blog/rss/",
+      "avatar": null,
+      "group_id": 18,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1131,
       "type": "x",
       "name": "lmarena.ai(@lmarena_ai)",
@@ -7567,6 +7553,20 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvcEBQ0K3UsQ8bzWKHKQmbw",
       "avatar": null,
       "group_id": 16,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "error",
+      "fail_count": 6
+    },
+    {
+      "id": 1143,
+      "type": "rss",
+      "name": "tplate",
+      "url": "https://trle5.xyz/atom.xml",
+      "avatar": "https://trle5.xyz/favicon.ico",
+      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -9363,8 +9363,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 2
     },
     {
       "id": 486,
@@ -12307,20 +12307,6 @@
       "fail_count": 0
     },
     {
-      "id": 1265,
-      "type": "rss",
-      "name": "涛叔",
-      "url": "https://taoshu.in/feed.xml",
-      "avatar": "https://taoshu.in/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 1266,
       "type": "rss",
       "name": "涵哲子居",
@@ -14211,6 +14197,20 @@
       "fail_count": 0
     },
     {
+      "id": 1309,
+      "type": "rss",
+      "name": "蒙需",
+      "url": "https://jiangcl.com/feed",
+      "avatar": null,
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1310,
       "type": "rss",
       "name": "蓝点网",
@@ -15611,5 +15611,5 @@
       "fail_count": 0
     }
   ],
-  "generated_at": "2026-12-25T07:59:46.570Z"
+  "generated_at": "2026-12-26T07:43:57.542Z"
 }
