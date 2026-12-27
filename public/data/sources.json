@@ -337,6 +337,20 @@
       "fail_count": 0
     },
     {
+      "id": 27,
+      "type": "rss",
+      "name": "AIHOT 日报",
+      "url": "https://aihot.virxact.com/feed/daily.xml?aihot_actor=a3a001f8-e397-4995-acb0-569186f210b5",
+      "avatar": null,
+      "group_id": 18,
+      "spotlight": 1,
+      "muted": 0,
+      "reader_visible": 0,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 25,
       "type": "rss",
       "name": "AIHOT 热榜",
@@ -627,8 +641,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 6
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 718,
@@ -795,8 +809,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 6
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 728,
@@ -879,8 +893,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 732,
@@ -1062,7 +1076,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 1
+      "fail_count": 8
     },
     {
       "id": 744,
@@ -1411,8 +1425,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 6
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 764,
@@ -1467,8 +1481,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 766,
@@ -1495,8 +1509,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 767,
@@ -1523,8 +1537,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 768,
@@ -1565,8 +1579,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 770,
@@ -2209,8 +2223,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 6
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 807,
@@ -2812,7 +2826,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 1
+      "fail_count": 5
     },
     {
       "id": 19,
@@ -2839,8 +2853,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 6
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 843,
@@ -3301,8 +3315,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 875,
@@ -3450,6 +3464,20 @@
       "name": "LiaoKe的博客",
       "url": "https://blog.liao-ke.com/rss.xml",
       "avatar": "https://blog.liao-ke.com/favicon.ico",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 885,
+      "type": "rss",
+      "name": "LiesAuer's Blog",
+      "url": "https://www.liesauer.net/blog/feed/",
+      "avatar": "https://www.liesauer.net/favicon.ico",
       "group_id": null,
       "spotlight": 0,
       "muted": 0,
@@ -3749,8 +3777,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 6
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 532,
@@ -3763,8 +3791,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 480,
@@ -4001,8 +4029,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 919,
@@ -4141,8 +4169,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 929,
@@ -4198,7 +4226,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 6
+      "fail_count": 5
     },
     {
       "id": 534,
@@ -4211,8 +4239,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 6
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 931,
@@ -4254,7 +4282,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 3
+      "fail_count": 5
     },
     {
       "id": 933,
@@ -4295,8 +4323,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 935,
@@ -4519,8 +4547,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 946,
@@ -5233,8 +5261,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 6
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 993,
@@ -5257,6 +5285,20 @@
       "url": "https://api.xgo.ing/rss/user/a636de3cbda0495daabd15b9fd298614",
       "avatar": "https://pbs.twimg.com/profile_images/2074937954930163712/OhHIBRV7_normal.jpg",
       "group_id": 30,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 995,
+      "type": "rss",
+      "name": "Roy的个人站",
+      "url": "https://geofftools.cn/blog/atom.xml",
+      "avatar": null,
+      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -5356,20 +5398,6 @@
       "avatar": "https://pbs.twimg.com/profile_images/1885323625542127616/-8EVOv3W_normal.jpg",
       "group_id": 30,
       "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1002,
-      "type": "x",
-      "name": "Satya Nadella(@satyanadella)",
-      "url": "https://api.xgo.ing/rss/user/baa68dbd9a9e461a96fd9b2e3f35dcbf",
-      "avatar": "https://pbs.twimg.com/profile_images/1221837516816306177/_Ld4un5A_normal.jpg",
-      "group_id": 30,
-      "spotlight": 1,
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
@@ -5541,8 +5569,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 7
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1014,
@@ -5611,8 +5639,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 6
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1018,
@@ -5737,8 +5765,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1026,
@@ -5961,8 +5989,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1042,
@@ -5990,7 +6018,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 6
+      "fail_count": 5
     },
     {
       "id": 1043,
@@ -6115,8 +6143,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1050,
@@ -6213,8 +6241,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 6
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1057,
@@ -6297,8 +6325,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 5
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1061,
@@ -6382,7 +6410,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 6
+      "fail_count": 5
     },
     {
       "id": 1066,
@@ -6451,8 +6479,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1070,
@@ -6619,8 +6647,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 151,
@@ -6661,8 +6689,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 2
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 646,
@@ -6801,8 +6829,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1090,
@@ -6857,8 +6885,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1095,
@@ -6973,6 +7001,20 @@
       "fail_count": 0
     },
     {
+      "id": 1102,
+      "type": "rss",
+      "name": "by Upsangel",
+      "url": "https://upsangel.com/feed/",
+      "avatar": "https://upsangel.com/wp-content/uploads/2020/03/android-chrome-192x192-1-100x100.png",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 424,
       "type": "rss",
       "name": "caoz的梦呓",
@@ -7047,6 +7089,20 @@
       "type": "rss",
       "name": "cs.CV updates on arXiv.org",
       "url": "https://export.arxiv.org/rss/cs.CV",
+      "avatar": "https://export.arxiv.org/favicon.ico",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1109,
+      "type": "rss",
+      "name": "cs.LG updates on arXiv.org",
+      "url": "https://export.arxiv.org/rss/cs.LG",
       "avatar": "https://export.arxiv.org/favicon.ico",
       "group_id": null,
       "spotlight": 0,
@@ -7165,8 +7221,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 2
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1118,
@@ -7558,21 +7614,7 @@
       "reader_visible": 1,
       "enabled": 1,
       "status": "error",
-      "fail_count": 6
-    },
-    {
-      "id": 1143,
-      "type": "rss",
-      "name": "tplate",
-      "url": "https://trle5.xyz/atom.xml",
-      "avatar": "https://trle5.xyz/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "fail_count": 5
     },
     {
       "id": 212,
@@ -8079,6 +8121,20 @@
       "fail_count": 0
     },
     {
+      "id": 1159,
+      "type": "rss",
+      "name": "串串狗小刊 ⭐️",
+      "url": "https://www.ccgxk.com/rss.php",
+      "avatar": "https://www.ccgxk.com/favicon.ico",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 384,
       "type": "rss",
       "name": "乒乓世界",
@@ -8182,6 +8238,20 @@
       "name": "二丫讲梵",
       "url": "https://wiki.eryajf.net/rss.xml",
       "avatar": "https://wiki.eryajf.net/favicon.ico",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1164,
+      "type": "rss",
+      "name": "云心怀鹤",
+      "url": "https://bluehe.cn/feed/",
+      "avatar": "https://bluehe.cn/favicon.ico",
       "group_id": null,
       "spotlight": 0,
       "muted": 0,
@@ -9363,8 +9433,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 2
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 486,
@@ -10137,6 +10207,20 @@
       "fail_count": 0
     },
     {
+      "id": 1214,
+      "type": "rss",
+      "name": "寒夜雨",
+      "url": "https://www.coderlock.site/index.php/feed/",
+      "avatar": null,
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 507,
       "type": "rss",
       "name": "小Lin说的公众号",
@@ -10829,6 +10913,20 @@
       "url": "https://wechat2rss.xlab.app/feed/b81ffcfff1107b5265cd7e39de610dc7ca72caf4.xml",
       "avatar": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM6aYkwkiboia6lA9D7ANy49WBe9icxn5NQqJjvn4Pyntzvfw/0",
       "group_id": 33,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1231,
+      "type": "rss",
+      "name": "扯氮集",
+      "url": "http://weiwuhui.com/feed",
+      "avatar": "http://weiwuhui.com/wp-content/uploads/2020/04/cropped-截屏2020-04-05-下午8.38.09-32x32.png",
+      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -14799,6 +14897,20 @@
       "fail_count": 0
     },
     {
+      "id": 1321,
+      "type": "rss",
+      "name": "远飞闲记",
+      "url": "https://leonhe.cn/index.xml",
+      "avatar": "https://leonhe.cn/favicon.ico",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 172,
       "type": "rss",
       "name": "通义实验室",
@@ -15611,5 +15723,5 @@
       "fail_count": 0
     }
   ],
-  "generated_at": "2026-12-26T07:43:57.542Z"
+  "generated_at": "2026-12-27T07:41:57.289Z"
 }
