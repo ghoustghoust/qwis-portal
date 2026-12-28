@@ -337,34 +337,6 @@
       "fail_count": 0
     },
     {
-      "id": 27,
-      "type": "rss",
-      "name": "AIHOT 日报",
-      "url": "https://aihot.virxact.com/feed/daily.xml?aihot_actor=a3a001f8-e397-4995-acb0-569186f210b5",
-      "avatar": null,
-      "group_id": 18,
-      "spotlight": 1,
-      "muted": 0,
-      "reader_visible": 0,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 25,
-      "type": "rss",
-      "name": "AIHOT 热榜",
-      "url": "https://aihot.virxact.com/feed/all.xml?aihot_actor=a3a001f8-e397-4995-acb0-569186f210b5",
-      "avatar": "https://aihot.virxact.com/favicon.ico",
-      "group_id": 18,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 0,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 189,
       "type": "rss",
       "name": "AINLP",
@@ -1075,8 +1047,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 8
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 744,
@@ -1589,6 +1561,20 @@
       "url": "https://www.cultofmac.com/feed",
       "avatar": "https://www.cultofmac.com/wp-content/uploads/2026/06/cultofmac-site-icon-32.png",
       "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 559,
+      "type": "youtube",
+      "name": "Curious Refuge",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UClnFtyUEaxQOCd1s5NKYGFA",
+      "avatar": null,
+      "group_id": 16,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -2311,6 +2297,20 @@
       "fail_count": 0
     },
     {
+      "id": 812,
+      "type": "rss",
+      "name": "Frytea",
+      "url": "https://www.frytea.com/index.xml",
+      "avatar": "https://www.frytea.com/favicon.ico",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 813,
       "type": "rss",
       "name": "GISerlab · 地理空间",
@@ -2675,20 +2675,6 @@
       "fail_count": 0
     },
     {
-      "id": 834,
-      "type": "rss",
-      "name": "Hacker News - Newest: &quot;LLM&quot;",
-      "url": "https://hnrss.org/newest?q=LLM",
-      "avatar": "https://hnrss.org/favicon.ico",
-      "group_id": 18,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 70,
       "type": "rss",
       "name": "Hacker News 首页",
@@ -2825,8 +2811,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 5
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 19,
@@ -2835,20 +2821,6 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "avatar": "https://huggingface.co/favicon.ico",
       "group_id": 1,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 623,
-      "type": "youtube",
-      "name": "Hussein Nasser",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_ML5xP23TOWKUcc-oAE_Eg",
-      "avatar": null,
-      "group_id": 16,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -4225,8 +4197,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 5
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 534,
@@ -4281,8 +4253,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 5
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 933,
@@ -4766,20 +4738,6 @@
       "name": "Python Insider",
       "url": "https://blog.python.org/feeds/posts/default",
       "avatar": "https://blog.python.org/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 960,
-      "type": "rss",
-      "name": "QP's Blog",
-      "url": "https://www.szqp.site/feed",
-      "avatar": "https://www.szqp.site/favicon.ico",
       "group_id": null,
       "spotlight": 0,
       "muted": 0,
@@ -5559,20 +5517,6 @@
       "fail_count": 0
     },
     {
-      "id": 540,
-      "type": "youtube",
-      "name": "Siraj Raval",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWN3xxRkmTPmbKwht9FuE5A",
-      "avatar": null,
-      "group_id": 26,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 1014,
       "type": "rss",
       "name": "SkyWT",
@@ -6017,8 +5961,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 5
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1043,
@@ -6353,8 +6297,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 5
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1062,
@@ -6409,8 +6353,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 5
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1066,
@@ -6749,6 +6693,20 @@
       "fail_count": 0
     },
     {
+      "id": 1084,
+      "type": "rss",
+      "name": "World",
+      "url": "https://feeds.washingtonpost.com/rss/world",
+      "avatar": null,
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "error",
+      "fail_count": 1
+    },
+    {
       "id": 1085,
       "type": "rss",
       "name": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
@@ -6993,20 +6951,6 @@
       "url": "https://api.xgo.ing/rss/user/760ab7cd9708452c9ce1f9144b92a430",
       "avatar": "https://pbs.twimg.com/profile_images/2018401342755364864/xVn-9oYv_normal.jpg",
       "group_id": 30,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1102,
-      "type": "rss",
-      "name": "by Upsangel",
-      "url": "https://upsangel.com/feed/",
-      "avatar": "https://upsangel.com/wp-content/uploads/2020/03/android-chrome-192x192-1-100x100.png",
-      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -7613,8 +7557,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 5
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 212,
@@ -7931,20 +7875,6 @@
       "url": "https://rsshub.bestblogs.dev/xiaoyuzhou/podcast/5e280fb8418a84a0461fd076",
       "avatar": "https://image.xyzcdn.net/Fq-ccfNzhgTqQNzlG-1qA_jOow7l.png@small",
       "group_id": 17,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1154,
-      "type": "rss",
-      "name": "专享生活",
-      "url": "https://zhjwork.online/feed",
-      "avatar": "https://zhjwork.online/favicon.ico",
-      "group_id": 21,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -12853,20 +12783,6 @@
       "fail_count": 0
     },
     {
-      "id": 1279,
-      "type": "rss",
-      "name": "王圆圆 - ICONPIK",
-      "url": "https://www.iconpik.com/rss/",
-      "avatar": "https://www.iconpik.com/favicon.png",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 458,
       "type": "rss",
       "name": "王建硕",
@@ -13279,6 +13195,20 @@
       "url": "http://mercurychong.blogspot.com/feeds/posts/default",
       "avatar": "http://mercurychong.blogspot.com/favicon.ico",
       "group_id": 23,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1287,
+      "type": "rss",
+      "name": "码录集",
+      "url": "https://www.coderlog.net/rss.xml",
+      "avatar": "https://www.coderlog.net/favicon.ico",
+      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -15723,5 +15653,5 @@
       "fail_count": 0
     }
   ],
-  "generated_at": "2026-12-27T07:41:57.289Z"
+  "generated_at": "2026-12-28T08:44:21.535Z"
 }

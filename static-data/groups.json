@@ -117,7 +117,7 @@
       "kind": "article",
       "name": "人工智能",
       "sort": 18,
-      "source_count": 84
+      "source_count": 81
     },
     {
       "id": 19,
@@ -138,7 +138,7 @@
       "kind": "article",
       "name": "生活方式与文化",
       "sort": 21,
-      "source_count": 17
+      "source_count": 16
     },
     {
       "id": 22,
@@ -173,7 +173,7 @@
       "kind": "video",
       "name": "人工智能",
       "sort": 26,
-      "source_count": 21
+      "source_count": 20
     },
     {
       "id": 30,
@@ -232,5 +232,5 @@
       "source_count": 5
     }
   ],
-  "generated_at": "2026-12-27T07:41:57.395Z"
+  "generated_at": "2026-12-28T08:44:21.701Z"
 }
