@@ -589,20 +589,6 @@
       "fail_count": 0
     },
     {
-      "id": 717,
-      "type": "rss",
-      "name": "Abyss的小屋",
-      "url": "https://www.rsnocsi.cn/feed",
-      "avatar": "https://www.rsnocsi.cn/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 550,
       "type": "youtube",
       "name": "Acquired",
@@ -1527,6 +1513,20 @@
       "fail_count": 0
     },
     {
+      "id": 557,
+      "type": "youtube",
+      "name": "Core Memory Podcast",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2ohDbbkpfngjaeV7TBHRcg",
+      "avatar": null,
+      "group_id": 16,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 769,
       "type": "rss",
       "name": "Cosmos的博客",
@@ -2297,20 +2297,6 @@
       "fail_count": 0
     },
     {
-      "id": 812,
-      "type": "rss",
-      "name": "Frytea",
-      "url": "https://www.frytea.com/index.xml",
-      "avatar": "https://www.frytea.com/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 813,
       "type": "rss",
       "name": "GISerlab · 地理空间",
@@ -2331,6 +2317,20 @@
       "url": "https://bili33.top/atom.xml",
       "avatar": "https://bili33.top/favicon.ico",
       "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 815,
+      "type": "x",
+      "name": "Gary Marcus(@GaryMarcus)",
+      "url": "https://api.xgo.ing/rss/user/35a38c5646d946fb894d8c30c1d9629e",
+      "avatar": "https://pbs.twimg.com/profile_images/2048405471900606464/kPeRHI2z_normal.jpg",
+      "group_id": 30,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -2527,20 +2527,6 @@
       "url": "https://api.xgo.ing/rss/user/4de0bd2d5cef4333a0260dc8157054a7",
       "avatar": "https://pbs.twimg.com/profile_images/2057682346074058752/zTpu89C1_normal.jpg",
       "group_id": 18,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 17,
-      "type": "rss",
-      "name": "Google DeepMind",
-      "url": "https://openrss.org/feed/deepmind.google/blog/",
-      "avatar": "https://deepmind.google/favicon.ico",
-      "group_id": 1,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -2821,6 +2807,20 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "avatar": "https://huggingface.co/favicon.ico",
       "group_id": 1,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 525,
+      "type": "youtube",
+      "name": "Hung-yi Lee",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2ggjtuuWvxrHHHiaDH1dlQ",
+      "avatar": null,
+      "group_id": 26,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -3186,6 +3186,20 @@
       "avatar": "https://www.justzht.com/favicon.png",
       "group_id": null,
       "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 868,
+      "type": "x",
+      "name": "Justine Moore(@venturetwins)",
+      "url": "https://api.xgo.ing/rss/user/c61046471f174d86bc0eb76cb44a21c3",
+      "avatar": "https://pbs.twimg.com/profile_images/2080756230893838336/q4VqZuw2_normal.jpg",
+      "group_id": 30,
+      "spotlight": 1,
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
@@ -3879,6 +3893,20 @@
       "fail_count": 0
     },
     {
+      "id": 605,
+      "type": "youtube",
+      "name": "Mind the Product",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiT1BmYvOBsEvU9iw0076Sw",
+      "avatar": null,
+      "group_id": 28,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 187,
       "type": "rss",
       "name": "MiniMax 稀宇科技",
@@ -4033,6 +4061,20 @@
       "fail_count": 0
     },
     {
+      "id": 606,
+      "type": "youtube",
+      "name": "NNgroup",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2oCugzU6W8-h95W7eBTUEg",
+      "avatar": null,
+      "group_id": 28,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 343,
       "type": "rss",
       "name": "NOV心理",
@@ -4137,20 +4179,6 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpVm7bg6pXKo1Pr6k5kxG9A",
       "avatar": null,
       "group_id": 16,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 929,
-      "type": "x",
-      "name": "Naval(@naval)",
-      "url": "https://api.xgo.ing/rss/user/b43bc203409e4c5a9c3ae86fe1ac00c9",
-      "avatar": "https://pbs.twimg.com/profile_images/1256841238298292232/ycqwaMI2_normal.jpg",
-      "group_id": 30,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -5713,20 +5741,6 @@
       "fail_count": 0
     },
     {
-      "id": 1026,
-      "type": "rss",
-      "name": "Steve Sun",
-      "url": "https://www.sund.site/index.xml",
-      "avatar": "https://www.sund.site/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 1027,
       "type": "rss",
       "name": "Stratechery by Ben Thompson",
@@ -6539,6 +6553,20 @@
       "fail_count": 0
     },
     {
+      "id": 1079,
+      "type": "x",
+      "name": "Viking(@vikingmute)",
+      "url": "https://api.xgo.ing/rss/user/aab44cb2665a49258cd81f63b0b55192",
+      "avatar": "https://pbs.twimg.com/profile_images/725179208528322560/TPjU7qop_normal.jpg",
+      "group_id": 30,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1080,
       "type": "rss",
       "name": "Visual Studio Blog",
@@ -6703,8 +6731,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "error",
-      "fail_count": 1
+      "status": "ok",
+      "fail_count": 0
     },
     {
       "id": 1085,
@@ -9527,20 +9555,6 @@
       "url": "https://wechat2rss.bestblogs.dev/feed/a68a06d7c803848f0b6fb9604fd68b3ba65e148f.xml",
       "avatar": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM4NLib6hdpxyibKFGBN4uAxQIAI1VKwk6WRibmmNQwWQVsmQ/0",
       "group_id": 15,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1196,
-      "type": "rss",
-      "name": "喵二の小博客",
-      "url": "https://www.miaoer.net/feed",
-      "avatar": "https://cdn.miaoer.net/logo/avatar.webp",
-      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -15411,8 +15425,8 @@
       "muted": 0,
       "reader_visible": 1,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 1
     },
     {
       "id": 61,
@@ -15653,5 +15667,5 @@
       "fail_count": 0
     }
   ],
-  "generated_at": "2026-12-28T08:44:21.535Z"
+  "generated_at": "2026-12-29T08:46:39.631Z"
 }

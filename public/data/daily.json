@@ -1,7 +1,7 @@
 {
   "report": {
-    "id": 278,
-    "generated_at": "2026-12-28T07:58:06.128Z",
+    "id": 281,
+    "generated_at": "2026-12-29T08:08:27.655Z",
     "window_hours": 30,
     "sections": [
       {
@@ -9,34 +9,54 @@
         "desc": "新公开的课程、训练营与社群招募",
         "items": [
           {
-            "id": 7092442,
-            "title": "海信东南亚最大制造基地在泰国投产；荷声科技连续完成A1、A2两轮融资｜36氪出海·要闻回顾",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915096&idx=3&sn=ca8cd097af86606faf98c481090d10b5",
-            "source": "36氪",
-            "published_at": "2026-12-27T13:30:00.000Z",
+            "id": 7107831,
+            "title": "PICO × WaytoAGI「空间造物主」招募开启！",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzkzMzQ5MDA5Ng==&mid=2247512911&idx=1&sn=45d6d1aa1a015ce66365617477befe45",
+            "source": "通往AGI之路",
+            "published_at": "2026-12-28T09:54:00.000Z",
             "score": null,
-            "summary": "36氪出海（letschuhai.com）是关注出海的行业媒体，为企业跨境提供海外咨询及专业服务，同时运营着超万人的出海生态社群。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=8941beda&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2Fo02wSnKAPeFJmEpPfSbPILWcicSvcZsPiaqQ8khGjTrGicSbKic17Z3v8omd1hqXFL8yianV5snrSeDaP2H2LMuA2sLiabqkTbfkZKdaASDjoCCME%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "现金池27.5 万元 + 4 台 PICO Space Pro 旗舰设备，等你来拿！",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=9fda98a2&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FOviaV5sL7k5LdDjqlXLPRH6rvFJ0TtFczgW1FuwzEicXST683ibsEdiaGhmzw0hQ1PEObvvTWAQyAJfhv4cLTmbB24IFIKbcNiaRFZfNGE0Bbfzk%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 7100431,
-            "title": "苟住，不见得是个好选择",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODAxODQ0MA==&mid=2651417283&idx=2&sn=e57a0e957c77bd610d4952fe0503e0b6",
-            "source": "正和岛",
-            "published_at": "2026-12-27T08:17:00.000Z",
+            "id": 7102607,
+            "title": "泛函分析（二）第六讲:隐式层、DEQ与隐式微分",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247739302&idx=2&sn=5920ed2a20b5f4b4e759ed660b4e713f",
+            "source": "集智俱乐部",
+            "published_at": "2026-12-28T06:30:00.000Z",
             "score": null,
-            "summary": "降低商业的认知门槛。刘润，润米咨询创始人，战略咨询顾问，“5分钟商学院”课程主理人，《底层逻辑》作者。每年举办“进化的力量·年度演讲”，一起更早看到未来。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=27acf537&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2Foo3slDywW2qUKrsNRkqjibEbQKceGtfKJficg8dl6vOy4gibnJSxb0r8DOE5o1n6COibMv21iaaHmiby6sCjCF9qWpcSrUXCb4Co4QBrbFicPOO7Zo%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "集智学园联合东京都市大学贾伊阳老师共同开设「面向应用的泛函分析」第二期课程。本期课程将在函数空间、Hilbert 空间与对偶空间等基础上，把第一期介绍的泛函分析直观概念，发展为可计算、能证明、有助于阅读和写作人工智能领域论文的研究工具。",
+            "cover": "https://wechat2rss.xlab.app/img-proxy/?k=f289ac91&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FqZtAVROIcHSLwZlFWJaNiaZ5X7R5Ibxc071ibyOsvFElUdZwV0wQmADsib5xXjy4oHwC13MAPXWcYDmS4icmbxCIXo0sPSlnIuJDiagl5zOXFjkk%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 7092784,
-            "title": "WorkBuddy AI 实战大赛正式启动！全国招募中",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698790&idx=1&sn=da8e3fe6b0e9d72a7acb690a3dddf5ed",
-            "source": "腾讯云开发者",
-            "published_at": "2026-12-27T03:30:00.000Z",
+            "id": 7107117,
+            "title": "看理想夜校，每天免费听｜本周课表",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA3MDM3NjE5NQ==&mid=2651001368&idx=3&sn=b6a49d22879f5a641ad3f936d8039fea",
+            "source": "看理想",
+            "published_at": "2026-12-28T05:51:00.000Z",
             "score": null,
-            "summary": "腾讯云开发者 2026-12-27 11:30 北京 善用 AI，让改变真实发生 跳转微信打开",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=de3896a0&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FZRhjO8xAWr4sjFss4d61R1vaB8CfM7d0PvrdFoCJysmeykopqksdiaNO15uxibkIgJwAznzCTWFyU6gIn2ibqhILnWvQuMyicxcglZ6qvn10ib7w%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "历史、哲学、艺术、文学、政治、性别、社会学……350+ 档音频节目，每天晚上 20:00-22:00，免费开放 3 门课程，全年无休。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=84fc9164&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FvfgrYeRPvpQZ1De0FnPMYooUribSlyPJGz0gI6svje9Ok9mCvSbibLazW7neI6uR97tVQQetYCBcvcnMOl1ddEfrhmx4R5xYoFvHmmH6Y06mo%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 7107015,
+            "title": "报名·亚太青年新年共创｜招募150全球开发者进深圳真实车间！Build in SHENZHEN·Jan 8-10",
+            "url": "https://mp.weixin.qq.com/s?__biz=Mzg3NDkyMTQ5Mw==&mid=2247504805&idx=2&sn=14994b93522032fec885e13a6628fd40",
+            "source": "有新Newin",
+            "published_at": "2026-12-28T02:04:00.000Z",
+            "score": null,
+            "summary": "Initiated by builders from THU &amp; PKU.",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=f7aca468&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FHUJnQUjcSDbDJ7H28icS4Zpz7zSkGuNBjjgFhS1nvnqEmSqlgPib5Yc8sMPVygOicUGQO5n7bU469scazT0j1oco28Nk42oagbhuic20K8l4cSM%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 7107452,
+            "title": "2026年Q4更新 产品相关培训咨询服务介绍",
+            "url": "https://mp.weixin.qq.com/s?__biz=MjM5MzE3MDQ3Mw==&mid=2650412380&idx=2&sn=71f804b8d9d41ad9c1781b42e2bc5473",
+            "source": "iamsujie",
+            "published_at": "2026-12-28T00:58:00.000Z",
+            "score": null,
+            "summary": "这篇文章，介绍一下我和团队目前提供的培训、工作坊、轻咨询。服务会围绕你的行业、团队和真实业务问题，组合适合的内容与方法。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=9b868a84&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FArmv0pa9c8joic7b5BmCy0vvXdajPNibvzxUxiamK3EWibafPfM2nc6cXScgHLRNP7EibEQpc10icsib1yVBNhcoxEtKib0DxapFkNUrI5icrkIear14%2F0%3Fwx_fmt%3Djpeg"
           }
         ]
       },
@@ -45,154 +65,154 @@
         "desc": "标了重点的来源,内容全部进此栏",
         "items": [
           {
-            "id": 7093002,
-            "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-            "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+            "id": 7105579,
+            "title": "AI 落地死在第一个场景，真不是模型不行",
+            "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651936674&idx=3&sn=fca10587b00532021821bbda51aa871c",
+            "source": "人人都是产品经理",
+            "published_at": "2026-12-28T05:35:00.000Z",
+            "score": 72,
+            "summary": "这两年不管是在一线做 FDE 进驻客户现场，还是在公司内部领了“推进业务 AI 化”任务的 B 端产品经理，第一周最容易撞上同一个场面。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=b906ac6c&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FibEdImMv0CQHhIaDYWpz547mTFKmeFDvTiclF2TkgRDSUH1N2Cu0Sy32cs2wQRsW1LaXBh6WKOw7EUfD4icib5avGXOGXtwzRkQakYC3TMZ5yYk%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 7107310,
+            "title": "Cuba vows defiance after U.S. military strikes",
+            "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
             "source": "NPR Topics: World",
-            "published_at": "2026-12-27T21:12:10.000Z",
+            "published_at": "2026-12-28T21:59:07.000Z",
             "score": null,
-            "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U",
-            "cover": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7865x5243+0+0/resize/7865x5243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2F73%2F6f9527824a78a7cca7626797667a%2Fap26357701591926.jpg"
+            "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
+            "cover": null
           },
           {
-            "id": 7092881,
-            "title": "Serbia's student-led movement declares victory in presidential election",
-            "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+            "id": 7115887,
+            "title": "Putin admits Russian cruise missile entered Finnish airspace",
+            "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
             "source": "BBC News — News",
-            "published_at": "2026-12-27T21:08:48.000Z",
+            "published_at": "2026-12-28T20:03:17.000Z",
             "score": null,
-            "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+            "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
             "cover": null
           },
           {
-            "id": 7092921,
-            "title": "Serbia’s student-backed Saicic projected to win presidential election",
-            "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-            "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-            "published_at": "2026-12-27T20:50:19.000Z",
+            "id": 7107047,
+            "title": "古巴国家主席谴责美军事袭击 强调绝不放弃自卫权",
+            "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247893910&idx=1&sn=e445d5ae0f69355acc9a7c2c1f344bd3",
+            "source": "财联社",
+            "published_at": "2026-12-28T19:55:00.000Z",
             "score": null,
-            "summary": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
+            "summary": "据央视新闻，当地时间12月28日，根据古巴总统府在社交媒体上发布的消息，古巴国家主席迪亚斯-卡内尔谴责美国政府“发动卑鄙的军事袭击”。他强调，“古巴永远不会攻击美国或任何其他国家，但绝不会放弃行使自卫的主权权利”。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=491c4f0b&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FQXtmiafIpfaTUiakgExuhuWeicNLP30w1hKMfz9CeAqLvkBZY3eqwY3RmMKBXiasV3IfD25DPHsCWR7bERnVMulojm1Qzia2YXicHOOXsNzhSUVKI%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 7106196,
+            "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+            "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss_tag_blockchain&utm_campaign=rss_partner_inbound",
+            "source": "Cointelegraph.com News",
+            "published_at": "2026-12-28T19:40:06.000Z",
+            "score": null,
+            "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
+            "cover": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYT8C4ASC5KQ3KTSCXH0D6K/hi-grayscale-has-shut-down-reaction.png"
+          },
+          {
+            "id": 7107566,
+            "title": "Planning to spend the next few days catching up on reading since I spent most of the year vibecoding...",
+            "url": "https://x.com/venturetwins/status/2137634507641782658",
+            "source": "Justine Moore(@venturetwins)",
+            "published_at": "2026-12-28T19:39:16.000Z",
+            "score": null,
+            "summary": "Planning to spend the next few days catching up on reading since I spent most of the year vibecoding and generating videos 😂Would greatly appreciate any recommendations for books, I find X often crow",
             "cover": null
           },
           {
-            "id": 7092922,
-            "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-            "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
-            "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-            "published_at": "2026-12-27T20:45:19.000Z",
-            "score": null,
-            "summary": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
-            "cover": null
-          },
-          {
-            "id": 7092469,
-            "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-            "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+            "id": 7105967,
+            "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+            "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
             "source": "NPR Topics: World",
-            "published_at": "2026-12-27T19:07:38.000Z",
+            "published_at": "2026-12-28T19:34:09.000Z",
             "score": null,
-            "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
-            "cover": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2Fa9%2F6cf2b7404c608b1806c648917e55%2Fap26355333235106.jpg"
+            "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
+            "cover": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4896x3264+0+0/resize/4896x3264!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4a%2F43%2F48a4d7db4dbcb2d43c060867719f%2Fap26362544665398.jpg"
           },
           {
-            "id": 7092648,
-            "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-            "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+            "id": 7115889,
+            "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+            "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
             "source": "BBC News — News",
-            "published_at": "2026-12-27T19:07:14.000Z",
+            "published_at": "2026-12-28T19:00:14.000Z",
             "score": null,
-            "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+            "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
             "cover": null
           },
           {
-            "id": 7092371,
-            "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
-            "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+            "id": 7105833,
+            "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+            "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
             "source": "InfoQ",
-            "published_at": "2026-12-27T19:00:00.000Z",
+            "published_at": "2026-12-28T19:00:00.000Z",
             "score": null,
-            "summary": "Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to debugging",
-            "cover": "https://res.infoq.com/news/2026/12/android-cli-skills-updates/en/headerimage/google-agetn-distraction-1798396090425.jpeg"
+            "summary": "This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; ",
+            "cover": "https://res.infoq.com/news/2026/12/java-news-roundup-dec21-2026/en/headerimage/java-news-roundup-1798483790390.jpeg"
           },
           {
-            "id": 7092580,
-            "title": "Bro created a virtual H1-B body shop 😭",
-            "url": "https://x.com/amasad/status/2137255081410220336",
-            "source": "Amjad Masad(@amasad)",
-            "published_at": "2026-12-27T18:31:34.000Z",
+            "id": 7106040,
+            "title": "Previews support iPhone and iPad app development.\r\n\r\nOn ChatGPT Plus, Pro, or Business plans, select a...",
+            "url": "https://x.com/OpenAIDevs/status/2137619269257191865",
+            "source": "OpenAI Developers(@OpenAIDevs)",
+            "published_at": "2026-12-28T18:38:43.000Z",
             "score": null,
-            "summary": "Bro created a virtual H1-B body shop 😭FearBuck@FearedBuckxQc built a virtual office where he can see what each AI agent is working on across his vibe-coded gamesYour browser does not support the vide",
-            "cover": "https://pbs.twimg.com/profile_images/2068865473026887680/ou2PwE7A_200x200.jpg"
-          },
-          {
-            "id": 7092365,
-            "title": "You will soon be able to deploy to @GoogleAIStudio  from the (coding) agent of your choice (Antigrav...",
-            "url": "https://x.com/OfficialLoganK/status/2137237622418530322",
-            "source": "Logan Kilpatrick(@OfficialLoganK)",
-            "published_at": "2026-12-27T17:22:11.000Z",
-            "score": null,
-            "summary": "You will soon be able to deploy to @GoogleAIStudio from the (coding) agent of your choice (Antigravity, Codex, Claude Code, Open Code, etc) completely for free!! Stay tuned, in early access testing no",
+            "summary": "Previews support iPhone and iPad app development.On ChatGPT Plus, Pro, or Business plans, select a cloud environment in Codex and start building:learn.chatgpt.com/docs/cloud💬7🔄14❤️323👀36938📊57⚡ Po",
             "cover": null
           },
           {
-            "id": 7092544,
-            "title": "国内多家支付机构银企直连端口被入侵，有企业出现百万级资金损失，网警提醒→",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661866168&idx=1&sn=791c3961b51f0d14f65a03be6c2533a1",
+            "id": 7106041,
+            "title": "You can now build and preview iPhone apps from your iPhone 📱\r\n\r\nOn desktop or mobile, describe the iO...",
+            "url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+            "source": "OpenAI Developers(@OpenAIDevs)",
+            "published_at": "2026-12-28T18:38:40.000Z",
+            "score": null,
+            "summary": "You can now build and preview iPhone apps from your iPhone 📱On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and it",
+            "cover": null
+          },
+          {
+            "id": 7105290,
+            "title": "At least the last generation of Big Tech spied on you but gave you the product for free.\r\n\r\nThis new B...",
+            "url": "https://x.com/amasad/status/2137584473013453165",
+            "source": "Amjad Masad(@amasad)",
+            "published_at": "2026-12-28T16:20:27.000Z",
+            "score": null,
+            "summary": "At least the last generation of Big Tech spied on you but gave you the product for free.This new Big Tech will spy on you AND make you pay for it.You’d have to have no self-respect to be okay with suc",
+            "cover": "https://pbs.twimg.com/profile_images/2090232066021769216/IwGLjoSy_200x200.jpg"
+          },
+          {
+            "id": 7107567,
+            "title": "I love when LLMs go crazy hard for you.\r\n\r\nI play college fantasy gymnastics every year and asked Astr...",
+            "url": "https://x.com/venturetwins/status/2137582803973980244",
+            "source": "Justine Moore(@venturetwins)",
+            "published_at": "2026-12-28T16:13:49.000Z",
+            "score": null,
+            "summary": "I love when LLMs go crazy hard for you.I play college fantasy gymnastics every year and asked Astra for thoughts on a good draft list.10 minutes later, it had done an insane amount of research and ran",
+            "cover": "https://pbs.twimg.com/media/Hao4OuqbAAA0zLX.jpg?name=orig"
+          },
+          {
+            "id": 7106138,
+            "title": "美股科技巨头集体下跌，中概股深夜重挫，金山云跌超8%，现货黄金失守3590美元",
+            "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661866831&idx=1&sn=6b1dfeb6425c57953dec1f97c9135b8a",
             "source": "第一财经",
-            "published_at": "2026-12-27T16:26:00.000Z",
+            "published_at": "2026-12-28T16:05:00.000Z",
             "score": null,
-            "summary": "近日，多家支付机构银企直连端口被指遭入侵，涉及多家头部ERP（企业资源规划）厂商。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=57230f67&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2F1NNic30RcBCIx8HuhWuCLpYADXeeR8Sluo3K2Yh45nYjhhTAw5QklN0x5MEvyILclPYISRHkMuC4GSk8mFbp3fzsSz5tyMnqmaE19NaGStBE%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "12月28日美股盘中，三大指数震荡整理，截至23:45，道指跌0.21%，纳斯达克指数跌0.89%，标普500指数跌0.49%。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=e284596c&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2F1NNic30RcBCIPpz9YIecnXWFDvJGicAlqticOODPITlBPCPT5gk8iaHIWEh13ibrx1nH4yKxHVGT8TehnibaJLBtLuQZiaLicxoznX7rN6PeBvkdf3Y%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 7092545,
-            "title": "开心果价格暴涨，全球农业也不开心",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661866169&idx=1&sn=10449f3ff03da8ccf9b56108707d9c59",
-            "source": "第一财经",
-            "published_at": "2026-12-27T15:55:00.000Z",
-            "score": null,
-            "summary": "时下，开心果的价格节节攀高，甚至有连锁商超出台了限购措施，这实在让喜爱开心果的消费者“开心”不起来。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=cd3fa41b&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2F1NNic30RcBCKBib7qdHIg8YRYwoQrI7sOQfXcfC6f9HegZDeRvOV3846bsZA61XTChfxpnjPQE7UEwMP39ibtPs2LcBUYqiab701LtL4ASf8HWU%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 7093263,
-            "title": "【公告全知道】华为鲲鹏+数字货币+量子科技+数据安全+AI应用！公司在抗量子密码技术领域已形成全链条技术布局",
-            "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247893403&idx=1&sn=7d604c88245c1b3a1663bfc537667d68",
+            "id": 7107048,
+            "title": "台积电，计划涨价",
+            "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247893906&idx=1&sn=fe5ff1be175ee1b6bd9815726e284a68",
             "source": "财联社",
-            "published_at": "2026-12-27T15:20:00.000Z",
+            "published_at": "2026-12-28T16:01:00.000Z",
             "score": null,
-            "summary": "每周日至每周四22:00推送明日股市重大公告！内容包含“停复牌、增减持、投资中标、收购、业绩、解禁、高送转”等一系列公司利好利空公告，其中重要公告均以红色标注，市场热点轻松掌握，防范各类黑天鹅事件，并且让用户有充足的时间和空间去研判相关公告潜在价值。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=b24a6995&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FQXtmiafIpfaTW8kmkZntruoJjepric2xwZp5lYTFFMYqlXTlYhfT7uSqkiaaK0CxvJx8DiaAjtFE1WzibdYgn0NDuQQVibfyGcia1vm3V3tgJnuF84%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 7093264,
-            "title": "假申购、真撤单，这家私募一通违规操作无获利，总经理、投资经理各领罚",
-            "url": "https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247893396&idx=1&sn=7906219534e130b3ecb625d45a521aa8",
-            "source": "财联社",
-            "published_at": "2026-12-27T14:50:00.000Z",
-            "score": null,
-            "summary": "一笔2023年底的簿记撤单，自交易商协会自律处分起，经地方证监局，一路追责到总经理与投资经理个人。私募债市违规的案例不在少数，多部门分层追责的监管链条日趋清晰。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=ee344b1b&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FQXtmiafIpfaRcySwCMnqoVJyx0Hq4CDPp4WD8Hj8v5ZRwTyzicVwSJ4wphpoicqTgkXMeOjMmviaTANnugSk5ur3qBjAah9yTxZfv1KXOdCjH40%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 7092821,
-            "title": "延缓衰老、调控血糖！每天一把“长寿果”，心血管也受益",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650257929&idx=1&sn=215ba5c5cd924ae179973e0738dba283",
-            "source": "新华社",
-            "published_at": "2026-12-27T14:28:00.000Z",
-            "score": null,
-            "summary": "花生因富含营养且具有多重健康益处，自古便有“长寿果”的美誉。现代科学研究更是不断揭示，花生在抗氧化、心血管健康乃至血糖调节方面，都展现出令人惊喜的潜力。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=2aeab2ac&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2F8qpyZOZGOITQe23pCylo3a4X2FvMhTdR5hpSsw1x9Uxia6FnUcCYzpyvFplias2yS3micWx0uxWcce2A3slz3D0H16ia1xgSETD9NvnxDPYcxiaA%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 7091427,
-            "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-            "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-            "source": "The Verge",
-            "published_at": "2026-12-27T14:00:00.000Z",
-            "score": null,
-            "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending",
-            "cover": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6,11.040267362631,68.799993896484,78.639467684466"
+            "summary": "据台湾经济日报，业界消息，台积电2027年涨价方案已确定，依据个别客户采用制程与用量涨价幅度不一，先进制程定案涨幅约5%-10%。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=5f50e26d&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FQXtmiafIpfaQBS6kriaLibzH0xialmiaUHzm9xpibzxkKgZ3dicp0YAdb90cyULnHLY164ROIqwl1ZHgILGJAkDOLgkrBHgDicbNhzAHSjibHKNHg5WY%2F0%3Fwx_fmt%3Djpeg"
           }
         ]
       },
@@ -201,154 +221,154 @@
         "desc": "模型、Agent 与工程链路的技术动向",
         "items": [
           {
-            "id": 7088496,
-            "title": "AI时代最稀缺的不是会用AI的人，是替模型做取舍的人",
-            "url": "https://www.huxiu.com/article/4917323.html?f=rss",
+            "id": 7099426,
+            "title": "可灵们最隐秘的客户：同行",
+            "url": "https://www.huxiu.com/article/4917508.html?f=rss",
             "source": "虎嗅",
-            "published_at": "2026-12-27T02:58:42.000Z",
-            "score": 72,
-            "summary": "METR试验中16名资深开发者用AI完成246个任务反而慢19%，主观却觉得快了20%。核心判断：AI擅长宽而浅的整理，不擅长窄而深的约束裁决；最稀缺的不是会用AI的人，是敢替模型做取舍的人。给工程师的实操参考：判断任务是否适合AI，看约束能否显式化、可排序。",
-            "cover": null
+            "published_at": "2026-12-28T00:52:58.000Z",
+            "score": 73,
+            "summary": "视频AI公司最隐秘的收入来源不是终端用户，而是同行：可灵2026年Q1约60%收入来自API（去年同期仅30%），其中80%+由超级大客户贡献，前十客户中八家是海外视频平台。Runway则反向操作，把Seedance等竞品模型接入自家产品做多模型路由。两家公司的逻辑一致——借对手的客户或技术扩大自己的收入面，但代价是把定价权和客户留存交到了对手手里。",
+            "cover": "https://img.huxiucdn.com/article/content/26-12-28/1e4e7cae-9abe-4f15-92bd-40b916de2ad3.png?imageView2/2/w/1000/format/png/interlace/1/q/85"
           },
           {
-            "id": 7087766,
-            "title": "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发",
-            "url": "https://www.tmtpost.com/8254231.html",
-            "source": "钛媒体：引领未来商业与生活新知",
-            "published_at": "2026-12-27T01:07:35.000Z",
-            "score": 68,
-            "summary": "Anthropic 12月21日上线Opus 5.6后，默认拦截所有用户的LLM预训练请求（覆盖数据、分词器、架构、优化器、扩展5个方向），但同一模型内部已承担该公司26%的AI研发。对用Claude API做研究的工程师，预训练类任务将自动回退到旧版模型，pipeline需适配。",
-            "cover": "https://images.tmtpost.com/uploads/images/2023/tkrss/235y46jytg3.png"
-          },
-          {
-            "id": 7095973,
-            "title": "Show HN: AgentRules and MCP Guard – Catch hidden Unicode and unpinned npx",
-            "url": "https://github.com/yannabadie/agentrules-mcp-guard",
-            "source": "Show HN",
-            "published_at": "2026-12-27T21:53:07.000Z",
-            "score": null,
-            "summary": "Article URL: https://github.com/yannabadie/agentrules-mcp-guard",
-            "cover": null
-          },
-          {
-            "id": 7099803,
-            "title": "XXL-AI 演示站点，请勿攻击",
-            "url": "https://www.v2ex.com/t/1268027#reply1",
-            "source": "V2EX · 技术",
-            "published_at": "2026-12-27T17:24:10.000Z",
-            "score": null,
-            "summary": "XXL-AI 是一个「云本结合」的 AI Agent 开发平台，提供两种同源同品牌、能力互补的交付形态，可按团队规模与使用场景独立选用，也可组合使用：",
-            "cover": null
-          },
-          {
-            "id": 7092386,
-            "title": "单图不到 1 块钱，科研绘图超越 GPT-6 Astra！上海 AI Lab 等开源 FigArchitect，给多模态模型一套会改图的「工作台」",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668746&idx=1&sn=b9bad5b910ecc27120b686485033e4aa",
+            "id": 7105880,
+            "title": "不靠遥操作示范、不接三维感知插件：从 Franka 真机棋局看清华×流形空间 Phycoder 的物理试错之道",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668771&idx=1&sn=68f989300ab04cd5732beb53ec73d56a",
             "source": "我爱计算机视觉",
-            "published_at": "2026-12-27T15:53:00.000Z",
-            "score": null,
-            "summary": "以通用多模态大模型和文生图模型为代表的生技术，已经能够快速产出视觉精致的插画与图表。但对于真正要放进论文里的科研配图而言，距离「能直接用」仍有明显差距。",
-            "cover": "https://wechat2rss.xlab.app/img-proxy/?k=5b81987b&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FP9MWBRYIGWiby8WrNbIXb6YTuM79AQaudBePA1dVy48Bv3EqqZKGm1IZOUmicveYrPwrZcVNOqKs2Cu2p4wgSxkFHBibKVHib3bXnRib5XQUibYqo%2F0%3Fwx_fmt%3Djpeg"
+            "published_at": "2026-12-28T14:48:00.000Z",
+            "score": 72,
+            "summary": "没有喂入一条人类遥操作示范，也没有外挂深度分割等三维感知工具，一台 Franka 机械臂仅凭相机画面和本体状态，就能看懂四阶数独、井字棋和数字滑块并连贯完成桌面物理操作。这背后是清华大学联合流形空间（Manifold AI）等团队发布的具身基础模型 Phycoder 与强化学习框架 SPARK——以不足 PEAR 十分之一的算力实现反超，并在标准评测中以 81.35% 越过 GPT-6 Astra",
+            "cover": "https://wechat2rss.xlab.app/img-proxy/?k=4dd7c759&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FP9MWBRYIGW8vhpWFw8za51fwuuibOic5XU19jltMHaockCXHuVtxDSuCMEbl9flqWHM2iam1WKXpvGqeZkicwHOMjsXmFricyuQ6Hb0Wvp9wyHias%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 7092664,
-            "title": "垂类互联网公司，要做怎样的Agent",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzkxMzMwNTkxOA==&mid=2247505219&idx=1&sn=c569d04cc0313afd6b585a3cedb61934",
-            "source": "窄播",
-            "published_at": "2026-12-27T14:54:00.000Z",
-            "score": null,
-            "summary": "过去，互联网公司围绕不同需求组织商业能力；Personal Agent则试图围绕一个具体的人组织商业能力。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=6180a949&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FIPQETP0KBGmg9SyHu2yb32QAR1RFVSV3pNmVGYzp0MBaCu0JgTlkWlRrMyTIznC4H9OhwIfRYya5yFFgp6IwjbXCj3FLxhzgAHcdUmsiaRYs%2F0%3Fwx_fmt%3Djpeg"
+            "id": 7103098,
+            "title": "#883. IBM AI 研发工程师：为什么 coding agent 不能只靠一个循环？",
+            "url": "https://www.xiaoyuzhoufm.com/episode/6b31560d9f0fd4d038033a8c",
+            "source": "跨国串门儿计划",
+            "published_at": "2026-12-28T09:25:55.000Z",
+            "score": 72,
+            "summary": "本期我们克隆了：AI Engineer · Build a Coding Agent Harness From an Empty Loop — Tejas Kumar, IBM",
+            "cover": "https://media.xyzcdn.net/670f3da40d2f24f28978736f/nnE9G3i5RSgTcR94wmJNdr2ngfm8.m4a"
           },
           {
-            "id": 7099786,
-            "title": "爸妈，这些事情不要告诉豆包",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002786&idx=1&sn=2da1d171d5d2695d878ccf109748f404",
-            "source": "南京发布",
-            "published_at": "2026-12-27T14:12:00.000Z",
-            "score": null,
-            "summary": "银行卡、支付宝账号、密码、验证码等支付相关信息，切勿输入、上传。不要直接发送流水截图，避免被不法分子利用，遭遇精准诈骗。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=972ecc62&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FkzmkiaZmgUNkCZoxTgnATthqET1TXicsvz1qlqPlZicCXchormM64hribxqWQGqxhrkVbLQK8pw6GG4m1XYoNCRqotdzCyB3qVDIclODAL8aDX4%2F0%3Fwx_fmt%3Djpeg"
+            "id": 7099597,
+            "title": "[开源] 按提示词缓存成本自动交接长会话的本地插件（支持 Claude Code / DSH）",
+            "url": "https://www.v2ex.com/t/1268060#reply0",
+            "source": "V2EX · 创意",
+            "published_at": "2026-12-28T01:30:50.000Z",
+            "score": 72,
+            "summary": "长程 Coding Agent 会话中，静态 compact 阈值（如 Claude Code 对 1M 模型压到 400K）无法区分小工作集排查和大常驻重会话的真实缓存开销，且原地摘要会静默丢约束。作者用库存论 EOQ 模型按 cache read/write 实际定价计算最优切会话时机，配合 L0 热工作集 / L1 带地址索引 / L2 原样 append-only 日志三层回读，做成了 M",
+            "cover": "https://github.com/nomadop/session-watcher/raw/main/dsh/assets/monitor-handoff.en.webp"
           },
           {
-            "id": 7092433,
-            "title": "封堵Personal Agent一年多后，亚马逊先向这家创业公司松口",
-            "url": "https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656230674&idx=2&sn=20a4220c258213d0acd26d8518e042b5",
-            "source": "虎嗅APP",
-            "published_at": "2026-12-27T13:11:00.000Z",
-            "score": null,
-            "summary": "过去一年多，在硅谷的AI圈子里，亚马逊几乎成了反Personal Agent消费的代表。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=6b4e85e9&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2F87nD5Qvn8kK4PLmjPf4LW7TWBjgz8nwNKKFo5EwPW0EwkYzGSghe0JdqcgGtiacOT937OFyu6qOLHqb3JJ7rMWGFaRIf8KZLr0e4B97QrJKY%2F0%3Fwx_fmt%3Djpeg"
+            "id": 7103164,
+            "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247973729&idx=3&sn=e18afe028491f0b8fc977a147a8b9b86",
+            "source": "量子位",
+            "published_at": "2026-12-28T03:36:00.000Z",
+            "score": 68,
+            "summary": "就在刚刚，Google DeepMind发布公告，宣布对旗下两款最新模型Gemini 4 Carbon和Neon实施新的安全限制。",
+            "cover": "https://wechat2rss.xlab.app/img-proxy/?k=214ec1bc&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FA6fTew8FFGFFibLKgJTJMOsbRic9iaCyKEpgkdAHnicPZqgJaic0icqLuv6PgVZrFMIF1Viaicolf9Gm63JrJXxQHZlHOUKHCqLGNsKajW95CdpG6pw%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 7092356,
-            "title": "回眸 AI 演变",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzAwOTcyNzA0OQ==&mid=2658981875&idx=1&sn=22aa69e354593644bde7b19019fbe90e",
-            "source": "喔家ArchiSelf",
-            "published_at": "2026-12-27T12:26:00.000Z",
-            "score": null,
-            "summary": "AI 不是凭空出现的风口，是八十年技术长跑终于撞线。五波热潮、两次寒冬，每次都死在同一个地方：算力不够、数据不够，或者承诺跑在了工程能力前面。而这一次，四个关键能力（语言模型、逻辑推理、代码、自主智能体）第一次同时到位并稳定运行。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=9f9ad355&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FVIP3SyzHHZicROufcyyqj3cB61gpFBOFjicQnIUH8wroiaTXPaSA92tFibZU9yspUZH2aXeic3icP80FtLqhxIzibaFKgSGFdr8alaiaehIpicNKGibTM%2F0%3Fwx_fmt%3Djpeg"
+            "id": 7105354,
+            "title": "自变量，要给造机器人的同行卖「大脑」了",
+            "url": "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653119988&idx=1&sn=f9cb27d4b73cd64e8a1a5fc466796fa0",
+            "source": "极客公园",
+            "published_at": "2026-12-28T07:54:00.000Z",
+            "score": 65,
+            "summary": "今天，如果一家创业公司想做一款 AI 应用，大概不会先去训练一个 GPT。它可以调用现成的大模型 API，把精力花在自己最擅长的产品和业务上。",
+            "cover": "https://wechat2rss.xlab.app/img-proxy/?k=febbc7ad&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2Fz6JAVpoB67TcpDUuW9P8x4ibiaKpMictB1cbkvNPibANXbBWCFyQccVJbV0fQ9xD5454ia2GwPTMY8mwGPg2HotuyazxqSuwhrIt9qALOViaSWzNc%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 7091210,
-            "title": "不會寫程式也能做 Chrome 外掛！用 Claude Code＋Codex 從零開發的 5 個步驟",
-            "url": "https://raymondhouch.com/lifehacker/digital-workflow/ai-chrome-extension-github-reader/",
-            "source": "雷蒙三十｜幫助忙碌現代人的聰明工作、好好生活的生產力指南",
-            "published_at": "2026-12-27T12:13:44.000Z",
-            "score": null,
-            "summary": "透過 AI，你可以做出很多自己想要的工具，一個網頁、一個 App，或是很簡單的一個 Chrome 外掛，就算不會寫程式也做得出來。",
-            "cover": "https://raymondhouch.com/wp-content/uploads/2026/12/ai-writing-tool-settings-dialog.webp"
+            "id": 7102456,
+            "title": "154字节就能做一个AI模型？仅三行代码，准确率高达95%",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083571&idx=2&sn=0212da10d05c090cd16471df3fc5cebf",
+            "source": "机器之心",
+            "published_at": "2026-12-28T04:00:00.000Z",
+            "score": 65,
+            "summary": "今天凌晨，剑桥大学助理教授 Miles Cranmer 在 X 上晒出了自己的最新作品。",
+            "cover": "https://wechat2rss.xlab.app/img-proxy/?k=9442eb66&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2F5L8bhP5dIqG4F7Dd6jdRgCpANI4lR91ffvToerx2rGOAsicux526j8pribqapWUibKZ2h6ibzvKSyShqB3RZ3TUYXAyqgpc1OKgUyf5OzQpL5Dc%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 7100960,
-            "title": "远行光年姜婧妍：下一代物理 AI 训练场应围绕模型能力设计 | GAIR 2026",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247752812&idx=2&sn=de311370811a583736ee78ae439736a9",
-            "source": "AI科技评论",
-            "published_at": "2026-12-27T10:26:00.000Z",
+            "id": 7106277,
+            "title": "Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find",
+            "url": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
+            "source": "Security Affairs",
+            "published_at": "2026-12-28T19:18:30.000Z",
             "score": null,
-            "summary": "物理 AI 要进一步提升模型性能，还需要什么？以往智能的发展历程或许能给我们一些启发。在早期，AlphaGo Zero 通过自我博弈学会下棋。后来，大模型则借助代码沙箱反复 Debug、验证和修正。它们的成长都离不开环境提供的试错机会，以及每次尝试之后的反馈。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=e83d5397&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FXqAicMdcoiafOhA0pibmmj6kIWkJhsbVyzZhasBvHV8UrXzjiaV4vhpazQH6jhlh5FMh94IkGvbibes5PPPhibiast1ZY5ToaRSjznAhohWiaM57ppk%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 7090690,
-            "title": "release-publish/40adfcac1f2c-1798367714: fix(agents): keep MCP tool names when someone joins a chat (#233976)",
-            "url": "https://github.com/openclaw/openclaw/releases/tag/release-publish%2F40adfcac1f2c-1798367714",
-            "source": "Release notes from openclaw",
-            "published_at": "2026-12-27T09:47:21.000Z",
-            "score": null,
-            "summary": "Co-authored-by: obviyus 22031114+obviyus@users.noreply.github.com",
+            "summary": "Anthropic included a hidden scanner in Claude Desktop, and outside researchers had to examine the app&#8217;s code to discover how much information it collected. The company has now removed the featur",
             "cover": null
           },
           {
-            "id": 7100376,
-            "title": "蚂蚁Theta联合平头哥完成多模型真武芯片推理优化",
-            "url": "https://mp.weixin.qq.com/s?__biz=MzI0Nzc3MTQyMw==&mid=2247539063&idx=1&sn=0eee97a4ed42a8a6e3aa98e79ed79a55",
-            "source": "蚂蚁技术AntTech",
-            "published_at": "2026-12-27T09:38:00.000Z",
+            "id": 7115236,
+            "title": "duet 送的 Claude pro 试用一周 3 个名额",
+            "url": "https://www.v2ex.com/t/1268331#reply2",
+            "source": "V2EX · 技术",
+            "published_at": "2026-12-28T18:48:31.000Z",
             "score": null,
-            "summary": "近期，蚂蚁Theta（矽塔）团队联合平头哥，面向行业主流模型开展国产芯片适配与推理优化，实现了DeepSeek-V4.1-Flash、Kimi-K3.1-Pro、Qwen3.8-Flash-Next 等多款模型在真武AI芯片上的性能提升，多项关键指标显著超越默认部署基线。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=2cc0e97c&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FmOULIolqplugALxkBey12YAv6NY8hqJltHcPCGsrvkNOnC4YkQZMV7PsAob8OUTaicfRNxXwendS9eeicVicMRgdvq7ZbCGwwE9NBY3G5Jsp3E%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "https://claude.ai/referral/YQ9HGjX_-Q?s=duet&amp;e=android_settings",
+            "cover": "https://i.imgur.com/6tPQHiL.jpeg"
           },
           {
-            "id": 7090622,
-            "title": "圣诞这几天给 Kaku 这个默认轻量易用美观的开源 Mac 终端连更了两个版本，把我平时日常跑的一些 AI Coding 适配了更好了一些，分享给大伙！\r\n\r\n1. 请看右上角，当你运行 Agent 的时...",
-            "url": "https://x.com/HiTw93/status/2137118531112271886",
-            "source": "Tw93(@HiTw93)",
-            "published_at": "2026-12-27T09:28:58.000Z",
+            "id": 7105788,
+            "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+            "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+            "source": "AWS Machine Learning Blog",
+            "published_at": "2026-12-28T18:05:17.000Z",
             "score": null,
-            "summary": "圣诞这几天给 Kaku 这个默认轻量易用美观的开源 Mac 终端连更了两个版本，把我平时日常跑的一些 AI Coding 适配了更好了一些，分享给大伙！1. 请看右上角，当你运行 Agent 的时候会出现当前是哪一个icon以及标题内容，这次对 Antigravity CLI 以及 OpenCode、Aider、Amp 等工具也适配了一下，然后 Agent 干完活等你处理的时候标签页会亮圆点提醒。",
-            "cover": "https://pbs.twimg.com/media/HaiQV58bsAAg2lI.jpg?name=orig"
+            "summary": "This post is co-written with Dan DeLauro from WEX.",
+            "cover": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-20428-1-1.png"
           },
           {
-            "id": 7092786,
-            "title": "Anthropic工程师最新公开：Claude Code接大活的12条玩法",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650460211&idx=1&sn=9095aeadce787d581f4e35b94ec4de69",
-            "source": "AINLP",
-            "published_at": "2026-12-27T08:02:00.000Z",
+            "id": 7105608,
+            "title": "DeepSeek-V4.1-Flash-20261214 by @deepseek_ai ends 2026 as the #2 open-weight model in the Agent Aren...",
+            "url": "https://x.com/arena/status/2137604327321571584",
+            "source": "lmarena.ai(@lmarena_ai)",
+            "published_at": "2026-12-28T17:39:21.000Z",
             "score": null,
-            "summary": "Anthropic Claude Code团队工程师Addy Osmani刚公开了12条最新实战玩法，专攻工程师最头疼的事：怎么把动辄跑上几小时的大任务放心交出去，同时人还能稳稳拿住主导权。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=0849339e&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FQsOstc0fpvnrGo8b4ot5813EBOCPKHLNLoTVuicavgnUiaTzrTpt9XLAcxz8eOrt2M0aLlDCyMmOQ9IS4mpTutgliaic48bUSOz3rV3AndfdjJc%2F0%3Fwx_fmt%3Djpeg"
+            "summary": "DeepSeek-V4.1-Flash-20261214 by @deepseek_ai ends 2026 as the #2 open-weight model in the Agent Arena Index with 1154 pts at a median cost per task of $0.16. See how much has changed from DeepSeek V3.",
+            "cover": null
+          },
+          {
+            "id": 7105609,
+            "title": "https://t.co/kM1WlF0hW9",
+            "url": "https://x.com/arena/status/2137604329431269522",
+            "source": "lmarena.ai(@lmarena_ai)",
+            "published_at": "2026-12-28T17:39:21.000Z",
+            "score": null,
+            "summary": "x.com/arena/status/2…Arena.ai@arenaDeepSeek-V4.1-Flash-20261214 (Max) just landed on the Pareto frontier for the Agent Arena Index! With 1152 pts at a median cost per task of $0.15, it is the only ope",
+            "cover": "https://pbs.twimg.com/profile_images/2017015061454438400/iNKfXZ_I_normal.jpg"
+          },
+          {
+            "id": 7105493,
+            "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+            "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+            "source": "AWS Machine Learning Blog",
+            "published_at": "2026-12-28T17:08:11.000Z",
+            "score": null,
+            "summary": "With Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agents with OpenAI models. Inference and session state stay on Amazon Bedrock, tool execution stays on",
+            "cover": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-22647-1.png"
+          },
+          {
+            "id": 7105301,
+            "title": "Your Agent Wants to Draw the Screen. Keep the Crayons.",
+            "url": "https://proandroiddev.com/your-agent-wants-to-draw-the-screen-keep-the-crayons-8150c5779c63?source=rss----c72404660798---4",
+            "source": "ProAndroidDev - Medium",
+            "published_at": "2026-12-28T16:56:59.000Z",
+            "score": null,
+            "summary": "Build a Jetpack Compose app where an AI agent composes real native screens, using only the parts you hand it.",
+            "cover": "https://cdn-images-1.medium.com/max/1024/1*qaK3T3NkMGd7jKrSZwgIeQ.jpeg"
+          },
+          {
+            "id": 7105419,
+            "title": "🎄Claude Code/Codex Wrapped🎄\r\n\r\nFun little holiday hack project\r\n\r\nUse raven-1 (on @OpenRouter) to help...",
+            "url": "https://x.com/hwchase17/status/2137589463870308460",
+            "source": "Harrison Chase(@hwchase17)",
+            "published_at": "2026-12-28T16:40:17.000Z",
+            "score": null,
+            "summary": "🎄Claude Code/Codex Wrapped🎄Fun little holiday hack projectUse raven-1 (on @OpenRouter) to help produce a &quot;wrapped&quot; report of your coding agent usagePrompt to run it in codex/claude code:&g",
+            "cover": "https://pbs.twimg.com/media/Hao9-o3bIAAQwYc.jpg?name=orig"
           }
         ]
       },
@@ -357,103 +377,103 @@
         "desc": "未命中任何栏目关键词的入选内容",
         "items": [
           {
-            "id": 7087960,
-            "title": "AI时代的新“拿来主义”",
-            "url": "https://www.huxiu.com/article/4917311.html?f=rss",
-            "source": "虎嗅",
-            "published_at": "2026-12-27T01:37:31.000Z",
+            "id": 7103877,
+            "title": "AI 编程时代的降熵方法与工程实践",
+            "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812419&idx=1&sn=98c5e4ca3748fac76b2bad74f06afc11",
+            "source": "腾讯技术工程",
+            "published_at": "2026-12-28T09:43:00.000Z",
             "score": 71,
-            "summary": "AI把生成成本打到地板，但'敢在交付物上写名字的人'反而变贵了。作者以康美药业24.59亿赔偿案为引，用欧盟AI法案第14条（自然人须能推翻/停掉高风险系统输出，2027年12月2日生效）、OpenAI 2026年1月条款（'内容由你负责'）、腾讯云合同第2.9条，系统拆解法条、标准、合同、判例四张纸上'签字格'的空缺，给出三把尺子：能复述、能改动、能担责，三样齐了才算自己来拿。",
-            "cover": "https://img.huxiucdn.com/article/content/26-12-27/3fd67262-1619-403c-a2fb-ad939bb0a153.png?imageView2/2/w/1000/format/png/interlace/1/q/85"
+            "summary": "代码生成速度大幅提升之后，团队普遍面临一个新的结构性问题：人类既审不动 AI 写的海量代码，也管不住 AI 维护的庞大文档。",
+            "cover": "https://wechat2rss.xlab.app/img-proxy/?k=514c745b&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FKVER9adz907MyNHw8znfHWJhPtMA70FTV2AEcMlEQrXx89IBdhDjmvE7LDFQIc8R59zsDxBxhvicicjMfW6a6WPVkSjlRIarbl9wHrt4Ua1P0%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 7087840,
-            "title": "上海网约车清退，低成本跑车的司机出局，谁在收租？",
-            "url": "https://lukefan.com/2026/12/27/shanghai-ride-hailing-crackdown-license-freeze/",
-            "source": "老范讲故事｜AI、大模型与商业世界的故事",
-            "published_at": "2026-12-27T00:30:00.000Z",
+            "id": 7106776,
+            "title": "比亚迪智驾负责人杨冬生：为了兑现300万车主的承诺，我们曾一度陷入绝望",
+            "url": "https://mp.weixin.qq.com/s?__biz=MTM2ODM0ODYyMQ==&mid=2651761256&idx=2&sn=72c4b7c33ad3c9e6a84cb131d04fd36d",
+            "source": "雷峰网",
+            "published_at": "2026-12-28T09:04:00.000Z",
+            "score": 70,
+            "summary": "2025年2月10日，比亚迪在深圳宣布「全民智驾」，提出要推动智能化体验平权。当晚，21款搭载天神之眼C的新车同时上市。花不到7万元买一辆海鸥，也能用上高速领航辅助。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=524c732c&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FACzflXDibhg7NH2asKozN42DZ5fZSar32M00w4PhpZVQUdA0tjYI4WKhlCxcVX6gmia9VxtxDPJ8dhkG7ic4r4vdMwqQSLEiaGibptpAa6X8KSC4%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 7106538,
+            "title": "把超市开小、不做开业促销：沃尔玛北京重启新店扩张",
+            "url": "https://mp.weixin.qq.com/s?__biz=MzU3Mjk1OTQ0Ng==&mid=2247540992&idx=1&sn=3b8267e6ce8945a64211f626b1bb0c88",
+            "source": "晚点LatePost",
+            "published_at": "2026-12-28T07:38:00.000Z",
             "score": 68,
-            "summary": "12月20日上海新版出租车条例实施后，在线网约车降幅仅14%-11%，但约十万张车证自2023下半年停发才是真正准入瓶颈；带证荣威D7月租已从4500元涨至6-8千元，利益正流向强生、锦江、上汽等国资持牌方。核心判断：清退的收租者不是司机而是国资存量资产，普通人出路不在跑车而在就业与消费恢复。",
-            "cover": "https://pictures.lukefan.com/shanghai-ride-hailing-crackdown-license-freeze/shanghai-ride-hailing-crackdown-license-freeze-01.jpg"
+            "summary": "沃尔玛在北京原有 5 家超市，过去 15 年没开过新店。如今它计划在半年内再开 6 家，把北京的门店数翻一倍多。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=7c80e68c&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FJ3iaQ6X4GdYVqkosibmpYjDjEU3iawxmR1uAuyexKibKuNdQF5U4HHex4mNzYMjgkGibCfoWJGWZsISWydm7RcOPOP223yLks79Ikia737h8icnyVM%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 7093041,
-            "title": "Tired of doomscrolling? Try these apps instead",
-            "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-            "source": "TechCrunch",
-            "published_at": "2026-12-27T22:00:00.000Z",
-            "score": null,
-            "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+            "id": 7106894,
+            "title": "AI时代的机会地图，藏在资金流向里",
+            "url": "https://mp.weixin.qq.com/s?__biz=MjM5NzY4MzQyMQ==&mid=2650154734&idx=1&sn=727268df7266c26044f0038de4c13441",
+            "source": "哈佛商业评论",
+            "published_at": "2026-12-28T00:00:00.000Z",
+            "score": 68,
+            "summary": "AI会带来巨大的财富机会，同时也提出资源分配的新考题。管理者不妨跟着资金流向看清趋势，结合自身所处位置调整打法，在这一轮变化里稳稳走好。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=fe5796cb&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FBiawCOWWXNbRDsUK7joUKy4StSjNXs1QFiaOyct4M2cIL2WSib23uO7PNic5I3oQ3mRicYlBd2TW21PeeOBPuqEXT1AAT2utL63BkIxqgxlb2n2A%2F0%3Fwx_fmt%3Djpeg"
+          },
+          {
+            "id": 7099441,
+            "title": "英特尔拿下200万颗“承诺”，能否重构AI算力供应链？",
+            "url": "https://www.huxiu.com/article/4917482.html?f=rss",
+            "source": "虎嗅",
+            "published_at": "2026-12-28T00:06:48.000Z",
+            "score": 66,
+            "summary": "字节、阿里、腾讯承诺采购超200万颗英特尔Crescent Island（单颗8000-11000美元，合计160-220亿美元），但路透社明确这是commitments而非正式orders，量产要到2027年Q2。Crescent Island砍掉图形/光追模块，用LPDDR5X堆显存主打长上下文KV Cache推理，与英伟达RTX Pro 5500的通用CUDA路线形成互补而非替代。对做AI算",
             "cover": null
           },
           {
-            "id": 7099868,
-            "title": "全球市场进入收官周，A股跨年行情怎么看？",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODUxMjExMA==&mid=2650615350&idx=2&sn=b8d8dc05ee1da72ec1d7329fa9f20cfa",
-            "source": "财经早餐",
-            "published_at": "2026-12-27T22:00:00.000Z",
-            "score": null,
-            "summary": "年末的市场，往往最容易被两种情绪同时放大：一种是“一年到头，总要给行情一个交代”的期待；另一种是“外部不确定性太多，不如先落袋为安”的谨慎。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=4761163e&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FLsibI20H7f6XnXTW9FKtLbLLjTTbwcKowbLhMSZnVfoll2GVW29nMjTktocX48VaK2ADib2iaVu7iboicK57yg3ntOtAyf39HyVTRJlV75cD62XM%2F0%3Fwx_fmt%3Djpeg"
+            "id": 7106765,
+            "title": "国内首曝 AI 盗款案！企业一夜被划走数百万，除了拔网线还能怎么办",
+            "url": "https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123877&idx=1&sn=a1cb2edaf022e50d645b1a63c4902ed9",
+            "source": "APPSO",
+            "published_at": "2026-12-28T09:00:00.000Z",
+            "score": 65,
+            "summary": "据财新报道，近期国内已有 50 多家第三方支付机构的银企直联业务所涉及的结算账户，遭到黑客借助 AI 工具发起的入侵。这也是今年 9 月末以来，全球金融系统遭遇密集 AI 攻击后，首个被公开报道的中国大陆案例。",
+            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=89350016&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FdCG7OC48IfL7EKCFlZicA99xEcHicnWsJaOjjtppCbWhoYKLMCRhLSeo8yBoTjonGw7qkYsT8UfYsVqdTwpw2yZF3syn3MiaPEiasrR92cRHczw%2F0%3Fwx_fmt%3Djpeg"
           },
           {
-            "id": 7099869,
-            "title": "【财经早餐】2026.12.28星期一",
-            "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODUxMjExMA==&mid=2650615350&idx=1&sn=173050dcfeb052615c27e7e47d94727a",
-            "source": "财经早餐",
-            "published_at": "2026-12-27T22:00:00.000Z",
+            "id": 7106731,
+            "title": "13 Gen Z and Gen Alpha Slang Terms That Defined 2026",
+            "url": "https://lifehacker.com/entertainment/gen-alpha-gen-z-slang-that-defined-2026?utm_medium=RSS",
+            "source": "Lifehacker",
+            "published_at": "2026-12-28T22:00:00.000Z",
             "score": null,
-            "summary": "► 每日经济新闻：多位支付行业人士反映，50多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助AI工具发起的入侵，个别企业账户资金被盗划数百万元，这是自9月末以来，黑客借助AI密集攻击全球金融系统潮的首个中国大陆案例。12月27日，多家支付机构证实此事。",
-            "cover": "https://wechat2rss.bestblogs.dev/img-proxy/?k=a72dd8cf&u=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FLsibI20H7f6UyibkzqnBv6dTOnraXVGrIMXIA5C50e70SVHF88KvMk6xJahhkVicekeP6MLwl4bmcED23p4NInfl7xUxC2rVWgkgOuPVF3sQXI%2F0%3Fwx_fmt%3Djpeg"
-          },
-          {
-            "id": 7093037,
-            "title": "The pros and cons of buying an unlocked phone vs. one locked to a carrier",
-            "url": "https://www.engadget.com/2354119/pros-cons-unlocked-phones-vs-locked/",
-            "source": "Engadget",
-            "published_at": "2026-12-27T22:00:00.000Z",
-            "score": null,
-            "summary": "Deciding between an unlocked phone and a carrier-locked model? Weigh the pros and cons of upfront costs, carrier deals, travel freedom and resale value.",
-            "cover": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-buying-an-unlocked-phone-vs-one-locked-to-a-carrier/intro-1796813775.jpg"
-          },
-          {
-            "id": 7093089,
-            "title": "Vodafone UK Contacts 25,000 Customers After Cyberattack",
-            "url": "https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html",
-            "source": "Security Affairs",
-            "published_at": "2026-12-27T21:57:18.000Z",
-            "score": null,
-            "summary": "Vodafone is the latest British company to report a cyberattack this December. The telecom operator said hackers accessed parts of its systems on December 22 and obtained information about some of its ",
+            "summary": "I've been keeping up with the youth culture all year, and as 2026 limps toward its ignoble demise, I thought I'd look back at the year's top slang words and terms and do some decoding for the perennia",
             "cover": null
           },
           {
-            "id": 7093039,
-            "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-            "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC News — Science",
-            "published_at": "2026-12-27T21:44:10.000Z",
-            "score": null,
-            "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-            "cover": null
-          },
-          {
-            "id": 7092996,
-            "title": "Tonga Bets on New Electricity Source: Underwater Volcano Power",
-            "url": "https://hardware.slashdot.org/story/26/12/27/2115238/tonga-bets-on-new-electricity-source-underwater-volcano-power?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+            "id": 7106684,
+            "title": "Microsoft CEO Admits He's Not Convinced AI Is Improving People's Lives",
+            "url": "https://slashdot.org/story/26/12/28/1941217/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives?utm_source=rss1.0mainlinkanon&utm_medium=feed",
             "source": "Slashdot",
-            "published_at": "2026-12-27T21:36:00.000Z",
+            "published_at": "2026-12-28T22:00:00.000Z",
             "score": null,
-            "summary": "The Pacific Island nation of Tonga is considering an underwater power plant to harness heat from an undersea volcano. IEEE Spectrum reports: The proposed system accesses hot fluid from a seafloor well",
+            "summary": "An anonymous reader quotes a report from Windows Central: Microsoft CEO Satya Nadella has published an article that questions whether the ongoing AI revolution is actually improving the lives of every",
             "cover": "https://a.fsdn.com/sd/twitter_icon_large.png"
           },
           {
-            "id": 7093315,
-            "title": "Everything Wrong With Anubis('s default configuration)",
-            "url": "https://hackerdude.tech/vault/Anubis/",
-            "source": "Hacker News",
-            "published_at": "2026-12-27T21:31:43.000Z",
+            "id": 7106691,
+            "title": "Show HN: Wagyard iOS Game",
+            "url": "https://testflight.apple.com/join/AcPyvJ69",
+            "source": "Show HN",
+            "published_at": "2026-12-28T21:58:08.000Z",
             "score": null,
-            "summary": "Comments",
+            "summary": "Wagyard is a relaxing 3D matching game: tap three dogs of the same breed to clear the pile and add them to your pack. Then use your dogs to build a city in your yard, from the Stone Age to the Galaxy ",
+            "cover": null
+          },
+          {
+            "id": 7106768,
+            "title": "Alain Carpentier Has Died. His Surgical Innovations Saved Millions.",
+            "url": "https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html",
+            "source": "NYT &gt; Science",
+            "published_at": "2026-12-28T21:54:26.000Z",
+            "score": null,
+            "summary": "A French cardiac surgeon, he developed animal-tissue valves used around the world, as well as repair techniques and an artificial heart. He was 93.",
             "cover": null
           }
         ]
@@ -461,18 +481,18 @@
     ],
     "stats": {
       "schemaVersion": 1,
-      "candidates": 377,
-      "articles": 377,
+      "candidates": 466,
+      "articles": 466,
       "sections": 4,
       "prescreen": {
         "cap": 2,
-        "pool": 2437,
-        "poolSources": 250,
-        "kept": 399,
-        "keptSources": 250
+        "pool": 3468,
+        "poolSources": 367,
+        "kept": 500,
+        "keptSources": 326
       },
-      "totalItems": 43
+      "totalItems": 45
     }
   },
-  "generated_at": "2026-12-28T08:44:21.151Z"
+  "generated_at": "2026-12-29T08:46:39.281Z"
 }
