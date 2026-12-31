@@ -29,20 +29,6 @@
       "fail_count": 0
     },
     {
-      "id": 694,
-      "type": "rss",
-      "name": "251 的魔法实验室",
-      "url": "https://blog.251.sh/feed/",
-      "avatar": null,
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "error",
-      "fail_count": 2
-    },
-    {
       "id": 695,
       "type": "rss",
       "name": "30 for 30 Podcasts",
@@ -295,6 +281,20 @@
       "fail_count": 0
     },
     {
+      "id": 511,
+      "type": "youtube",
+      "name": "AI Master",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0yHbz4OxdQFwmVX2BBQqLg",
+      "avatar": null,
+      "group_id": 26,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 705,
       "type": "x",
       "name": "AI SDK(@aisdk)",
@@ -315,6 +315,20 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIgnGlGkVRhd4qNFcEwLL4A",
       "avatar": null,
       "group_id": 26,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 706,
+      "type": "x",
+      "name": "AI Will(@FinanceYF5)",
+      "url": "https://api.xgo.ing/rss/user/aa74321087f9405a872fd9a76b743bf8",
+      "avatar": "https://pbs.twimg.com/profile_images/1896818103016935424/ucw3T2uW_normal.jpg",
+      "group_id": 18,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -351,15 +365,15 @@
       "fail_count": 0
     },
     {
-      "id": 26,
-      "type": "rss",
-      "name": "AIHOT 精选全文",
-      "url": "https://aihot.virxact.com/feed/full.xml?aihot_actor=a3a001f8-e397-4995-acb0-569186f210b5",
+      "id": 514,
+      "type": "youtube",
+      "name": "AICodeKing",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0m81bQuthaQZmFbXEY9QSw",
       "avatar": null,
-      "group_id": 18,
+      "group_id": 26,
       "spotlight": 0,
       "muted": 0,
-      "reader_visible": 0,
+      "reader_visible": 1,
       "enabled": 1,
       "status": "ok",
       "fail_count": 0
@@ -533,6 +547,20 @@
       "fail_count": 0
     },
     {
+      "id": 598,
+      "type": "youtube",
+      "name": "AJ&amp;Smart",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeB_OpLspKJGiKv1CYkWFFw",
+      "avatar": null,
+      "group_id": 28,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 711,
       "type": "rss",
       "name": "ALBERTAZ",
@@ -608,6 +636,20 @@
       "name": "AWS News Blog",
       "url": "https://aws.amazon.com/blogs/aws/feed/",
       "avatar": "https://aws.amazon.com/favicon.ico",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 717,
+      "type": "rss",
+      "name": "Abyss的小屋",
+      "url": "https://www.rsnocsi.cn/feed",
+      "avatar": "https://www.rsnocsi.cn/favicon.ico",
       "group_id": null,
       "spotlight": 0,
       "muted": 0,
@@ -771,6 +813,20 @@
       "fail_count": 0
     },
     {
+      "id": 617,
+      "type": "youtube",
+      "name": "Amigoscode",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2KfmYEM4KCuA1ZurravgYw",
+      "avatar": null,
+      "group_id": 16,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 726,
       "type": "rss",
       "name": "Amiya的书桌",
@@ -861,20 +917,6 @@
       "url": "https://anotherdayu.com/feed/",
       "avatar": "https://anotherdayu.com/favicon.ico",
       "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 612,
-      "type": "youtube",
-      "name": "Anthony Vicino",
-      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpTupIxGdmt3sTpOHjegwxQ",
-      "avatar": null,
-      "group_id": 16,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -1205,6 +1247,20 @@
       "fail_count": 0
     },
     {
+      "id": 553,
+      "type": "youtube",
+      "name": "Better Ideas",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtUId5WFnN82GdDy7DgaQ7w",
+      "avatar": null,
+      "group_id": 16,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 752,
       "type": "x",
       "name": "Binyuan Hui(@huybery)",
@@ -1253,6 +1309,20 @@
       "url": "https://wechat2rss.bestblogs.dev/feed/34d96e92ccf01ddc902863a94dc390794050edd7.xml",
       "avatar": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM7IzEJySn63y1U6OD08L4me6g9OlIL7ogC1oHScCsz3MQ/0",
       "group_id": 15,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 554,
+      "type": "youtube",
+      "name": "Branch Education",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdp4_l1vPmpN-gDbUwhaRUQ",
+      "avatar": null,
+      "group_id": 16,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -1793,20 +1863,6 @@
       "fail_count": 0
     },
     {
-      "id": 782,
-      "type": "x",
-      "name": "Demis Hassabis(@demishassabis)",
-      "url": "https://api.xgo.ing/rss/user/4a884d5e2f3740c5a26c9c093de6388a",
-      "avatar": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_normal.jpg",
-      "group_id": 30,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
       "id": 783,
       "type": "rss",
       "name": "Dennis",
@@ -1827,20 +1883,6 @@
       "url": "https://wechat2rss.bestblogs.dev/feed/0caba9bee40b0d980821bc9e8d5959aa75e6c0c7.xml",
       "avatar": "https://wx.qlogo.cn/mmhead/K6CEv0Hv9DeLrL8HZFphmYcJh9UOzbPxb49TcJ7RbaFWibOgqHicVrCjarntrQbBXzbl2gicoXgwco/0",
       "group_id": 15,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 784,
-      "type": "x",
-      "name": "Dia(@diabrowser)",
-      "url": "https://api.xgo.ing/rss/user/6384ee3c656c48fea5e8b3cdacece4d0",
-      "avatar": "https://pbs.twimg.com/profile_images/1932577234310631424/vB2kuq9S_normal.jpg",
-      "group_id": 30,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -2577,6 +2619,20 @@
       "fail_count": 0
     },
     {
+      "id": 17,
+      "type": "rss",
+      "name": "Google DeepMind",
+      "url": "https://openrss.org/feed/deepmind.google/blog/",
+      "avatar": "https://deepmind.google/favicon.ico",
+      "group_id": 1,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 827,
       "type": "rss",
       "name": "Google DeepMind Blog",
@@ -3025,6 +3081,20 @@
       "fail_count": 0
     },
     {
+      "id": 564,
+      "type": "youtube",
+      "name": "Invest Like The Best",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpQBb0fToph3jrDulwz1iUQ",
+      "avatar": null,
+      "group_id": 16,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 854,
       "type": "rss",
       "name": "Invest Like the Best with Patrick O'Shaughnessy",
@@ -3199,6 +3269,20 @@
       "url": "https://www.justzht.com/rss/",
       "avatar": "https://www.justzht.com/favicon.png",
       "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 867,
+      "type": "x",
+      "name": "Justin Welsh(@thejustinwelsh)",
+      "url": "https://api.xgo.ing/rss/user/58894bf2934a426ca833c682da2bc810",
+      "avatar": "https://pbs.twimg.com/profile_images/2059297321695793152/EA6xt7NP_normal.jpg",
+      "group_id": 30,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -3969,6 +4053,20 @@
       "url": "http://lichuanyang.top/atom.xml",
       "avatar": null,
       "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 624,
+      "type": "youtube",
+      "name": "Modern Software Engineering",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCfqyGl3nq_V0bo64CjZh8g",
+      "avatar": null,
+      "group_id": 27,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -5713,6 +5811,20 @@
       "fail_count": 0
     },
     {
+      "id": 627,
+      "type": "youtube",
+      "name": "Spring I/O",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLMPXsvSrhNPN3i9h-u8PYg",
+      "avatar": null,
+      "group_id": 16,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1023,
       "type": "rss",
       "name": "Stack Overflow Blog",
@@ -5755,6 +5867,20 @@
       "fail_count": 0
     },
     {
+      "id": 1026,
+      "type": "rss",
+      "name": "Steve Sun",
+      "url": "https://www.sund.site/index.xml",
+      "avatar": "https://www.sund.site/favicon.ico",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1027,
       "type": "rss",
       "name": "Stratechery by Ben Thompson",
@@ -5775,6 +5901,20 @@
       "url": "https://farer.org/rss/",
       "avatar": "https://farer.org/favicon.png",
       "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 574,
+      "type": "youtube",
+      "name": "Stripe",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCM1guA1E-RHLO2OyfQPOkEQ",
+      "avatar": null,
+      "group_id": 16,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -6035,6 +6175,20 @@
       "fail_count": 0
     },
     {
+      "id": 542,
+      "type": "youtube",
+      "name": "The AI Advantage",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHhYXsLBEVVnbvsq57n1MTQ",
+      "avatar": null,
+      "group_id": 26,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1046,
       "type": "rss",
       "name": "The ASF Blog",
@@ -6189,6 +6343,20 @@
       "fail_count": 0
     },
     {
+      "id": 1056,
+      "type": "rss",
+      "name": "The New Stack",
+      "url": "https://thenewstack.io/feed/",
+      "avatar": "https://cdn.thenewstack.io/media/2026/03/b2fc1b22-cropped-89b6d319-download-32x32.png",
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 577,
       "type": "youtube",
       "name": "The PrimeTime",
@@ -6320,20 +6488,6 @@
       "name": "Tianhe Gao",
       "url": "https://tianheg.co/index.xml",
       "avatar": "https://tianheg.co/favicon.ico",
-      "group_id": null,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1065,
-      "type": "rss",
-      "name": "Top stories - Google News",
-      "url": "https://news.google.com/rss",
-      "avatar": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w256",
       "group_id": null,
       "spotlight": 0,
       "muted": 0,
@@ -6609,6 +6763,20 @@
       "fail_count": 0
     },
     {
+      "id": 594,
+      "type": "youtube",
+      "name": "White Cube YouTube",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC488ANgGUANDqqhlr_eF9JQ",
+      "avatar": null,
+      "group_id": 16,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1083,
       "type": "x",
       "name": "Windsurf(@windsurf_ai)",
@@ -6643,20 +6811,6 @@
       "url": "https://www.wired.com/feed/rss",
       "avatar": "https://www.wired.com/favicon.ico",
       "group_id": 7,
-      "spotlight": 0,
-      "muted": 0,
-      "reader_visible": 1,
-      "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
-    },
-    {
-      "id": 1084,
-      "type": "rss",
-      "name": "World",
-      "url": "https://feeds.washingtonpost.com/rss/world",
-      "avatar": null,
-      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -6768,6 +6922,20 @@
       "name": "YOLO Blog",
       "url": "https://www.yolo.blue/blog/rss.xml",
       "avatar": null,
+      "group_id": null,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1092,
+      "type": "rss",
+      "name": "YangXuan's Blog",
+      "url": "https://yangxuan.ai/feed/",
+      "avatar": "https://yangxuan.ai/favicon.ico",
       "group_id": null,
       "spotlight": 0,
       "muted": 0,
@@ -6945,12 +7113,40 @@
       "fail_count": 0
     },
     {
+      "id": 1104,
+      "type": "x",
+      "name": "clem &#129303;(@ClementDelangue)",
+      "url": "https://api.xgo.ing/rss/user/5dbd038a8f5140938d0877511571797b",
+      "avatar": "https://pbs.twimg.com/profile_images/1100512198139498497/utHSJ4st_normal.png",
+      "group_id": 30,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1105,
       "type": "x",
       "name": "cohere(@cohere)",
       "url": "https://api.xgo.ing/rss/user/462aa134ed914f98b3491680ad9b36ed",
       "avatar": "https://pbs.twimg.com/profile_images/1650250832909152260/760DZ0cv_normal.png",
       "group_id": 30,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 583,
+      "type": "youtube",
+      "name": "companyman",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCb4xHi3i7upzKMaLrauVFtg",
+      "avatar": null,
+      "group_id": 16,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -7323,6 +7519,20 @@
       "fail_count": 0
     },
     {
+      "id": 548,
+      "type": "youtube",
+      "name": "leerob",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZMli3czZnd1uoc1ShTouQw",
+      "avatar": null,
+      "group_id": 26,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 1131,
       "type": "x",
       "name": "lmarena.ai(@lmarena_ai)",
@@ -7571,8 +7781,8 @@
       "muted": 0,
       "reader_visible": 0,
       "enabled": 1,
-      "status": "ok",
-      "fail_count": 0
+      "status": "error",
+      "fail_count": 1
     },
     {
       "id": 1148,
@@ -7693,6 +7903,20 @@
       "url": "https://wechat2rss.bestblogs.dev/feed/8b41f783bf37ab39171e6da45730047e0e65e660.xml",
       "avatar": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM5NanCaicLRdhAd4s6P3Ejq4PE5C4dVLzMrVuC7ElVRb0A/0",
       "group_id": 15,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 596,
+      "type": "youtube",
+      "name": "一条",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCulFhrW_YCwkq_BP16C82mA",
+      "avatar": null,
+      "group_id": 16,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -9429,6 +9653,20 @@
       "url": "https://wechat2rss.bestblogs.dev/feed/a68a06d7c803848f0b6fb9604fd68b3ba65e148f.xml",
       "avatar": "https://wx.qlogo.cn/mmhead/Q3auHgzwzM4NLib6hdpxyibKFGBN4uAxQIAI1VKwk6WRibmmNQwWQVsmQ/0",
       "group_id": 15,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
+      "id": 1196,
+      "type": "rss",
+      "name": "喵二の小博客",
+      "url": "https://www.miaoer.net/feed",
+      "avatar": "https://cdn.miaoer.net/logo/avatar.webp",
+      "group_id": null,
       "spotlight": 0,
       "muted": 0,
       "reader_visible": 1,
@@ -14575,6 +14813,20 @@
       "fail_count": 0
     },
     {
+      "id": 549,
+      "type": "youtube",
+      "name": "跟李沐学AI",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8WCW6C3BWLKSZ5cMzD8Gyw",
+      "avatar": null,
+      "group_id": 26,
+      "spotlight": 0,
+      "muted": 0,
+      "reader_visible": 1,
+      "enabled": 1,
+      "status": "ok",
+      "fail_count": 0
+    },
+    {
       "id": 656,
       "type": "rss",
       "name": "跨国串门儿计划",
@@ -15527,5 +15779,5 @@
       "fail_count": 0
     }
   ],
-  "generated_at": "2026-12-30T08:27:39.027Z"
+  "generated_at": "2026-12-31T08:30:05.998Z"
 }
